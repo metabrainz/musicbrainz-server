@@ -1418,6 +1418,8 @@ sub _serialize_genre
 
     my $genre_node = $parent_node->addNewChild(undef, 'genre');
     _serialize_genre_common($genre_node, $genre);
+
+    $self->_serialize_annotation($genre_node, $genre, $inc, $stash) if $toplevel;
 }
 
 sub _serialize_user_tag_list
