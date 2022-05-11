@@ -1425,6 +1425,9 @@ sub _serialize_genre
 
     $self->_serialize_alias_list($genre_node, $opts->{aliases}, $inc, $stash)
         if ($inc->aliases && $opts->{aliases});
+
+    $self->_serialize_relation_lists($genre_node, $genre, $genre->relationships, $inc, $stash)
+        if $inc->has_rels;
 }
 
 sub _serialize_user_tag_list
