@@ -14,6 +14,7 @@ my $ws_defs = Data::OptList::mkopt([
         method   => 'GET',
         # TODO: Add include when implementing MBS-10062
         # inc      => [ qw(aliases) ],
+        inc      => [ qw( annotation ) ],
         optional => [ qw(fmt limit offset) ],
         linked   => [ qw( collection ) ],
     },
@@ -24,6 +25,7 @@ my $ws_defs = Data::OptList::mkopt([
     genre => {
         action   => '/ws/2/genre/lookup',
         method   => 'GET',
+        inc      => [ qw( annotation ) ],
         optional => [ qw(fmt) ],
     },
 ]);
@@ -48,8 +50,15 @@ sub serializers {
 
 sub base : Chained('root') PathPart('genre') CaptureArgs(0) { }
 
-# Nothing extra to load yet, but this is required by Role::Lookup
-sub genre_toplevel {}
+sub genre_toplevel {
+    my ($self, $c, $stash, $genres) = @_;
+
+    my $inc = $c->stash->{inc};
+    my @genres = @{$genres};
+
+    $c->model('Genre')->annotation->load_latest(@genres)
+        if $inc->annotation;
+}
 
 sub genre_browse : Private {
     my ($self, $c) = @_;
