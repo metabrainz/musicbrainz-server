@@ -12,7 +12,7 @@ use MusicBrainz::Server::Validation qw( is_guid );
 my $ws_defs = Data::OptList::mkopt([
     genre => {
         method   => 'GET',
-        inc      => [ qw( aliases annotation ) ],
+        inc      => [ qw( aliases annotation _relations ) ],
         optional => [ qw(fmt limit offset) ],
         linked   => [ qw( collection ) ],
     },
@@ -23,7 +23,7 @@ my $ws_defs = Data::OptList::mkopt([
     genre => {
         action   => '/ws/2/genre/lookup',
         method   => 'GET',
-        inc      => [ qw( aliases annotation ) ],
+        inc      => [ qw( aliases annotation _relations ) ],
         optional => [ qw(fmt) ],
     },
 ]);
@@ -65,6 +65,8 @@ sub genre_toplevel {
             $stash->store($_)->{aliases} = $aliases->{$_->id};
         }
     }
+
+    $self->load_relationships($c, $stash, @genres);
 }
 
 sub genre_browse : Private {
