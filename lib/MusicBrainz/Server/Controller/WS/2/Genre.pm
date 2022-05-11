@@ -12,9 +12,7 @@ use MusicBrainz::Server::Validation qw( is_guid );
 my $ws_defs = Data::OptList::mkopt([
     genre => {
         method   => 'GET',
-        # TODO: Add include when implementing MBS-10062
-        # inc      => [ qw(aliases) ],
-        inc      => [ qw( annotation ) ],
+        inc      => [ qw( aliases annotation ) ],
         optional => [ qw(fmt limit offset) ],
         linked   => [ qw( collection ) ],
     },
@@ -25,7 +23,7 @@ my $ws_defs = Data::OptList::mkopt([
     genre => {
         action   => '/ws/2/genre/lookup',
         method   => 'GET',
-        inc      => [ qw( annotation ) ],
+        inc      => [ qw( aliases annotation ) ],
         optional => [ qw(fmt) ],
     },
 ]);
@@ -58,6 +56,15 @@ sub genre_toplevel {
 
     $c->model('Genre')->annotation->load_latest(@genres)
         if $inc->annotation;
+
+    if ($inc->aliases) {
+        my $aliases = $c->model('Genre')->alias->find_by_entity_ids(
+            map { $_->id } @genres,
+        );
+        for (@genres) {
+            $stash->store($_)->{aliases} = $aliases->{$_->id};
+        }
+    }
 }
 
 sub genre_browse : Private {
