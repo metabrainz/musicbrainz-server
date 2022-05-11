@@ -18,6 +18,7 @@ my $ws_defs = Data::OptList::mkopt([
     },
     genre => {
         method   => 'GET',
+        inc      => [ qw( aliases annotation _relations ) ],
         optional => [ qw(fmt limit offset) ],
     },
     genre => {
@@ -118,6 +119,9 @@ sub genre_all : Chained('base') PathPart('all') {
     } else {
         my ($genres, $hits) =
             $c->model('Genre')->get_all_limited($limit, $offset);
+
+        $self->genre_toplevel($c, $stash, $genres);
+
         $genre_list = $self->make_list($genres, $hits, $offset);
     }
 
