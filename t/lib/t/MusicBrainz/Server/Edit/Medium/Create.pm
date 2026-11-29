@@ -120,6 +120,7 @@ my $tracks_creating_recordings = [
                 )]),
         position => 1,
         is_data_track => 0,
+        video => 0,
     ),
 ];
 
