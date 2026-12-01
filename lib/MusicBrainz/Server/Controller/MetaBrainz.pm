@@ -331,10 +331,26 @@ sub _user_updated_handler {
     die 'Invalid user_id' unless is_database_row_id($user_id);
 
     my $editor = $c->model('Editor')->get_by_id($user_id);
-    unless (defined $editor && !$editor->deleted) {
+
+    # A nonexistent editor may be one whose `user.created` event hasn't been
+    # processed yet (e.g., if its delivery failed and is being retried).
+    # MetaBrainz doesn't wait for the `user.created` event to succeed before
+    # sending `user.updated` events for the same user. Returning an error
+    # ensures the `user.updated` events are retried until the user is
+    # created, so we don't lose any updates.
+    #
+    # We currently can't distinguish that from the case where a user manages
+    # to delete their (empty) account, causing it to be hard-deleted in
+    # MusicBrainz, before any `user.updated` event is processed. That
+    # situation is very unlikely and has only occurred where the events had
+    # significantly delayed processing on the MetaBrainz side.
+
+    die "user.updated event received for nonexistent user (id=$user_id)"
+        unless defined $editor;
+
+    if ($editor->deleted) {
         $c->log->debug(
-            'user.updated event received for nonexistent or deleted user ' .
-            "(id=$user_id)",
+            "user.updated event received for deleted user (id=$user_id)",
         );
         return;
     }
