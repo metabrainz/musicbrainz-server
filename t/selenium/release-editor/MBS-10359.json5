@@ -137,7 +137,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -167,7 +166,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -197,9 +195,13 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
           ],
+          video_track_mask: [
+            '0',
+            '0',
+            '0',
+          ]
         },
       },
     },

@@ -812,7 +812,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -834,7 +833,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -856,7 +854,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -878,7 +875,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -900,7 +896,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -922,7 +917,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -944,7 +938,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -966,7 +959,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -988,7 +980,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -1010,7 +1001,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -1032,7 +1022,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -1054,7 +1043,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -1076,7 +1064,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -1098,7 +1085,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -1120,7 +1106,6 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
             {
               id: null,
@@ -1142,8 +1127,25 @@
                 ],
               },
               is_data_track: '1',
-              video: '0',
             },
+          ],
+          video_track_mask: [
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
+            '0',
           ],
         },
       },
@@ -2161,6 +2163,24 @@
                 is_data_track: '0',
               },
             ],
+            video_track_mask: [
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+            ],
           },
           old: {
             format_id: null,
@@ -2185,7 +2205,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 2,
@@ -2207,7 +2226,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 3,
@@ -2229,7 +2247,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 4,
@@ -2251,7 +2268,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 5,
@@ -2273,7 +2289,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 6,
@@ -2295,7 +2310,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 7,
@@ -2317,7 +2331,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 8,
@@ -2339,7 +2352,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 9,
@@ -2361,7 +2373,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 10,
@@ -2383,7 +2394,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 11,
@@ -2405,7 +2415,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 12,
@@ -2427,7 +2436,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 13,
@@ -2449,7 +2457,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 14,
@@ -2471,7 +2478,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 15,
@@ -2493,7 +2499,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 16,
@@ -2515,8 +2520,25 @@
                   ],
                 },
                 is_data_track: '1',
-                video: null,
               },
+            ],
+            video_track_mask: [
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
             ],
           },
           release: {
@@ -2868,6 +2890,24 @@
                 is_data_track: '0',
               },
             ],
+            video_track_mask: [
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+            ],
           },
           old: {
             tracklist: [
@@ -2891,7 +2931,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 3,
@@ -2913,7 +2952,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 4,
@@ -2935,7 +2973,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 5,
@@ -2957,7 +2994,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 6,
@@ -2979,7 +3015,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 7,
@@ -3001,7 +3036,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 8,
@@ -3023,7 +3057,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 10,
@@ -3045,7 +3078,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 9,
@@ -3067,7 +3099,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 11,
@@ -3089,7 +3120,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 12,
@@ -3111,7 +3141,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 13,
@@ -3133,7 +3162,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 14,
@@ -3155,7 +3183,6 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
               {
                 id: 15,
@@ -3177,8 +3204,25 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
+            ],
+            video_track_mask: [
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
+              '0',
             ],
           },
           release: {

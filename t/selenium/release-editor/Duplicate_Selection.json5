@@ -331,9 +331,11 @@
                 ],
               },
               is_data_track: '0',
-              video: '0',
             },
           ],
+          video_track_mask: [
+            '0',
+          ]
         },
       },
     },

@@ -66,8 +66,10 @@
                   ],
                 },
                 is_data_track: '0',
-                video: '0',
               },
+            ],
+            video_track_mask: [
+              '0',
             ],
           },
           old: {
@@ -92,8 +94,10 @@
                   ],
                 },
                 is_data_track: '0',
-                video: null,
               },
+            ],
+            video_track_mask: [
+              '0',
             ],
           },
           release: {

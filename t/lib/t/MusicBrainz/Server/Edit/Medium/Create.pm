@@ -52,6 +52,9 @@ my $edit = $c->model('Edit')->create(
     format_id => 1,
     release => $c->model('Release')->get_by_id(1),
     tracklist => $tracklist,
+    video_track_mask => [
+        0,
+    ],
 );
 
 cmp_set($edit->related_entities->{artist}, [ 1, 2 ]);
@@ -97,6 +100,10 @@ $edit = $c->model('Edit')->create(
         $tracklist->[0],
         $tracklist->[0]->meta->clone_object($tracklist->[0], position => 2),
     ],
+    video_track_mask => [
+        0,
+        0,
+    ],
 );
 
 my $medium_id = $edit->medium_id;
@@ -120,7 +127,6 @@ my $tracks_creating_recordings = [
                 )]),
         position => 1,
         is_data_track => 0,
-        video => 0,
     ),
 ];
 
@@ -133,7 +139,11 @@ $edit = $c->model('Edit')->create(
     release => $c->model('Release')->get_by_id(1),
     tracklist => [
         $tracks_creating_recordings->[0],
-        $tracks_creating_recordings->[0]->meta->clone_object($tracks_creating_recordings->[0], position => 2, video => 1),
+        $tracks_creating_recordings->[0]->meta->clone_object($tracks_creating_recordings->[0], position => 2),
+    ],
+    video_track_mask => [
+        0,
+        1,
     ],
 );
 
