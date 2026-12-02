@@ -776,12 +776,15 @@ sub report : Chained('load') RequireAuth HiddenOnMirrors SecureForm {
 
     my $form = $c->form(form => 'User::Report');
 
+    my $reported_user_json = $self->serialize_user($reported_user);
+    $reported_user_json->{privileges} = 0 + $reported_user->privileges;
+
     $c->stash(
         current_view => 'Node',
         component_path => 'user/ReportUser',
         component_props => {
             form => $form->TO_JSON,
-            user => $self->serialize_user($reported_user),
+            user => $reported_user_json,
         },
     );
 
