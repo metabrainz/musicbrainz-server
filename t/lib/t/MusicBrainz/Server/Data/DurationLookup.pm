@@ -79,6 +79,7 @@ test 'tracklist used to fit lookup criteria but no longer does' => sub {
         edit_type => $EDIT_MEDIUM_EDIT,
         to_edit => $medium,
         tracklist => $medium->tracks,
+        video_track_mask => [ map { 0 } @{$medium->tracks} ],
     );
 
     accept_edit($c, $edit);
