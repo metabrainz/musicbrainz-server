@@ -24,11 +24,12 @@
 # KenParker_CN <kenparkercn@gmail.com>, 2025.
 # MoeCaa <qytc233@gmail.com>, 2025.
 # 7Stars <7star@heqingpi.cn>, 2026.
+# scientists360 <scientists360@outlook.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2026-05-19 10:12+0000\n"
-"Last-Translator: 7Stars <7star@heqingpi.cn>\n"
+"PO-Revision-Date: 2026-10-02 11:13+0000\n"
+"Last-Translator: scientists360 <scientists360@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "translations.metabrainz.org/projects/musicbrainz/languages/zh_Hans/>\n"
 "Language: zh\n"
@@ -36,7 +37,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.5\n"
+"X-Generator: Weblate 2026.10\n"
 
 #. frequency:1 iso_code_3:abk
 #: DB:language/name:2
@@ -445,10 +446,8 @@ msgstr "中美洲印第安语"
 
 #. frequency:1 iso_code_3:dtp
 #: DB:language/name:2109
-#, fuzzy
-#| msgid "Central Yupik"
 msgid "Central Dusun"
-msgstr "中阿拉斯加尤皮克语"
+msgstr "中部杜顺语"
 
 #. frequency:1 iso_code_3:ryu
 #: DB:language/name:5809
@@ -537,10 +536,8 @@ msgstr "楚瓦什语"
 
 #. frequency:1 iso_code_3:nci
 #: DB:language/name:4704
-#, fuzzy
-#| msgid "Classical Newari"
 msgid "Classical Nahuatl"
-msgstr "古尼瓦尔语"
+msgstr "古典纳瓦特尔语"
 
 #. frequency:0 iso_code_3:nwc
 #: DB:language/name:312
@@ -682,6 +679,11 @@ msgstr "荷兰语"
 msgid "Dutch, Middle (ca.1050-1350)"
 msgstr "中古荷兰语"
 
+#. frequency:1 iso_code_3:dws
+#: DB:language/name:2141
+msgid "Dutton World Speedwords"
+msgstr ""
+
 #. frequency:1 iso_code_3:dyu
 #: DB:language/name:114
 msgid "Dyula"
@@ -700,7 +702,7 @@ msgstr "东阿兰达语"
 #. frequency:1 iso_code_3:nea
 #: DB:language/name:4741
 msgid "Eastern Ngad'a"
-msgstr ""
+msgstr "东恩加达语"
 
 #. frequency:1 iso_code_3:efi
 #: DB:language/name:116
@@ -724,10 +726,8 @@ msgstr "埃兰语"
 
 #. frequency:1 iso_code_3:egl
 #: DB:language/name:2169
-#, fuzzy
-#| msgid "Sicilian"
 msgid "Emilian"
-msgstr "西西里语"
+msgstr "艾米利亚语"
 
 #. frequency:2 iso_code_3:eng
 #: DB:language/name:120
@@ -1134,6 +1134,13 @@ msgstr "印古什语"
 msgid "Innu"
 msgstr "因纽语"
 
+#. frequency:1 iso_code_3:igs
+#: DB:language/name:2859
+#, fuzzy
+#| msgid "Interlingua"
+msgid "Interglossa"
+msgstr "国际语"
+
 #. frequency:1 iso_code_3:ina
 #: DB:language/name:187
 msgid "Interlingua"
@@ -1146,10 +1153,8 @@ msgstr "西方国际语"
 
 #. frequency:1 iso_code_3:isv
 #: DB:language/name:7878
-#, fuzzy
-#| msgid "Interlingua"
 msgid "Interslavic"
-msgstr "国际语"
+msgstr "斯拉夫共通语"
 
 #. frequency:1 iso_code_3:iku
 #: DB:language/name:184
@@ -1303,10 +1308,8 @@ msgstr "哈萨克语"
 
 #. frequency:1 iso_code_3:meo
 #: DB:language/name:4140
-#, fuzzy
-#| msgid "Malay"
 msgid "Kedah Malay"
-msgstr "马来语"
+msgstr "吉打马来语"
 
 #. frequency:1 iso_code_3:kca
 #: DB:language/name:3137
@@ -1392,6 +1395,11 @@ msgstr "朝鲜文"
 #: DB:language/name:225
 msgid "Kosraean"
 msgstr "科斯拉伊语"
+
+#. frequency:1 iso_code_3:avk
+#: DB:language/name:909
+msgid "Kotava"
+msgstr ""
 
 #. frequency:1 iso_code_3:kpe
 #: DB:language/name:226
@@ -1508,6 +1516,11 @@ msgstr "林堡语"
 msgid "Lingala"
 msgstr "林加拉语"
 
+#. frequency:1 iso_code_3:lfn
+#: DB:language/name:3815
+msgid "Lingua Franca Nova"
+msgstr ""
+
 #. frequency:1 iso_code_3:lit
 #: DB:language/name:243
 msgid "Lithuanian"
@@ -1616,7 +1629,7 @@ msgstr "马拉雅拉姆文"
 #. frequency:1 iso_code_3:pqm
 #: DB:language/name:5515
 msgid "Malecite-Passamaquoddy"
-msgstr ""
+msgstr "马利塞特-帕萨马科迪语"
 
 #. frequency:1 iso_code_3:mlt
 #: DB:language/name:276
@@ -1826,7 +1839,7 @@ msgstr "拿坡里语"
 #. frequency:1 iso_code_3:zmi
 #: DB:language/name:7753
 msgid "Negeri Sembilan Malay"
-msgstr ""
+msgstr "森美兰马来语"
 
 #. frequency:1 iso_code_3:new
 #: DB:language/name:301
@@ -1841,7 +1854,7 @@ msgstr "尼泊尔语"
 #. frequency:1 iso_code_3:nxg
 #: DB:language/name:5076
 msgid "Ngad'a"
-msgstr ""
+msgstr "恩加达语"
 
 #. frequency:1 iso_code_3:yrl
 #: DB:language/name:7618
@@ -1861,7 +1874,7 @@ msgstr "尼日尔-科尔多凡诸语言"
 #. frequency:1 iso_code_3:pcm
 #: DB:language/name:5322
 msgid "Nigerian Pidgin"
-msgstr ""
+msgstr "尼日利亚皮钦语"
 
 #. frequency:0 iso_code_3:null
 #: DB:language/name:396
@@ -1907,6 +1920,11 @@ msgstr "书面挪威语"
 #: DB:language/name:305
 msgid "Norwegian Nynorsk"
 msgstr "新挪威语"
+
+#. frequency:1 iso_code_3:nov
+#: DB:language/name:4962
+msgid "Novial"
+msgstr ""
 
 #. frequency:0 iso_code_3:null
 #: DB:language/name:311
@@ -2011,7 +2029,7 @@ msgstr "巴布亚诸语言"
 #. frequency:1 iso_code_3:mfa
 #: DB:language/name:4151
 msgid "Pattani Malay"
-msgstr ""
+msgstr "北大年马来语"
 
 #. frequency:1 iso_code_3:fas
 #: DB:language/name:334
@@ -2040,10 +2058,8 @@ msgstr "皮詹加加拉语"
 
 #. frequency:1 iso_code_3:crk
 #: DB:language/name:1800
-#, fuzzy
-#| msgid "Haitian Creole"
 msgid "Plains Cree"
-msgstr "海地克里奥尔语"
+msgstr "平原克里语"
 
 #. frequency:1 iso_code_3:pon
 #: DB:language/name:339
@@ -2417,10 +2433,8 @@ msgstr "南阿尔泰语"
 
 #. frequency:1 iso_code_3:crj
 #: DB:language/name:1799
-#, fuzzy
-#| msgid "Southern Altai"
 msgid "Southern East Cree"
-msgstr "南阿尔泰语"
+msgstr "南部东克里语"
 
 #. frequency:1 iso_code_3:kjd
 #: DB:language/name:3309
@@ -2774,10 +2788,8 @@ msgstr "威尔士语"
 
 #. frequency:1 iso_code_3:wdt
 #: DB:language/name:7181
-#, fuzzy
-#| msgid "Venda"
 msgid "Wendat"
-msgstr "文达语"
+msgstr "温达特语"
 
 #. frequency:1 iso_code_3:are
 #: DB:language/name:820

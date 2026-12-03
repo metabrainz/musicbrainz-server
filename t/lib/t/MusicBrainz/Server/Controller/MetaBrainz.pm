@@ -520,7 +520,7 @@ test 'The user.updated webhook errors on an empty update' => sub {
     is($content->{status}, 'error', 'response contains an error');
 };
 
-test 'The user.updated webhook ignores nonexistent or deleted users' => sub {
+test 'The user.updated webhook errors on nonexistent users and ignores deleted users' => sub {
     my $test = shift;
     my $c = $test->c;
     my $mech = $test->mech;
@@ -549,8 +549,10 @@ test 'The user.updated webhook ignores nonexistent or deleted users' => sub {
             updated_at => '2000-01-01T00:00:00+00:00',
         },
     ));
-    is($res->code, HTTP_OK,
-       'webhook response for nonexistent editor is 200');
+    is($res->code, HTTP_INTERNAL_SERVER_ERROR,
+       'webhook response for nonexistent editor is 500');
+    is(decode_json($res->content)->{status}, 'error',
+       'response for nonexistent editor contains an error');
 
     $res = $mech->request(_make_webhook_request(
         event => 'user.updated',

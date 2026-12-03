@@ -2,6 +2,7 @@ requires 'perl' => '5.42.2';
 
 # Mandatory modules
 requires 'Algorithm::Diff'                            => '1.201';
+requires 'aliased'                                    => '0.34';
 requires 'Authen::Passphrase'                         => '0.008';
 requires 'Catalyst::Action::RenderView'               => '0.17';
 requires 'Catalyst::Authentication::Credential::HTTP' => '1.019';
@@ -23,6 +24,7 @@ requires 'Data::OptList'                              => '0.114';
 requires 'Data::Page'                                 => '2.03';
 requires 'Data::UUID::MT'                             => '1.001';
 requires 'Date::Calc'                                 => '6.4';
+requires 'DateTime'                                   => '== 1.66';
 requires 'DateTime::Format::Duration'                 => '1.04';
 requires 'DateTime::Format::ISO8601'                  => '0.19';
 requires 'DateTime::Format::Natural'                  => '1.25';
