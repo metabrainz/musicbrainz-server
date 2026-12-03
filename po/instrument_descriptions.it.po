@@ -16,11 +16,11 @@
 # "salo.rock" <salo.rock@users.noreply.translations.metabrainz.org>, 2023, 2024, 2025, 2026.
 # yvanzo <yvanzo@users.noreply.translations.metabrainz.org>, 2024.
 # Philipp Wolfer <ph.wolfer@gmail.com>, 2025.
-# GABG <musicbrainz@gabg.email>, 2025.
+# GABG <musicbrainz@gabg.email>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2026-05-21 21:12+0000\n"
+"PO-Revision-Date: 2026-11-03 18:13+0000\n"
 "Last-Translator: \"salo.rock\" "
 "<salo.rock@users.noreply.translations.metabrainz.org>\n"
 "Language-Team: Italian <https://translations.metabrainz.org/projects/"
@@ -31,7 +31,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.5\n"
+"X-Generator: Weblate 2026.11\n"
 
 #. name:rebab
 #: DB:instrument/description:239
@@ -112,7 +112,7 @@ msgid ""
 "A Turkish version of tambourine / daf, made from animal skin and played with "
 "the fingers."
 msgstr ""
-"Versione turca del tamburino / daf, realizzato in pelle animale e suonato "
+"Versione turca del tamburello / daf, realizzato in pelle animale e suonato "
 "con le dita."
 
 #. name:barrel organ
@@ -354,15 +354,6 @@ msgstr ""
 "Tamburo a cornice a punta singola originario del Nordafrica e del Medio "
 "Oriente."
 
-#. name:tom-tom
-#: DB:instrument/description:462
-msgid ""
-"A tom-tom (or just tom) is a cylindrical drum with no snare, commonly found "
-"in a standard drum set."
-msgstr ""
-"Detto anche tom, è un tamburo cilindrico senza rullante. Forma comunemente "
-"parte di una batteria."
-
 #. name:tromba marina
 #: DB:instrument/description:698
 msgid ""
@@ -514,10 +505,6 @@ msgstr ""
 
 #. name:te kū
 #: DB:instrument/description:860
-#, fuzzy
-#| msgid ""
-#| "also just \"kū\", a mouthbow with a single string, struck with a light "
-#| "implement of bone or wood."
 msgid ""
 "Also knownas just \"kū\", mouthbow with a single string is struck with a "
 "light implement of bone or wood."
@@ -576,7 +563,7 @@ msgstr ""
 "Usato sempre insieme al kempyang, è composto da un singolo gong \"a "
 "marmitta\" in bronzo, dal tono più grave rispetto al kempyang. Dalla parte "
 "superiore piatta e con un pomolo, il gong è disposto su un telaio (rancak) "
-"molto decorato e percosso con mazzuole (tabuh) dalla stessa persona."
+"molto decorato e percosso con battenti (tabuh) dalla stessa persona."
 
 #. name:kempyang
 #: DB:instrument/description:987
@@ -588,7 +575,7 @@ msgstr ""
 "Usato sempre insieme al kethuk, è composto da due gong \"a marmitta\" in "
 "bronzo, il cui tono si distingue per una nota. Dalla parte superiore arcuata "
 "e con un pomolo, i gong sono disposti su un telaio (rancak) molto decorato e "
-"percossi con mazzuole (tabuh) dalla stessa persona."
+"percossi con battenti (tabuh) dalla stessa persona."
 
 #. name:Irish harp / clàrsach
 #: DB:instrument/description:355
@@ -843,7 +830,7 @@ msgid ""
 "hit with tabuh beaters."
 msgstr ""
 "Coppia di tamburi a fessura in bronzo, ripiegati in una forma simile a un "
-"mestolo o una banana e percossi con mazzuole (tabuh)."
+"mestolo o una banana e percossi con battenti (tabuh)."
 
 #. name:typewriter
 #: DB:instrument/description:526
@@ -1088,11 +1075,6 @@ msgstr "Strumento ad ancia doppia e a sezione conica di origine bretone."
 
 #. name:ashiko
 #: DB:instrument/description:812
-#, fuzzy
-#| msgid ""
-#| "conical goatskin frame-drum originating with the Yoruba people of West "
-#| "Africa, it is also found in Afro-Caribbean and Afro-Latin American "
-#| "cultures."
 msgid ""
 "Conical goatskin frame-drum originating with the Yoruba people of West "
 "Africa, it is also found in Afro-Caribbean and Afro-Latin American cultures."
@@ -1142,7 +1124,7 @@ msgid ""
 "decorated wooden frames, these are hit with tabuh beaters."
 msgstr ""
 "Composto da gong \"a marmitta\" in bronzo con pomolo, disposti su telai in "
-"legno decorati in modo elaborato e percossi con mazzuole (tabuh)."
+"legno decorati in modo elaborato e percossi con battenti (tabuh)."
 
 #. name:metallophone
 #: DB:instrument/description:349
@@ -1177,8 +1159,8 @@ msgid ""
 "buffalo horn."
 msgstr ""
 "È composto da fino a 21 sbarre in legno duro sospese con puntine e corde "
-"sopra una scatola in legno a forma di trapezio, spesso riccamente ornata; le "
-"due mazzuole molleggiate sono in corno di bufalo."
+"sopra una scatola in legno a forma di trapezio, spesso riccamente ornata; i "
+"due battenti molleggiati sono in corno di bufalo."
 
 #. name:octobass
 #: DB:instrument/description:935
@@ -1817,10 +1799,6 @@ msgstr ""
 
 #. name:tambourine
 #: DB:instrument/description:263
-#, fuzzy
-#| msgid ""
-#| "For the Brazilian frame-drum hit with a whisk see <a href=\"/instrument/"
-#| "a96bbbd1-7e44-4e79-b12e-a03ac232db98\">tamborim</a>.<br />"
 msgid ""
 "For the Brazilian frame-drum hit with a whisk, see <a href=\"/instrument/"
 "a96bbbd1-7e44-4e79-b12e-a03ac232db98\">tamborim</a>.<br /> For the old "
@@ -1828,7 +1806,9 @@ msgid ""
 "2a2dec1a-e7a7-41d6-8b99-316c244a52fd\">tabor</a>.<br />"
 msgstr ""
 "Per il tamburo a cornice brasiliano colpito con una frusta, vedi <a href=\"/"
-"instrument/a96bbbd1-7e44-4e79-b12e-a03ac232db98\">tamborim</a>.<br />"
+"instrument/a96bbbd1-7e44-4e79-b12e-a03ac232db98\">tamborim</a>.<br /> Per "
+"l'antico tamburo tenore francese dal tono grave chiamato tambourin, vedi <a "
+"href=\"/instrument/2a2dec1a-e7a7-41d6-8b99-316c244a52fd\">tabor</a>.<br />"
 
 #. name:cornamuse
 #: DB:instrument/description:510
@@ -1938,14 +1918,6 @@ msgstr ""
 
 #. name:tamborim
 #: DB:instrument/description:723
-#, fuzzy
-#| msgid ""
-#| "Not to be confused with the <a href=\"/instrument/4431f7b0-69a4-49ee-"
-#| "b84f-15dda19fb70c\">tambourine</a>.<br /> For the Brazilian frame-drum "
-#| "hit with a whisk see <a href=\"/instrument/a96bbbd1-7e44-4e79-b12e-"
-#| "a03ac232db98\">tamborim</a>.<br /> Side drum, often with one or more "
-#| "snares, worn by one person and beaten by one hand, it is often combined "
-#| "with tabor pipes."
 msgid ""
 "For the common framedrum with jangles, see <a href=\"/instrument/"
 "4431f7b0-69a4-49ee-b84f-15dda19fb70c\">tambourine</a>.<br /> For the old "
@@ -1954,12 +1926,13 @@ msgid ""
 "metal, plastic or wood jangle-less frame is strung with nylon and beaten "
 "with brush or stick called Baqueta."
 msgstr ""
-"Da non confondere con il <a href=\"/instrument/4431f7b0-69a4-49ee-"
-"b84f-15dda19fb70c\">tamburello</a>.<br /> Per il tamburo a cornice "
-"brasiliano colpito con una frusta, vedi <a href=\"/instrument/"
-"a96bbbd1-7e44-4e79-b12e-a03ac232db98\">tamborim</a>.<br /> Rullante, spesso "
-"con uno o più fili, imbracciato da una persona e percosso con una mano, si "
-"accompagna spesso con flauti."
+"Per il comune tamburo a cornice con sonagli, vedi <a href=\"/instrument/"
+"4431f7b0-69a4-49ee-b84f-15dda19fb70c\">tamburello</a>.<br /> Per l'antico "
+"tamburo tenore francese, vedi <a href=\"/instrument/2a2dec1a-"
+"e7a7-41d6-8b99-316c244a52fd\">tabor</a>.<br /> Usato nel samba brasiliano, "
+"ha una cornice in metallo, plastica o legno priva di sonagli su cui è tesa "
+"una pelle in nylon e viene percosso con una spazzola o bacchetta, chiamata "
+"baqueta."
 
 #. name:musette de cour
 #: DB:instrument/description:735
@@ -1991,6 +1964,25 @@ msgstr ""
 "fd016966-658e-40db-8fe1-f2235fe1e9a3\">flicorno soprano</a>.<br /><br /> "
 "Ebbe origine nelle bande di polka germaniche e oggi è usato nella cobla "
 "catalana."
+
+#. name:tom-tom
+#: DB:instrument/description:462
+msgid ""
+"For the large cylindrical drum used in samba sometimes known as tom-tom, see "
+"<a href=\"/instrument/1beac43b-c346-4b5a-99fe-8db1236b64d8\">tantã</a>.<br /"
+"> Used primarly in drum-sets, they are large cylindrical bass drums played "
+"with sticks."
+msgstr ""
+
+#. name:surdo
+#: DB:instrument/description:379
+msgid ""
+"For the large floor tom also refered to as surdo, see <a href=\"/instrument/"
+"80eb5b78-b3eb-401a-b774-6a922cfee238\">tom-tom</a>.<br /> With its largest & "
+"deepest pitch, it is used primarily in Brazilian samba school baterias and "
+"military marching bands. Its long double-membraned metal or wood frame can "
+"vary from 30 to 70 cm in diameter."
+msgstr ""
 
 #. name:VM Bhatt's Mohan veena
 #: DB:instrument/description:1212
@@ -2596,8 +2588,8 @@ msgid ""
 "Inspired by the violin in 1920, Hellenic luthiers combined parts of the old "
 "Cretan lyra with the violin."
 msgstr ""
-"Ispirati dal violino, nel 1920 liutai ellenici combinarono parti della "
-"vecchia lira cretese con il violino."
+"Ispirati dal violino, nel 1920 liutai ellenici combinarono parti dell'antica "
+"lira cretese con il violino."
 
 #. name:kacapi siter
 #: DB:instrument/description:1000
@@ -3705,6 +3697,73 @@ msgstr ""
 "con uno o più fili, imbracciato da una persona e percosso con una mano, si "
 "accompagna spesso con flauti."
 
+#. name:tantã
+#: DB:instrument/description:1224
+msgid ""
+"Not to be confused with the <a href=\"/instrument/80eb5b78-b3eb-401a-"
+"b774-6a922cfee238\">tom-tom</a>.<br /> Used in Brazilian samba, pagode and "
+"bossa nova, its 1 meter long aluminium or wood cylindrical frame is strung "
+"with a single nylon membrane and played with the hands."
+msgstr ""
+
+#. name:pandero
+#: DB:instrument/description:1221
+msgid ""
+"Not to be confused with the <a href=\"/instrument/ae969978-699b-4d87-"
+"a3c2-5057a4a7e941\">pandeiro</a>.<br /> Not to be confused with the <a "
+"href=\"/instrument/05f8be39-84ff-4e95-b3be-519866a21314\">pandeirão</a>.<br /"
+"> For the instrument known as pande(i)reta in Iberian languages, see <a "
+"href=\"/instrument/4431f7b0-69a4-49ee-b84f-15dda19fb70c\">tambourine</a>."
+"<br /> For the instrument known as pandeiro in Galicia see <a href=\"/"
+"instrument/20b3884a-738f-4bfd-b4b9-bb942655d0ee\">adufe</a>.<br /> Known "
+"since the 16th century, it is used in traditional Iberian and Basque music. "
+"Larger than the tambourine, it has no jingles but may occasionally contain "
+"pebbles or seeds."
+msgstr ""
+
+#. name:pandeiro
+#: DB:instrument/description:1220
+msgid ""
+"Not to be confused with the <a href=\"/instrument/ed222f0e-85bc-4974-a8b7-"
+"a1a6333bc9b0\">pandero</a>.<br /> Not to be confused with the <a href=\"/"
+"instrument/05f8be39-84ff-4e95-b3be-519866a21314\">pandeirão</a>.<br /> For "
+"the instrument known as pande(i)reta in Iberian languages, see <a href=\"/"
+"instrument/4431f7b0-69a4-49ee-b84f-15dda19fb70c\">tambourine</a>.<br /> For "
+"the instrument known as pandeiro in Galicia see <a href=\"/instrument/"
+"20b3884a-738f-4bfd-b4b9-bb942655d0ee\">adufe</a>.<br /> Larger than its "
+"relative the tambourine, it has a wooden frame 25 to 30 cm in diameter, with "
+"a goatskin membrane and different cupped jingles."
+msgstr ""
+
+#. name:pandeirão
+#: DB:instrument/description:1223
+msgid ""
+"Not to be confused with the <a href=\"/instrument/ed222f0e-85bc-4974-a8b7-"
+"a1a6333bc9b0\">pandero</a>.<br /> Not to be confused with the <a href=\"/"
+"instrument/ae969978-699b-4d87-a3c2-5057a4a7e941\">pandeiro</a>.<br /> For "
+"the instrument known as pande(i)reta in Iberian languages, see <a href=\"/"
+"instrument/4431f7b0-69a4-49ee-b84f-15dda19fb70c\">tambourine</a>.<br /> For "
+"the instrument known as pandeiro in Galicia, see <a href=\"/instrument/"
+"20b3884a-738f-4bfd-b4b9-bb942655d0ee\">adufe</a>.<br /> Used in the Bumba-"
+"meu-boi festival, its large wooden frame has no jingles or tuning pegs and "
+"is strung with goatskin."
+msgstr ""
+
+#. name:adufe
+#: DB:instrument/description:1222
+msgid ""
+"Not to be confused with the <a href=\"/instrument/ed222f0e-85bc-4974-a8b7-"
+"a1a6333bc9b0\">pandero</a>.<br /> Not to be confused with the <a href=\"/"
+"instrument/ae969978-699b-4d87-a3c2-5057a4a7e941\">pandeiro</a>.<br /> Not to "
+"be confused with the <a href=\"/instrument/05f8be39-84ff-4e95-"
+"b3be-519866a21314\">pandeirão</a>.<br /> For the instrument known as "
+"pande(i)reta in Iberian languages, see <a href=\"/instrument/"
+"4431f7b0-69a4-49ee-b84f-15dda19fb70c\">tambourine</a>.<br /> Traditionally "
+"used religiously and in festivals across Iberia, it has a thin pinewood "
+"square frame strung with goatskin, with gut snares and sometimes pebbles or "
+"seeds inside."
+msgstr ""
+
 #. name:bazooka
 #: DB:instrument/description:741
 msgid ""
@@ -4121,6 +4180,8 @@ msgid ""
 "Originating in West Africa, it consists of (usually) two differing pitch "
 "metal bells, it is used in various Brazilian samba music."
 msgstr ""
+"Proveniente dall'Africa occidentale, è composto (solitamente) da due campane "
+"in metallo con toni diversi ed è usato nella musica samba brasiliana."
 
 #. name:octavina
 #: DB:instrument/description:941
@@ -4519,7 +4580,7 @@ msgid ""
 msgstr ""
 "Imparentato con il bonang, è composto da 3 telai (rancak) decorati, ognuno "
 "dei quali sorregge 2 grandi carillon di gong arcuati (jaler) in bronzo, "
-"percossi con pesanti mazzuole (tabuh)."
+"percossi con pesanti battenti (tabuh)."
 
 #. name:rubab
 #: DB:instrument/description:883
@@ -4627,7 +4688,7 @@ msgid ""
 "often hung together with it."
 msgstr ""
 "Set di 6-10 piccoli gong in bronzo con un pomolo centrale che vengono appesi "
-"e percossi con mazzuole (tabuh). Dal tono più acuto rispetto al gong ageng, "
+"e percossi con battenti (tabuh). Dal tono più acuto rispetto al gong ageng, "
 "i due sono spesso appesi insieme."
 
 #. name:drums (drum set)
@@ -4661,16 +4722,13 @@ msgstr ""
 
 #. name:shaken idiophone
 #: DB:instrument/description:954
-#, fuzzy
-#| msgid ""
-#| "Shaken idiophone or rattle. Sound is produced by holding or containing "
-#| "usually small concussing parts."
 msgid ""
 "Shaken idiophone or rattle. Sound is produced by moving or shaking, usually "
 "contains small concussing parts."
 msgstr ""
-"Detti anche sonagli, producono suono tramite lo scontrarsi di piccoli "
-"oggetti contenuti nello strumento."
+"Detti anche sonagli, producono suono quando vengono mossi o scossi, "
+"solitamente grazie allo scontro tra piccoli oggetti contenuti nello "
+"strumento."
 
 #. name:Otamatone
 #: DB:instrument/description:890
@@ -4771,7 +4829,7 @@ msgid ""
 msgstr ""
 "Singolo carillon di gong \"a marmitta\" in bronzo disposto su una cassetta "
 "di supporto in legno di giaco decorato. Usato per tenere il tempo o il "
-"ritmo, è percosso sul pomolo con una mazzuola panggul, che serve da "
+"ritmo, è percosso sul pomolo con un battente panggul, che serve da "
 "riferimento nel pokok."
 
 #. name:härjedalspipa
@@ -6196,11 +6254,6 @@ msgstr ""
 "sopra un trogolo risuonatore a forma di barca. È simile al ranat ek, ma ha "
 "un tono più grave."
 
-#. name:repinique
-#: DB:instrument/description:722
-msgid "The repinique is a cylindrical drum from Brazil."
-msgstr "Tamburo cilindrico brasiliano."
-
 #. name:riq
 #: DB:instrument/description:329
 msgid ""
@@ -6354,13 +6407,6 @@ msgstr ""
 #: DB:instrument/description:730
 msgid "The suka is a once-extinct fiddle from Poland."
 msgstr "Violino folk polacco, un tempo considerato estinto."
-
-#. name:surdo
-#: DB:instrument/description:379
-msgid ""
-"The surdo is a large bass drum used in Brazilian music, most notably samba."
-msgstr ""
-"Grande grancassa usata nella musica brasiliana e in particolare nella samba."
 
 #. name:sáo trúc
 #: DB:instrument/description:199
@@ -6821,10 +6867,10 @@ msgid ""
 "with a synthetic material, upon which a steel wire or guitar string is "
 "strung across."
 msgstr ""
-"Usata tradizionalmente nella samba e nel maracatu, ha origine dai "
-"battaglioni militari europei. È costituita da un barile in metallo con "
-"diametro di 30-35 cm ricoperto di materiale sintetico, su cui è incordato un "
-"filo di acciaio o una corda di chitarra."
+"Usata tradizionalmente nel samba e nel maracatu, ha origine dai battaglioni "
+"militari europei. È costituita da un barile in metallo con diametro di 30-35 "
+"cm ricoperto di materiale sintetico, su cui è incordato un filo di acciaio o "
+"una corda di chitarra."
 
 #. name:pūtātara
 #: DB:instrument/description:789
@@ -6843,8 +6889,8 @@ msgid ""
 "produce sound."
 msgstr ""
 "Contenitori in metallo o bambù riempiti con semi, ciottoli o sabbia. Usati "
-"in particolare nella musica latinoamericana, vengono agitati ritmicamente "
-"per produrre suoni."
+"in particolare nella musica latinoamericana, vengono scossi ritmicamente per "
+"produrre suoni."
 
 #. name:soprano violin
 #: DB:instrument/description:210
@@ -6975,6 +7021,9 @@ msgid ""
 "and Fon people, it is made of a sheet of metal forged and hammered into twin "
 "bells, hit with a wooden beater."
 msgstr ""
+"Usato per scandire il ritmo nelle grandi orchestre di percussioni dei popoli "
+"subsahariani ewe e fon, è composto da una lastra di metallo forgiata e "
+"martellata in forma di campane gemelle, percosse con un battente in legno."
 
 #. name:tenor banjo
 #: DB:instrument/description:657
@@ -7051,6 +7100,8 @@ msgid ""
 "Used by the band leader to conduct the rhythm in samba schools, it is made "
 "of metal and has 3 holes."
 msgstr ""
+"Usato dal capobanda per condurre il ritmo nelle scuole di samba, è "
+"realizzato in metallo e ha 3 fori."
 
 #. name:water drum
 #: DB:instrument/description:279
@@ -7124,6 +7175,8 @@ msgid ""
 "Used in Brazilian samba schools and to accompany capoeira, ensemble consists "
 "of various mostly percussion instruments."
 msgstr ""
+"Usata nelle scuole di samba brasiliano e per accompagnare la capoeira, "
+"l'ensemble è composta da vari strumenti, principalmente percussioni."
 
 #. name:Saraswati veena
 #: DB:instrument/description:476
@@ -7331,6 +7384,9 @@ msgid ""
 "Made of metal about 10 cm diameter,15 cm high, it has two membranes and a "
 "modifier lever."
 msgstr ""
+"Usato nelle marce militari e nel samba brasiliano, è portato sopra la "
+"spalla. Realizzato in metallo, ha un diametro di circa 10 cm, un'altezza di "
+"15 cm, due membrane e una leva modificatrice."
 
 #. name:krap phuang
 #: DB:instrument/description:951
@@ -7363,23 +7419,26 @@ msgid ""
 "calabash sistrum or disc rattle (n'goso m'bara)."
 msgstr ""
 "Usato per rituali sacri, è composto da sonagli in metallo o creta con dischi "
-"in metallo che tintinnano quando vengono agitati. <br/> Da non confondere "
-"con il sistro in zucca a fiasco dell'Africa occidentale, detto anche "
-"sonaglio a disco (n'goso m'bara)."
+"in metallo che tintinnano quando vengono scossi. <br/> Da non confondere con "
+"il sistro in zucca a fiasco dell'Africa occidentale, detto anche sonaglio a "
+"disco (n'goso m'bara)."
 
 #. name:ganzá
 #: DB:instrument/description:644
-#, fuzzy
-#| msgid ""
-#| "Used in various performances (capoeira angola, caboclo, etc) and samba "
-#| "music, it is usually made of metal and filled with grains, pebbles or the "
-#| "like."
 msgid ""
 "Used in samba music, it is a small canister of metal or woven material, "
 "filled with beads, grains, pebbles or the like."
 msgstr ""
-"Usata in varie esibizioni (capoeira angola, caboclo, ecc.) e nella musica "
-"samba, è solitamente in metallo e riempita con cereali, ciottoli o simili."
+"Usato nella musica samba, è un piccolo contenitore in metallo o in materiale "
+"intessuto, riempito con perline, cereali, ciottoli o simili."
+
+#. name:repinique
+#: DB:instrument/description:722
+msgid ""
+"Used in samba schools of Rio de Janeiro and São Paulo baterias, its metal "
+"body is strung with a very tight nylon membrane, traditionally beaten with "
+"one stick and one hand."
+msgstr ""
 
 #. name:saron wayang
 #: DB:instrument/description:1010
@@ -7602,7 +7661,7 @@ msgid ""
 "Sundanese peoples."
 msgstr ""
 "Solitamente composto da 2-3 canne di bambù intagliate, appese a un telaio in "
-"legno o in bambù che viene agitato. È usato dai sundanesi sin dall'antichità."
+"legno o in bambù che viene scosso. È usato dai sundanesi sin dall'antichità."
 
 #. name:valved brass instruments
 #: DB:instrument/description:201
@@ -7844,6 +7903,22 @@ msgstr "Saó ôi (flauto muong)"
 #: DB:instrument/description:314
 msgid "trắng jâu bass form of trắng lu"
 msgstr "Versione basso del trắng lu."
+
+#~ msgid ""
+#~ "A tom-tom (or just tom) is a cylindrical drum with no snare, commonly "
+#~ "found in a standard drum set."
+#~ msgstr ""
+#~ "Detto anche tom, è un tamburo cilindrico senza rullante. Forma "
+#~ "comunemente parte di una batteria."
+
+#~ msgid "The repinique is a cylindrical drum from Brazil."
+#~ msgstr "Tamburo cilindrico brasiliano."
+
+#~ msgid ""
+#~ "The surdo is a large bass drum used in Brazilian music, most notably "
+#~ "samba."
+#~ msgstr ""
+#~ "Grande grancassa usata nella musica brasiliana e in particolare nel samba."
 
 #~ msgid "The tamborim is a small frame drum from Brazil."
 #~ msgstr "Piccolo tamburo a cornice brasiliano."

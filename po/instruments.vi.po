@@ -1,25 +1,27 @@
 #
 # Translators:
+# ebie <nhia0413@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2012-05-24 18:57+0000\n"
-"Last-Translator: FULL NAME <email address hidden>\n"
-"Language-Team: Vietnamese (http://app.transifex.com/musicbrainz/musicbrainz/"
-"language/vi/)\n"
+"PO-Revision-Date: 2026-11-30 08:13+0000\n"
+"Last-Translator: ebie <nhia0413@gmail.com>\n"
+"Language-Team: Vietnamese <https://translations.metabrainz.org/projects/"
+"musicbrainz/instruments/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: DB:instrument/name:438
 msgid "12 string guitar"
-msgstr ""
+msgstr "guitar 12 dây"
 
 #: DB:instrument/name:516
 msgid "17-string bass koto"
-msgstr ""
+msgstr "đàn koto 17 dây"
 
 #: DB:instrument/name:839
 msgctxt "Historical hybrid between English and German style concertinas"
@@ -91,7 +93,7 @@ msgstr ""
 
 #: DB:instrument/name:30
 msgid "French horn"
-msgstr ""
+msgstr "kèn cor (kèn French horn)"
 
 #: DB:instrument/name:838
 msgctxt "Bisonoric concertina"
@@ -100,7 +102,7 @@ msgstr ""
 
 #: DB:instrument/name:356
 msgid "German harp"
-msgstr ""
+msgstr "hạc cầm Đức"
 
 #: DB:instrument/name:901
 msgctxt "Modern 24-stringed stainless steel kora"
@@ -300,6 +302,11 @@ msgstr ""
 msgid "acoustic guitar"
 msgstr ""
 
+#: DB:instrument/name:1222
+msgctxt "Portuguese and Galician square frame drum"
+msgid "adufe"
+msgstr ""
+
 #: DB:instrument/name:65
 msgid "aeolian harp"
 msgstr ""
@@ -392,7 +399,7 @@ msgid "anvil"
 msgstr ""
 
 #: DB:instrument/name:583
-msgctxt "Three-toned samba whistle"
+msgctxt "Brazilian samba three-toned whistle"
 msgid "apito de samba"
 msgstr ""
 
@@ -1490,7 +1497,7 @@ msgstr ""
 
 #: DB:instrument/name:352
 msgid "electric harp"
-msgstr ""
+msgstr "hạc cầm điện"
 
 #: DB:instrument/name:389
 msgid "electric lap steel guitar"
@@ -1993,7 +2000,7 @@ msgstr ""
 
 #: DB:instrument/name:58
 msgid "harp"
-msgstr ""
+msgstr "hạc cầm"
 
 #: DB:instrument/name:681
 msgid "harp guitar"
@@ -2990,6 +2997,21 @@ msgctxt "Collection of end-blown pipes"
 msgid "pan flute"
 msgstr ""
 
+#: DB:instrument/name:1220
+msgctxt "Brazilian samba frame drum with jingles"
+msgid "pandeiro"
+msgstr ""
+
+#: DB:instrument/name:1223
+msgctxt "Bódran-like north-Brazilian frame drum"
+msgid "pandeirão"
+msgstr ""
+
+#: DB:instrument/name:1221
+msgctxt "Traditional Iberian and Basque frame drum"
+msgid "pandero"
+msgstr ""
+
 #: DB:instrument/name:315
 msgid "pang gu ly hu hmông"
 msgstr ""
@@ -3337,6 +3359,7 @@ msgid "repeater"
 msgstr ""
 
 #: DB:instrument/name:722
+msgctxt "Brazilian high tuned samba drum"
 msgid "repinique"
 msgstr ""
 
@@ -3820,6 +3843,7 @@ msgid "surbahar"
 msgstr ""
 
 #: DB:instrument/name:379
+msgctxt "Brazilian samba large drum"
 msgid "surdo"
 msgstr ""
 
@@ -3916,7 +3940,7 @@ msgid "talking drum"
 msgstr ""
 
 #: DB:instrument/name:723
-msgctxt "Brazilian samba framedrum"
+msgctxt "Brazilian samba frame drum"
 msgid "tamborim"
 msgstr ""
 
@@ -3945,6 +3969,11 @@ msgstr ""
 #: DB:instrument/name:829
 msgctxt "Indian drone long-necked frettless gourdlute"
 msgid "tanpura"
+msgstr ""
+
+#: DB:instrument/name:1224
+msgctxt "Large Brazilian cylindrical samba drum"
+msgid "tantã"
 msgstr ""
 
 #: DB:instrument/name:781
@@ -4115,6 +4144,7 @@ msgid "tololoche"
 msgstr ""
 
 #: DB:instrument/name:462
+msgctxt "Large bass drums used in drum-kits"
 msgid "tom-tom"
 msgstr ""
 
