@@ -2,11 +2,12 @@
 # Translators:
 # Anh Phan <email address hidden>, 2013
 # afterthemagic <nguyentuankhoi000@gmail.com>, 2026.
+# ebie <nhia0413@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2026-11-07 20:13+0000\n"
-"Last-Translator: afterthemagic <nguyentuankhoi000@gmail.com>\n"
+"PO-Revision-Date: 2026-11-30 08:13+0000\n"
+"Last-Translator: ebie <nhia0413@gmail.com>\n"
 "Language-Team: Vietnamese <https://translations.metabrainz.org/projects/"
 "musicbrainz/scripts/vi/>\n"
 "Language: vi\n"
@@ -14,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. frequency:1 iso_code:Afak
 #: DB:script/name:133
@@ -234,7 +235,7 @@ msgstr ""
 #. frequency:4 iso_code:Grek
 #: DB:script/name:22
 msgid "Greek"
-msgstr "Greek"
+msgstr "Chữ Hy Lạp"
 
 #. frequency:3 iso_code:Gujr
 #: DB:script/name:52
@@ -304,22 +305,22 @@ msgstr ""
 #. frequency:4 iso_code:Jpan
 #: DB:script/name:85
 msgid "Japanese"
-msgstr "Japanese"
+msgstr "Tiếng Nhật"
 
 #. frequency:3 iso_code:Hrkt
 #: DB:script/name:100
 msgid "Japanese syllabaries"
-msgstr ""
+msgstr "Âm tiết tiếng Nhật"
 
 #. frequency:1 iso_code:Java
 #: DB:script/name:73
 msgid "Javanese"
-msgstr "Javanese"
+msgstr "Tiếng Java"
 
 #. frequency:1 iso_code:Jurc
 #: DB:script/name:134
 msgid "Jurchen"
-msgstr ""
+msgstr "Chữ Nữ Chân"
 
 #. frequency:1 iso_code:Kthi
 #: DB:script/name:116
@@ -384,7 +385,7 @@ msgstr "Lao"
 #. frequency:4 iso_code:Latn
 #: DB:script/name:28
 msgid "Latin"
-msgstr "Latin"
+msgstr "Chữ Latinh"
 
 #. frequency:1 iso_code:Latf
 #: DB:script/name:30
@@ -489,7 +490,7 @@ msgstr ""
 #. frequency:3 iso_code:Mong
 #: DB:script/name:17
 msgid "Mongolian"
-msgstr "Mongolian"
+msgstr "Chữ Mông Cổ"
 
 #. frequency:1 iso_code:Moon
 #: DB:script/name:119
@@ -684,7 +685,7 @@ msgstr ""
 #. frequency:2 iso_code:Syrc
 #: DB:script/name:12
 msgid "Syriac"
-msgstr "Syriac"
+msgstr "Chữ Syriac"
 
 #. frequency:1 iso_code:Syrn
 #: DB:script/name:13
@@ -704,7 +705,7 @@ msgstr ""
 #. frequency:2 iso_code:Tglg
 #: DB:script/name:76
 msgid "Tagalog"
-msgstr ""
+msgstr "Chữ Tagalog"
 
 #. frequency:2 iso_code:Tagb
 #: DB:script/name:79
@@ -714,17 +715,17 @@ msgstr ""
 #. frequency:2 iso_code:Tale
 #: DB:script/name:66
 msgid "Tai Le"
-msgstr ""
+msgstr "Chữ Tai Le"
 
 #. frequency:1 iso_code:Lana
 #: DB:script/name:117
 msgid "Tai Tham"
-msgstr ""
+msgstr "Chữ Tai Tham"
 
 #. frequency:1 iso_code:Tavt
 #: DB:script/name:127
 msgid "Tai Viet"
-msgstr ""
+msgstr "Chữ Thái Việt Nam"
 
 #. frequency:1 iso_code:Takr
 #: DB:script/name:139
@@ -734,7 +735,7 @@ msgstr ""
 #. frequency:3 iso_code:Taml
 #: DB:script/name:61
 msgid "Tamil"
-msgstr "Tamil"
+msgstr "Chữ Tamil"
 
 #. frequency:1 iso_code:Tang
 #: DB:script/name:140
@@ -744,7 +745,7 @@ msgstr ""
 #. frequency:3 iso_code:Telu
 #: DB:script/name:59
 msgid "Telugu"
-msgstr "Telugu"
+msgstr "Chữ Telugu"
 
 #. frequency:1 iso_code:Teng
 #: DB:script/name:44
@@ -759,12 +760,12 @@ msgstr ""
 #. frequency:4 iso_code:Thai
 #: DB:script/name:65
 msgid "Thai"
-msgstr "Thai"
+msgstr "Chữ Thái"
 
 #. frequency:3 iso_code:Tibt
 #: DB:script/name:55
 msgid "Tibetan"
-msgstr "Tibetan"
+msgstr "Chữ Tạng"
 
 #. frequency:3 iso_code:Tfng
 #: DB:script/name:10
@@ -784,7 +785,7 @@ msgstr ""
 #. frequency:2 iso_code:Vaii
 #: DB:script/name:91
 msgid "Vai"
-msgstr "Vai"
+msgstr "Chữ Vai"
 
 #. frequency:1 iso_code:Visp
 #: DB:script/name:39

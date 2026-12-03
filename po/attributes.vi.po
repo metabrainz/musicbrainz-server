@@ -1,17 +1,19 @@
 #
 # Translators:
+# ebie <nhia0413@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2012-05-24 18:52+0000\n"
-"Last-Translator: FULL NAME <email address hidden>\n"
-"Language-Team: Vietnamese (http://app.transifex.com/musicbrainz/musicbrainz/"
-"language/vi/)\n"
+"PO-Revision-Date: 2026-11-30 08:13+0000\n"
+"Last-Translator: ebie <nhia0413@gmail.com>\n"
+"Language-Team: Vietnamese <https://translations.metabrainz.org/projects/"
+"musicbrainz/attributes/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. name:Motet
 #: DB:work_type/description:9
@@ -226,6 +228,8 @@ msgid ""
 "A (usually green) space kept available for recreation in an otherwise built "
 "and populated area."
 msgstr ""
+"Một không gian giải trí, thường có cây xanh, trong một khu vực được phát "
+"triển và có cư dân sinh sống."
 
 #. name:CD-i
 #: DB:medium_format/description:209
@@ -235,6 +239,9 @@ msgid ""
 "in the 1990s including, in some cases, music releases with accompanying "
 "video content."
 msgstr ""
+"Một thể loại CD kết hợp dữ liệu/video và âm thanh, dùng trong thập niên 90 "
+"cho nhiều mục đích khác nhau, bao gồm nhạc được phát hành với video đi cùng "
+"(trong một vài trường hợp)."
 
 #. name:Mixed Mode CD
 #: DB:medium_format/description:129
@@ -244,6 +251,9 @@ msgid ""
 "often in the first track, that will have to be skipped in many audio "
 "players. Relatively common in old video game CDs."
 msgstr ""
+"Loại CD chứa âm thanh và dữ liệu trong cùng một phiên ghi. Dữ liệu thường ở "
+"bài đầu tiên và phải bị bấm bỏ qua trong nhiều đầu phát nhạc. Thường thấy ở "
+"các CD game cũ."
 
 #. name:Enhanced CD
 #: DB:medium_format/description:42
@@ -253,6 +263,9 @@ msgid ""
 "they are properly separated, audio players will not try to play the data "
 "session and it won't be part of the disc ID for the CD."
 msgstr ""
+"Loại CD chứa hai phiên ghi, một phiên ghi âm thanh và một phiên ghi dữ liệu. "
+"Do hai phiên này được tách ra rõ ràng, các đầu phát nhạc sẽ không đọc phiên "
+"dữ liệu và nó sẽ không thuộc ID đĩa của CD đó."
 
 #. name:DJ-mix
 #: DB:release_group_secondary_type/description:8
@@ -264,6 +277,10 @@ msgid ""
 "manner, and the DJ who does this modification is usually (although not "
 "always) credited in a fairly prominent way."
 msgstr ""
+"DJ-mix là một chuỗi các bản thu âm được phát nối tiếp nhau, mỗi bản được "
+"điều chỉnh để hòa quyện vào thành một dòng nhạc liền mạch. Một sản phẩm DJ-"
+"mix yêu cầu các bản thu âm phải được điều chỉnh, và người DJ làm việc này "
+"thường (không luôn luôn) được ghi nhận rõ ràng."
 
 #: DB:work_attribute_type_allowed_value/value:794
 msgctxt "work_attribute_type_allowed_value"
@@ -312,7 +329,7 @@ msgstr ""
 #: DB:release_packaging/description:19
 msgctxt "release_packaging"
 msgid "A box usually containing multiple discs as part of a boxed set."
-msgstr ""
+msgstr "Thông thường là hộp chứa nhiều đĩa trong một bộ hộp."
 
 #. name:Cantata
 #: DB:work_type/description:3
@@ -3129,7 +3146,7 @@ msgstr ""
 #: DB:instrument_type/name:4
 msgctxt "instrument_type"
 msgid "Electronic instrument"
-msgstr ""
+msgstr "Nhạc cụ điện tử"
 
 #: DB:medium_format/name:42
 msgctxt "medium_format"
