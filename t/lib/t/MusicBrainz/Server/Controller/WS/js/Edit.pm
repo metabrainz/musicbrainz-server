@@ -323,6 +323,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 822093,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 2,
@@ -331,6 +332,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 322933,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 3,
@@ -339,6 +341,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 411573,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 4,
@@ -347,6 +350,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 393000,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 5,
@@ -355,6 +359,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 379226,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 6,
@@ -363,6 +368,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 441240,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 7,
@@ -371,6 +377,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 386026,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 8,
@@ -379,6 +386,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 456266,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 9,
@@ -387,6 +395,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 451133,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
             ],
         },
@@ -404,6 +413,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 92666,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 2,
@@ -412,6 +422,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 2138333,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
                 {
                     position        => 3,
@@ -420,6 +431,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 333826,
                     artist_credit   => $artist_credit,
                     recording_gid   => undef,
+                    video           => 0,
                 },
             ],
         },
@@ -533,6 +545,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 92666,
                     artist_credit   => $artist_credit,
                     recording_gid   => $medium2->tracks->[0]->recording->gid,
+                    video           => 0,
                 },
                 {
                     id              => $medium2->tracks->[1]->id,
@@ -542,6 +555,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 2138333,
                     artist_credit   => $artist_credit,
                     recording_gid   => $medium2->tracks->[1]->recording->gid,
+                    video           => 1,
                 },
                 {
                     id              => $medium2->tracks->[2]->id,
@@ -551,6 +565,7 @@ test 'previewing/creating/editing a release group and release' => sub {
                     length          => 333826,
                     artist_credit   => $artist_credit,
                     recording_gid   => $medium2->tracks->[2]->recording->gid,
+                    video           => 0,
                 },
             ],
         },
@@ -615,6 +630,11 @@ test 'previewing/creating/editing a release group and release' => sub {
                     artist_credit => $cleaned_artist_credit,
                     is_data_track => 0,
                 },
+            ],
+            video_track_mask => [
+                0,
+                1,
+                0,
             ],
         },
         old => ignore(),
