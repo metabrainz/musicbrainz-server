@@ -979,6 +979,14 @@ sub external_search
             $self->c->model('Area')->load_containment(@areas);
         }
 
+        if ($type eq 'label')
+        {
+            my @entities = map { $_->entity } @results;
+            my @areas = grep { defined $_ } map { $_->area } @entities;
+            $self->c->model('Area')->load_ids(@areas);
+            $self->c->model('Area')->load_containment(@areas);
+        }
+
         if ($type eq 'artist')
         {
             my @entities = map { $_->entity } @results;

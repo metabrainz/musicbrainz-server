@@ -182,6 +182,9 @@ sub direct : Private
     elsif ($type eq 'label') {
         $c->model('LabelType')->load(@entities);
         $c->model('Area')->load(@entities);
+        my @areas = uniq_by { refaddr $_ }
+            grep { defined $_ } map { $_->area } @entities;
+        $c->model('Area')->load_containment(@areas);
     }
     elsif ($type eq 'recording') {
         my %recording_releases_map = $c->model('Release')->find_by_recordings(map {
