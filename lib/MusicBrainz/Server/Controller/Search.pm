@@ -158,7 +158,7 @@ sub direct : Private
 
     if ($type eq 'artist') {
         $c->model('Artist')->load_related_info(@entities);
-        my @areas = uniq_by { refaddr $_ }
+        my @areas = uniq_by { refaddr $_ } grep { defined $_ }
             map { ($_->area, $_->begin_area, $_->end_area) } @entities;
         $c->model('Area')->load_containment(@areas);
     }
@@ -182,6 +182,9 @@ sub direct : Private
     elsif ($type eq 'label') {
         $c->model('LabelType')->load(@entities);
         $c->model('Area')->load(@entities);
+        my @areas = uniq_by { refaddr $_ }
+            grep { defined $_ } map { $_->area } @entities;
+        $c->model('Area')->load_containment(@areas);
     }
     elsif ($type eq 'recording') {
         my %recording_releases_map = $c->model('Release')->find_by_recordings(map {
