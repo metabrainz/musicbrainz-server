@@ -158,7 +158,7 @@ sub direct : Private
 
     if ($type eq 'artist') {
         $c->model('Artist')->load_related_info(@entities);
-        my @areas = uniq_by { refaddr $_ }
+        my @areas = uniq_by { refaddr $_ } grep { defined $_ }
             map { ($_->area, $_->begin_area, $_->end_area) } @entities;
         $c->model('Area')->load_containment(@areas);
     }
