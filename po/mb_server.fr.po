@@ -65,14 +65,14 @@
 # BlueCamille <BlueCamille@users.noreply.translations.metabrainz.org>, 2024.
 # Dibou <doc@boudon.nom.fr>, 2024.
 # mr_monkey <mr_monkey@users.noreply.translations.metabrainz.org>, 2026.
+# DarkAdonis <nouveau-elyasfandi@pm.me>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 18:10+0100\n"
-"PO-Revision-Date: 2026-06-11 02:12+0000\n"
-"Last-Translator: mr_monkey "
-"<mr_monkey@users.noreply.translations.metabrainz.org>\n"
+"PO-Revision-Date: 2026-12-04 13:13+0000\n"
+"Last-Translator: DarkAdonis <nouveau-elyasfandi@pm.me>\n"
 "Language-Team: French <https://translations.metabrainz.org/projects/"
 "musicbrainz/server/fr/>\n"
 "Language: fr\n"
@@ -81,7 +81,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
 "1000000 == 0) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: ../root/components/common-macros.tt:11
 msgid " ({text})"
@@ -2763,13 +2763,6 @@ msgstr ""
 "(en anglais)} pour plus d’information sur les filtres disponibles."
 
 #: ../root/release/edit/information.tt:393
-#, fuzzy
-#| msgid ""
-#| "This release status should be used for unofficial translations and "
-#| "transliterations of tracklists and release titles, and does not denote a "
-#| "separate real release. It should not be used to denote bootlegs, mixtape/"
-#| "street albums, demos, or digital albums. Be sure to link to the "
-#| "corresponding real release with the {url|transl(iter)ation relationship}."
 msgid ""
 "The pseudo‐release status should be used for unofficial translations and "
 "transliterations of tracklists and release titles, and does not denote a "
@@ -2781,8 +2774,9 @@ msgstr ""
 "translittérations non officielles de listes de piste et de titres de "
 "parution, et n’indique pas une vraie parution séparée. Il ne devrait pas "
 "être utilisé pour indiquer les enregistrements pirates, albums « mixtape/"
-"street », démos ou albums numériques. Assurez-vous de faire le lien vers la "
-"vraie parution correspondante avec la {url|relation de translittération}."
+"street album », démos ou albums numériques. Assurez-vous de faire le lien "
+"vers la vraie parution correspondante avec la {url|relation de "
+"translittération}."
 
 #: ../root/release/edit/information.tt:554
 #, fuzzy
