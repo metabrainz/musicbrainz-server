@@ -46,6 +46,22 @@ ws_test 'genre lookup, inc=aliases+annotation',
     </genre>
 </metadata>';
 
+ws_test 'genre lookup, inc=url-rels',
+    '/genre/51cfaac4-6696-480b-8f1b-27cfc789109c?inc=url-rels' =>
+    '<?xml version="1.0" encoding="UTF-8"?>
+<metadata xmlns="http://musicbrainz.org/ns/mmd-2.0#">
+    <genre id="51cfaac4-6696-480b-8f1b-27cfc789109c">
+        <name>grime</name>
+        <disambiguation>stuff</disambiguation>
+        <relation-list target-type="url">
+            <relation type="wikidata" type-id="11a13c3b-15cb-4c1c-accc-0417f7f2019b">
+                <target id="2b398b9c-a784-46cc-b4b1-c8bb78c12e04">https://www.wikidata.org/wiki/Q1319219</target>
+                <direction>forward</direction>
+            </relation>
+        </relation-list>
+    </genre>
+</metadata>';
+
 };
 
 1;

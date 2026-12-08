@@ -55,4 +55,36 @@ test 'genre lookup with aliases and annotation' => sub {
     };
 };
 
+test 'genre lookup with URL relationships' => sub {
+
+    MusicBrainz::Server::Test->prepare_test_database(shift->c, '+webservice');
+
+    ws_test_json 'genre lookup, inc=url-rels',
+    '/genre/51cfaac4-6696-480b-8f1b-27cfc789109c?inc=url-rels' => {
+        id => '51cfaac4-6696-480b-8f1b-27cfc789109c',
+        name => 'grime',
+        disambiguation => 'stuff',
+        relations => [
+            {
+                attributes => [],
+                'attribute-values' => {},
+                'attribute-ids' => {},
+                begin => JSON::null,
+                end => JSON::null,
+                ended => JSON::false,
+                direction => 'forward',
+                'source-credit' => '',
+                'target-credit' => '',
+                'target-type' => 'url',
+                type => 'wikidata',
+                'type-id' => '11a13c3b-15cb-4c1c-accc-0417f7f2019b',
+                url => {
+                    id => '2b398b9c-a784-46cc-b4b1-c8bb78c12e04',
+                    resource => 'https://www.wikidata.org/wiki/Q1319219',
+                },
+            },
+        ],
+    };
+};
+
 1;
