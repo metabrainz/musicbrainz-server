@@ -107,7 +107,7 @@ sub genre_all : Chained('base') PathPart('all') {
 
     my $genre_list;
     if ($c->stash->{args}{fmt} eq 'txt') {
-        # If fmt=txt, limit and offset are ignored.
+        # If fmt=txt, limit, offset and inc are ignored.
         $genre_list = $c->model('Genre')->get_all_names;
     } else {
         my ($genres, $hits) =
