@@ -98,7 +98,7 @@ test 'Test genre list includes' => sub {
         <text>this is a genre annotation</text>
       </annotation>
       <alias-list count="1">
-        <alias locale="en" sort-name="dirt">dirt</alias>
+        <alias locale="en" sort-name="dirt" type="Genre name" type-id="61e89fea-acce-3908-a590-d999dc627ac9">dirt</alias>
       </alias-list>
     </genre>
     <genre id="a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3">
