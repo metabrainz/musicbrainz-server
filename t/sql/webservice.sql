@@ -151,9 +151,9 @@ INSERT INTO event (begin_date_day, begin_date_month, begin_date_year, cancelled,
 INSERT INTO link (attribute_count, begin_date_day, begin_date_month, begin_date_year, created, end_date_day, end_date_month, end_date_year, ended, id, link_type) VALUES (0, NULL, NULL, NULL, '2011-01-18 15:31:00.495651+00', NULL, NULL, NULL, '0', 52512, 798);
 INSERT INTO l_artist_event (edits_pending, entity0, entity1, id, last_updated, link) VALUES (0, 398598, 8, 201, '2011-01-18 15:31:00.495651+00', 52512);
 
-INSERT INTO event_alias (id, event, name, sort_name) VALUES
-    (1, 7, 'El Festival Cool', 'Festival Cool, El'),
-    (2, 7, 'Warm Festival', 'Warm Festival');
+INSERT INTO event_alias (id, event, name, sort_name, type) VALUES
+    (1, 7, 'El Festival Cool', 'Festival Cool, El', 1),
+    (2, 7, 'Warm Festival', 'Warm Festival', NULL);
 
 -- Instruments
 

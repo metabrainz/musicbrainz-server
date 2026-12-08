@@ -55,15 +55,6 @@ sub event_toplevel {
     $c->model('Event')->annotation->load_latest(@events)
         if $inc->annotation;
 
-    if ($inc->aliases) {
-        my $aliases = $c->model('Event')->alias->find_by_entity_ids(
-            map { $_->id } @events,
-        );
-        for (@events) {
-            $stash->store($_)->{aliases} = $aliases->{$_->id};
-        }
-    }
-
     $self->load_relationships($c, $stash, @events);
 }
 
