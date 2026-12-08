@@ -58,14 +58,7 @@ sub genre_toplevel {
     $c->model('Genre')->annotation->load_latest(@genres)
         if $inc->annotation;
 
-    if ($inc->aliases) {
-        my $aliases = $c->model('Genre')->alias->find_by_entity_ids(
-            map { $_->id } @genres,
-        );
-        for (@genres) {
-            $stash->store($_)->{aliases} = $aliases->{$_->id};
-        }
-    }
+    $self->linked_genres($c, $stash, $genres);
 
     $self->load_relationships($c, $stash, @genres);
 }
