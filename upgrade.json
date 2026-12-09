@@ -277,7 +277,8 @@
       "20260602-new-sitemaps-indexes.sql",
       "20260623-mbs-12379.sql",
       "20260723-mbs-14386.sql",
-      "20260818-mbs-14414.sql"
+      "20260818-mbs-14414.sql",
+      "20261120-tag-vote-count-indexes.sql"
     ],
     "master_and_standalone": [
       "20260818-mbs-14414-fks.sql"
