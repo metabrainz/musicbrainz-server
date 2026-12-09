@@ -47,7 +47,7 @@ ws_test 'event lookup, inc=aliases',
     <event type="Festival" type-id="b6ded574-b592-3f0e-b56e-5b5f06aa0678" id="eb668bdc-a928-49a1-beb7-8e37db2a5b65">
         <name>Cool Festival</name>
         <alias-list count="2">
-            <alias sort-name="Festival Cool, El">El Festival Cool</alias>
+            <alias sort-name="Festival Cool, El" type="Event name" type-id="412aac48-424b-3052-a314-1f926e8018c8">El Festival Cool</alias>
             <alias sort-name="Warm Festival">Warm Festival</alias>
         </alias-list>
     </event>
