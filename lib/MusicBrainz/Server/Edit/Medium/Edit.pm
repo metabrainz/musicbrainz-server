@@ -138,6 +138,7 @@ sub change_fields
         name => Optional[Str],
         format_id => Nullable[Int],
         tracklist => Optional[ArrayRef[track()]],
+        video_track_mask => Optional[ArrayRef[Bool]],
     ];
 }
 
@@ -149,6 +150,7 @@ sub initialize
 
     my $tracklist = delete $opts{tracklist};
     my $delete_tracklist = delete $opts{delete_tracklist};
+    my $video_track_mask = delete $opts{video_track_mask};
     my $data;
 
     $self->check_tracks_against_format($tracklist, $opts{format_id});
@@ -199,12 +201,17 @@ sub initialize
                 $data->{old}{tracklist} = $old;
                 $data->{new}{tracklist} = $new;
             }
+
+            $data->{old}{video_track_mask} = $self->video_track_mask($entity->tracks);
+            $data->{new}{video_track_mask} = $video_track_mask;
         } elsif ($tracklist && $delete_tracklist) {
             $self->c->model('Track')->load_for_mediums($entity);
             $self->c->model('ArtistCredit')->load($entity->all_tracks);
 
-            $data->{old}{tracklist} = tracks_to_hash($entity->tracks);
-            $data->{new}{tracklist} = [];
+            $data->{old}{tracklist}         = tracks_to_hash($entity->tracks);
+            $data->{old}{video_track_mask}  = $self->video_track_mask($entity->tracks);
+            $data->{new}{tracklist}         = [];
+            $data->{new}{video_track_mask}  = [];
         }
 
         MusicBrainz::Server::Edit::Exceptions::NoChanges->throw
@@ -422,7 +429,8 @@ sub accept {
         }
 
         my (@merged_row_ids, @merged_numbers, @merged_names, @merged_recordings,
-            @merged_lengths, @merged_artist_credits, @merged_is_data_tracks);
+            @merged_lengths, @merged_artist_credits, @merged_is_data_tracks,
+            @merged_video_track_mask);
 
         my %hashed_artist_credits;
         my $hash_artist_credit = sub {
@@ -453,6 +461,13 @@ sub accept {
                 die if $merged->{conflict};
                 push @$container, @{ $merged->{body} };
             }
+            my $merged = merge(
+                $self->data->{new}{video_track_mask},
+                $self->data->{old}{video_track_mask},
+                $self->video_track_mask($medium->tracks),
+            );
+            die if $merged->{conflict};
+            push @merged_video_track_mask, @{ $merged->{body} };
         }
         catch {
             MusicBrainz::Server::Edit::Exceptions::FailedDependency
@@ -466,7 +481,8 @@ sub accept {
             @merged_names == @merged_recordings &&
             @merged_recordings == @merged_lengths &&
             @merged_lengths == @merged_artist_credits &&
-            @merged_artist_credits == @merged_is_data_tracks
+            @merged_artist_credits == @merged_is_data_tracks &&
+            @merged_is_data_tracks == @merged_video_track_mask
         } 'Merged properties are all the same length';
 
         # Create the final merged tracklist
@@ -531,15 +547,27 @@ sub accept {
         # after all tracks are in their final places.
         $self->c->sql->do('SET CONSTRAINTS track_uniq_medium_position DEFERRED');
 
+        if (@final_tracklist ne @merged_video_track_mask) {
+            MusicBrainz::Server::Edit::Exceptions::GeneralError->throw(
+                'Video track mask length ' . @merged_video_track_mask . ' must match track list length ' . @final_tracklist,
+            );
+        }
+
         # Create tracks and recordings
         my %tracks_reused;
-        for my $track (@final_tracklist) {
+        for my $i (0 .. $#final_tracklist) {
+            my $track = $final_tracklist[$i];
+            my $video_track = $merged_video_track_mask[$i];
+
             $track->{artist_credit_id} = $self->c->model('ArtistCredit')->find_or_insert(
                 $track->{artist_credit});
 
             if (!$track->{recording_id}) {
                 $track->{recording_id} = $self->c->model('Recording')->insert({
-                    %$track, artist_credit => $track->{artist_credit_id} })->{id};
+                    %$track,
+                    video => $video_track,
+                    artist_credit => $track->{artist_credit_id},
+                })->{id};
 
                 # We are in the processing of closing this edit. The edit exists, so we need to add a new link
                 $self->c->model('Edit')->add_link('recording', $track->{recording_id}, $self->id);
@@ -645,6 +673,14 @@ sub recording_ids
         map { $_->{recording_id} }
         @{ $self->data->{new}{tracklist} },
         @{ $self->data->{old}{tracklist} };
+}
+
+sub video_track_mask
+{
+    my ($self, $tracks) = @_;
+    $self->c->model('Recording')->load(@$tracks);
+
+    [ map { $_->{recording}->{video} } @$tracks ];
 }
 
 before restore => sub {

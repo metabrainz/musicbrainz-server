@@ -412,7 +412,14 @@ sub process_medium {
             return Track->new(%$track);
         };
 
-        $data->{tracklist} = [ map { $process_track->($_) } @tracks ];
+        $data->{tracklist}          = [ map { $process_track->($_) } @tracks ];
+        $data->{video_track_mask}   = [ map { boolean_from_json delete $_->{video} } @tracks ];
+
+        if (@{$data->{tracklist}} ne @{$data->{video_track_mask}}) {
+            MusicBrainz::Server::Edit::Exceptions::GeneralError->throw(
+                'Video track mask length ' . @{$data->{video_track_mask}} . ' must match track list length ' . @{$data->{tracklist}},
+            );
+        }
     }
 }
 
