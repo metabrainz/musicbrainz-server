@@ -4,11 +4,16 @@ use MooseX::Role::Parameterized;
 use namespace::autoclean;
 
 use HTTP::Status qw( :constants );
-use List::AllUtils qw( first );
+use List::AllUtils qw( first max );
 use Scalar::Util qw( looks_like_number );
 
 use DBDefs;
 use MusicBrainz::Server::Constants qw( %ENTITIES );
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
+    beginner_limit_error
+    detach_if_beginner_limit_reached
+    remaining_edits
+);
 use MusicBrainz::Server::ControllerUtils::Delete qw( cancel_or_action );
 use MusicBrainz::Server::Entity::Util::JSON qw( to_json_array );
 use MusicBrainz::Server::Translation qw( l );
@@ -201,6 +206,13 @@ role {
 
         $self->_darkened_check($c, $entity);
 
+        unless ($c->form_posted) {
+            detach_if_beginner_limit_reached(
+                $c,
+                edit_types => [$params->add_art_edit_type],
+            );
+        }
+
         my ($all_artwork) = $self->_load_artwork($c, $entity);
 
         my $artwork_id = $art_archive_model->fresh_id;
@@ -236,7 +248,18 @@ role {
             $accept =~ m{\bapplication/json\b};
 
         if ($c->form_posted_and_valid($form)) {
+            my $limit_error;
+
             $c->model('MB')->with_transaction(sub {
+                $limit_error = beginner_limit_error(
+                    $c,
+                    edit_types => [
+                        ($params->add_art_edit_type) x max(1, remaining_edits($c)),
+                    ],
+                    lock => 1,
+                );
+                return if $limit_error;
+
                 $self->_insert_edit(
                     $c, $form,
                     edit_type => $params->add_art_edit_type,
@@ -255,7 +278,10 @@ role {
                 );
             });
 
-            unless ($returning_json) {
+            if ($limit_error) {
+                $form->field('id')->push_errors($limit_error);
+                $c->response->status(HTTP_FORBIDDEN);
+            } elsif (!$returning_json) {
                 $self->_redirect_to_entity_art_page($c, $entity);
                 $c->detach;
             }

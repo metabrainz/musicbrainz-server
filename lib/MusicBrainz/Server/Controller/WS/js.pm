@@ -14,7 +14,7 @@ use HTTP::Status qw( :constants );
 use Digest::MD5 qw( md5_hex );
 use IO::Compress::Gzip qw( gzip $GzipError );
 use JSON qw( encode_json decode_json );
-use List::AllUtils qw( part uniq_by );
+use List::AllUtils qw( max part uniq_by );
 use LWP::UserAgent;
 use MusicBrainz::Errors qw(
     build_request_and_user_context
@@ -32,8 +32,14 @@ use MusicBrainz::Server::Constants qw(
     $CONTACT_URL
     $ADDING_NOTES_DISABLED_FLAG
     $EDITING_DISABLED_FLAG
+    $EDIT_EVENT_ADD_EVENT_ART
+    $EDIT_RELEASE_ADD_COVER_ART
     $SPAMMER_FLAG
     $VOTING_DISABLED_FLAG
+);
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
+    beginner_limit_error
+    remaining_edits
 );
 use MusicBrainz::Server::ControllerUtils::JSON qw( serialize_pager );
 use MusicBrainz::Server::Translation qw( l );
@@ -335,6 +341,7 @@ sub cover_art_upload : Chained('root') PathPart('cover-art-upload') Args(1)
     $self->_art_upload(
         $c,
         $gid,
+        add_art_edit_type => $EDIT_RELEASE_ADD_COVER_ART,
         art_archive_model => $c->model('CoverArtArchive'),
         art_archive_owner => 'caa@musicbrainz.org',
         bad_owner_message => l(
@@ -354,6 +361,7 @@ sub event_art_upload : Chained('root') PathPart('event-art-upload') Args(1)
     $self->_art_upload(
         $c,
         $gid,
+        add_art_edit_type => $EDIT_EVENT_ADD_EVENT_ART,
         art_archive_model => $c->model('EventArtArchive'),
         art_archive_owner => 'eventartarchive@metabrainz.org',
         bad_owner_message => l(
@@ -370,6 +378,15 @@ sub _art_upload {
     my ($self, $c, $gid, %opts) = @_;
 
     $self->cookie_login_or_error($c, 'not logged in');
+
+    if (my $limit_error = beginner_limit_error(
+        $c,
+        edit_types => [
+            ($opts{add_art_edit_type}) x max(1, remaining_edits($c)),
+        ],
+    )) {
+        $self->detach_with_error($c, { message => $limit_error }, HTTP_FORBIDDEN);
+    }
 
     my $art_archive_model = $opts{art_archive_model};
     my $art_archive_owner = $opts{art_archive_owner};

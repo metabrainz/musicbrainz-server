@@ -553,6 +553,7 @@ sub WS_TRACK_LIMIT { 500 }
 sub REQUIRE_LOGIN_FOR_VIEWING { 0 }
 
 sub BEGINNER_DAILY_RELEASE_ADD_LIMIT { undef }
+sub BEGINNER_DAILY_COVER_ART_ADD_LIMIT { undef }
 
 ################################################################################
 # Profiling

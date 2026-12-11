@@ -27,6 +27,7 @@ use MusicBrainz::Server::Constants qw(
     :vote
     $AUTO_EDITOR_FLAG
     $BEGINNER_FLAG
+    $EDIT_RELEASE_ADD_COVER_ART
     $EDIT_RELEASE_CREATE
     $EDIT_RELEASEGROUP_CREATE
     $UNTRUSTED_FLAG
@@ -366,6 +367,12 @@ my @BEGINNER_DAILY_LIMITS = (
         setting => 'BEGINNER_DAILY_RELEASE_ADD_LIMIT',
         edit_type => $EDIT_RELEASE_CREATE,
         also_applies_to => [$EDIT_RELEASEGROUP_CREATE],
+    },
+    {
+        kind => 'cover_art',
+        setting => 'BEGINNER_DAILY_COVER_ART_ADD_LIMIT',
+        edit_type => $EDIT_RELEASE_ADD_COVER_ART,
+        also_applies_to => [],
     },
 );
 

@@ -13,11 +13,28 @@ use MusicBrainz::Server::Translation qw( l ln );
 
 use Sub::Exporter -setup => {
     exports => [qw(
+        beginner_limit_error
         beginner_limit_message
         beginner_limit_warning
         detach_if_beginner_limit_reached
+        remaining_edits
     )],
 };
+
+sub remaining_edits {
+    my ($c) = @_;
+
+    my $value = $c->req->header('MB-Remaining-Edits');
+    return defined $value && $value =~ /^[0-9]{1,9}$/ ? 0 + $value : 0;
+}
+
+sub beginner_limit_error {
+    my ($c, %opts) = @_;
+
+    my $exceeded = $c->model('Edit')->beginner_limit_exceeded($c->user, %opts)
+        or return undef;
+    return beginner_limit_message($c->user, $exceeded);
+}
 
 sub detach_if_beginner_limit_reached {
     my ($c, %opts) = @_;
@@ -81,14 +98,21 @@ sub beginner_limit_message {
         time => _format_wait($status->{wait}),
     );
 
+    if ($status->{kind} eq 'release') {
+        return l(
+            'As a {beginner_doc|beginner editor}, you are limited to {num} new releases added per day. You can add a new release in {time}. In the meantime, consider improving the {added|releases you have already added} by submitting additional information such as {relationships_doc|relationships}, {cover_art_doc|cover art}, or genres.',
+            {
+                %args,
+                added => _link(_added_releases_url($editor)),
+                relationships_doc => _link('/doc/How_to_Use_the_Relationship_Editor'),
+                cover_art_doc => _link('/doc/How_to_Add_Cover_Art'),
+            },
+        );
+    }
+
     return l(
-        'As a {beginner_doc|beginner editor}, you are limited to {num} new releases added per day. You can add a new release in {time}. In the meantime, consider improving the {added|releases you have already added} by submitting additional information such as {relationships_doc|relationships}, {cover_art_doc|cover art}, or genres.',
-        {
-            %args,
-            added => _link(_added_releases_url($editor)),
-            relationships_doc => _link('/doc/How_to_Use_the_Relationship_Editor'),
-            cover_art_doc => _link('/doc/How_to_Add_Cover_Art'),
-        },
+        'As a {beginner_doc|beginner editor}, you are limited to {num} new cover art images added per day. You can add new cover art in {time}.',
+        \%args,
     );
 }
 

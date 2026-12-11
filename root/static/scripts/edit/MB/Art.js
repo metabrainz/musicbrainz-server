@@ -14,6 +14,7 @@ import ko from 'knockout';
 import '../../../lib/jquery.ui/ui/jquery-ui.custom.js';
 
 import image404Url from '../../../images/image404-125.png';
+import {REMAINING_EDITS_HEADER} from '../../common/constants.js';
 import MB from '../../common/MB.js';
 import {getCatalystContext} from '../../common/utility/catalyst.js';
 
@@ -217,7 +218,7 @@ MB.Art.file_data_uri = function (file) {
   return deferred.promise();
 };
 
-MB.Art.sign_upload = function (fileUpload, gid, mimeType) {
+MB.Art.sign_upload = function (fileUpload, gid, mimeType, remainingEdits) {
   var deferred = $.Deferred();
 
   const data = {mime_type: mimeType};
@@ -232,6 +233,7 @@ MB.Art.sign_upload = function (fileUpload, gid, mimeType) {
     data,
     dataType: 'json',
     cache: false,
+    headers: {[REMAINING_EDITS_HEADER]: String(remainingEdits)},
   });
 
   postfields.fail(function (jqxhr, status, error) {
@@ -303,6 +305,7 @@ MB.Art.submit_edit = function (
   postfields,
   mimeType,
   position,
+  remainingEdits,
 ) {
   var deferred = $.Deferred();
 
@@ -355,6 +358,7 @@ MB.Art.submit_edit = function (
 
   xhr.open('POST', $(`#${formName}`).attr('action'));
   xhr.setRequestHeader('Accept', 'application/json');
+  xhr.setRequestHeader(REMAINING_EDITS_HEADER, String(remainingEdits));
   xhr.send(formdata);
 
   return deferred.promise();
@@ -408,7 +412,7 @@ MB.Art.FileUpload = function (file) {
       self.status(statuses.waiting);
     });
 
-  self.doUpload = function (gid, position) {
+  self.doUpload = function (gid, position, remainingEdits) {
     var deferred = $.Deferred();
 
     if (self.status() === 'done' || self.busy()) {
@@ -426,7 +430,7 @@ MB.Art.FileUpload = function (file) {
     self.validating.done(function (mimeType) {
       self.status(statuses.signing);
 
-      var signing = MB.Art.sign_upload(self, gid, mimeType);
+      var signing = MB.Art.sign_upload(self, gid, mimeType, remainingEdits);
       signing.fail(function (msg) {
         self.status(statuses.sign_error);
         deferred.reject(msg);
@@ -455,6 +459,7 @@ MB.Art.FileUpload = function (file) {
             postfields,
             mimeType,
             position,
+            remainingEdits,
           );
 
           submitting.fail(function (msg) {
@@ -520,9 +525,13 @@ MB.Art.UploadProcessViewModel = function () {
 
 
 MB.Art.process_upload_queue = function (gid, upvm, pos) {
-  var queue = upvm.files_to_upload().map(function (item) {
+  const files = upvm.files_to_upload();
+  var queue = files.map(function (item, index) {
     return function () {
-      return item.doUpload(gid, pos++);
+      const remainingEdits = files.slice(index).filter(
+        file => file.status() !== 'done',
+      ).length;
+      return item.doUpload(gid, pos++, remainingEdits);
     };
   });
 
