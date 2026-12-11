@@ -374,6 +374,12 @@ my @BEGINNER_DAILY_LIMITS = (
         edit_type => $EDIT_RELEASE_ADD_COVER_ART,
         also_applies_to => [],
     },
+    {
+        kind => 'edit',
+        setting => 'BEGINNER_DAILY_EDIT_LIMIT',
+        edit_type => undef,
+        also_applies_to => [],
+    },
 );
 
 sub recent_edit_expiries {
@@ -383,10 +389,11 @@ sub recent_edit_expiries {
         q{SELECT extract(epoch FROM open_time + interval '24 hours' - now())
             FROM edit
            WHERE editor = ?
-             AND type = ?
+             AND (?::integer IS NULL OR type = ?)
              AND open_time > now() - interval '24 hours'
         ORDER BY open_time},
         $editor_id,
+        $edit_type,
         $edit_type,
     );
 }
@@ -394,7 +401,7 @@ sub recent_edit_expiries {
 sub beginner_limit_statuses {
     my ($self, $editor, %opts) = @_;
 
-    return () unless $editor->is_beginner;
+    return () if $editor->id == $EDITOR_MODBOT || !$editor->is_beginner;
 
     my @limits = map {
         my $setting = $_->{setting};
@@ -427,14 +434,19 @@ sub beginner_limit_exceeded {
     my ($self, $editor, %opts) = @_;
 
     my @edit_types = @{ $opts{edit_types} // [] };
-    return undef unless @edit_types;
+    my $edit_count = @edit_types + ($opts{other_edits} // 0);
+    return undef unless $edit_count;
 
     for my $status ($self->beginner_limit_statuses($editor, lock => $opts{lock})) {
-        my $counted = grep { $_ == $status->{edit_type} } @edit_types;
-        my %also_applies_to = map { $_ => 1 } @{ $status->{also_applies_to} };
-        next unless $counted || any { $also_applies_to{$_} } @edit_types;
+        my $planned = $edit_count;
 
-        my $planned = max(1, $counted);
+        if (defined $status->{edit_type}) {
+            my $counted = grep { $_ == $status->{edit_type} } @edit_types;
+            my %also_applies_to = map { $_ => 1 } @{ $status->{also_applies_to} };
+            next unless $counted || any { $also_applies_to{$_} } @edit_types;
+            $planned = max(1, $counted);
+        }
+
         return { %$status, wait => $self->beginner_limit_wait($status, $planned) }
             if $status->{count} + $planned > $status->{limit};
     }

@@ -11,6 +11,7 @@ use MusicBrainz::Server::Constants qw(
     $EDIT_RECORDING_ADD_ISRCS
     $ACCESS_SCOPE_SUBMIT_ISRC
 );
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw( beginner_limit_text );
 use MusicBrainz::Server::Data::Utils qw( non_empty );
 use MusicBrainz::Server::Validation qw( is_valid_isrc is_guid );
 use MusicBrainz::Server::WebService::XML::XPath;
@@ -252,6 +253,9 @@ sub recording_submit : Private
                 }
                     catch {
                         my $err = $_;
+                        if (blessed($err) && $err->isa('MusicBrainz::Server::Edit::Exceptions::BeginnerLimitReached')) {
+                            $self->_error($c, beginner_limit_text($c->user, $err->status));
+                        }
                         unless (blessed($err) && $err->isa('MusicBrainz::Server::Edit::Exceptions::NoChanges')) {
                             # Ignore the NoChanges exception
                             die $err;

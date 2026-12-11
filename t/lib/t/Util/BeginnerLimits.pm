@@ -24,6 +24,7 @@ sub make_beginner {
 our @LIMIT_SETTINGS = qw(
     BEGINNER_DAILY_RELEASE_ADD_LIMIT
     BEGINNER_DAILY_COVER_ART_ADD_LIMIT
+    BEGINNER_DAILY_EDIT_LIMIT
 );
 
 sub wrap_beginner_limits {

@@ -9,7 +9,10 @@
 import ko from 'knockout';
 
 import {hex_sha1 as hexSha1} from '../../../lib/sha1/sha1.js';
-import {VIDEO_ATTRIBUTE_GID} from '../../common/constants.js';
+import {
+  REMAINING_EDITS_HEADER,
+  VIDEO_ATTRIBUTE_GID,
+} from '../../common/constants.js';
 import * as TYPES from '../../common/constants/editTypes.js';
 import linkedEntities from '../../common/linkedEntities.mjs';
 import {compactMap, sortByNumber} from '../../common/utility/arrays.js';
@@ -443,7 +446,7 @@ function editEndpoint(endpoint) {
     return editCopy;
   }
 
-  return function (data, context) {
+  return function (data, context, remainingEdits) {
     data.edits = data.edits.map(omitHash);
 
     return request({
@@ -451,6 +454,9 @@ function editEndpoint(endpoint) {
       url: endpoint,
       data: JSON.stringify(data),
       contentType: 'application/json; charset=utf-8',
+      headers: remainingEdits == null
+        ? {}
+        : {[REMAINING_EDITS_HEADER]: String(remainingEdits)},
     }, context || null);
   };
 }

@@ -45,6 +45,7 @@ export const cloneReleaseRelationshipEditorState:
       selectedWorks: null,
       showLoginMessage: null,
       submissionError: null,
+      submissionErrorCode: null,
       submissionInProgress: null,
     });
 

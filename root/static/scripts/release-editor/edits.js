@@ -521,6 +521,9 @@ releaseEditor.loadingEditPreviews = ko.observable(false);
 releaseEditor.beginnerLimits = ko.observable([]);
 
 function plannedBeginnerLimitEdits(status, editTypes) {
+  if (status.editType == null) {
+    return editTypes.length;
+  }
   const counted = editTypes.filter(
     editType => editType === status.editType,
   ).length;
@@ -612,7 +615,11 @@ releaseEditor.getEditPreviews = function () {
       previewRequest.abort();
     }
 
-    previewRequest = MBEdit.preview({edits: addedEdits})
+    previewRequest = MBEdit.preview(
+      {edits: addedEdits},
+      null,
+      releaseEditor.allEdits().length,
+    )
       .done(function (data) {
         const newPreviews = data.previews;
         if (data.beginnerLimits) {

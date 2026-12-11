@@ -2,6 +2,7 @@ package MusicBrainz::Server::ControllerUtils::BeginnerLimits;
 use strict;
 use warnings;
 
+use HTML::Entities qw( decode_entities );
 use List::AllUtils qw( max );
 use POSIX qw( ceil );
 use URI;
@@ -16,6 +17,7 @@ use Sub::Exporter -setup => {
         beginner_limit_error
         beginner_limit_message
         beginner_limit_warning
+        beginner_limit_text
         detach_if_beginner_limit_reached
         remaining_edits
     )],
@@ -110,8 +112,15 @@ sub beginner_limit_message {
         );
     }
 
+    if ($status->{kind} eq 'cover_art') {
+        return l(
+            'As a {beginner_doc|beginner editor}, you are limited to {num} new cover art images added per day. You can add new cover art in {time}.',
+            \%args,
+        );
+    }
+
     return l(
-        'As a {beginner_doc|beginner editor}, you are limited to {num} new cover art images added per day. You can add new cover art in {time}.',
+        'As a {beginner_doc|beginner editor}, you are limited to {num} edits entered per day. You can enter new edits in {time}.',
         \%args,
     );
 }
@@ -132,6 +141,10 @@ sub beginner_limit_warning {
             time => _format_wait($expiries[$index]),
         },
     );
+}
+
+sub beginner_limit_text {
+    return decode_entities(beginner_limit_message(@_) =~ s/<[^>]*>//gr);
 }
 
 1;

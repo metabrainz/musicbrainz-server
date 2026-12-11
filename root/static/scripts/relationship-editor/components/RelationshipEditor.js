@@ -546,21 +546,30 @@ export function runReducer(
 
 type ErrorMessagePropsT = {
   readonly error: string,
+  readonly isHtml?: boolean,
 };
 
 export const ErrorMessage:
   component(...ErrorMessagePropsT) =
     React.memo<ErrorMessagePropsT, React.MixedElement>(({
       error,
+      isHtml = false,
     }: ErrorMessagePropsT): React.MixedElement => (
     <div className="error">
       <strong className="error">
         {l('Oops, something went wrong!')}
       </strong>
       <br />
-      <pre style={{whiteSpace: 'pre-wrap'}}>
-        {error}
-      </pre>
+      {isHtml ? (
+        <pre
+          dangerouslySetInnerHTML={{__html: error}}
+          style={{whiteSpace: 'pre-wrap'}}
+        />
+      ) : (
+        <pre style={{whiteSpace: 'pre-wrap'}}>
+          {error}
+        </pre>
+      )}
     </div>
   ));
 

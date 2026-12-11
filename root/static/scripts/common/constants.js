@@ -333,6 +333,8 @@ export const RECORDING_OF_LINK_TYPE_GID: string =
 
 export const REMAINING_EDITS_HEADER = 'MB-Remaining-Edits';
 
+export const WS_EDIT_ERROR_BEGINNER_LIMIT = 3;
+
 export const RT_MIRROR = 2;
 
 export const TIME_ATTRIBUTE = 'ebd303c3-7f57-452a-aa3b-d780ebad868d';

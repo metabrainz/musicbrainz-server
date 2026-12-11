@@ -9,12 +9,13 @@
 
 import ErrorLayout from './ErrorLayout.js';
 
-type BeginnerLimitKindT = 'cover_art' | 'release';
+type BeginnerLimitKindT = 'cover_art' | 'edit' | 'release';
 
 component BeginnerLimitReached(kind: BeginnerLimitKindT, message: string) {
   const title = match (kind) {
     'cover_art' => l('Cover art limit reached'),
     'release' => l('Release limit reached'),
+    'edit' => l('Edit limit reached'),
   };
 
   return (

@@ -23,6 +23,7 @@ use MusicBrainz::Server::Constants qw(
 );
 use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
     beginner_limit_message
+    detach_if_beginner_limit_reached
 );
 use MusicBrainz::Server::ControllerUtils::SSL qw( ensure_ssl );
 use MusicBrainz::Server::Data::Utils qw(
@@ -506,6 +507,10 @@ sub begin : Private
         (!$c->user->has_confirmed_email_address || $c->user->is_editing_disabled))
     {
         $c->detach('/error_401');
+    }
+
+    if (exists $attributes->{Edit} && $c->user_exists && $c->req->method eq 'GET') {
+        detach_if_beginner_limit_reached($c, other_edits => 1);
     }
 
     if (DBDefs->DB_READ_ONLY && (exists $attributes->{Edit} ||

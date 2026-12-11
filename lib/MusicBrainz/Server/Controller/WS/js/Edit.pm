@@ -35,8 +35,10 @@ use MusicBrainz::Server::Constants qw(
     $WS_EDIT_RESPONSE_NO_CHANGES
 );
 use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
+    beginner_limit_error
     beginner_limit_message
     beginner_limit_warning
+    remaining_edits
 );
 use MusicBrainz::Server::ControllerUtils::Relationship qw( merge_link_attributes );
 use MusicBrainz::Server::Data::Utils qw(
@@ -65,6 +67,7 @@ use MusicBrainz::Server::Validation qw(
 );
 use MusicBrainz::Server::View::Base;
 use Readonly;
+use List::AllUtils qw( max );
 use Scalar::Util qw( looks_like_number );
 use Try::Tiny;
 use URI;
@@ -822,6 +825,20 @@ sub submit_edits {
     my @edits;
 
     $c->model('MB')->with_transaction(sub {
+        my @edit_types = map { $_->{edit_type} } @{ $data->{edits} };
+
+        if (my $limit_error = beginner_limit_error(
+            $c,
+            edit_types => \@edit_types,
+            other_edits => max(0, remaining_edits($c) - @edit_types),
+            lock => 1,
+        )) {
+            $c->forward('/ws/js/detach_with_error', [
+                { errorCode => $ERROR_BEGINNER_LIMIT, message => $limit_error },
+                HTTP_FORBIDDEN,
+            ]);
+        }
+
         @edits = $self->create_edits($c, $data);
 
         my $edit_note = $data->{editNote};
@@ -935,7 +952,10 @@ sub preview : Chained('edit') PathPart('preview') Edit {
             warning => beginner_limit_warning($_),
             message => beginner_limit_message($c->user, {
                 %$_,
-                wait => $c->model('Edit')->beginner_limit_wait($_, 1),
+                wait => $c->model('Edit')->beginner_limit_wait(
+                    $_,
+                    defined $_->{edit_type} ? 1 : max(1, remaining_edits($c)),
+                ),
             }),
         }
     } $c->model('Edit')->beginner_limit_statuses($c->user);
