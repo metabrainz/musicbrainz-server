@@ -2242,6 +2242,47 @@ limited_link_type_combinations: [
        only_valid_entity_types: ['artist', 'event', 'label', 'place', 'series'],
   },
   {
+                     input_url: 'https://www.dailymotion.com/video/x84hri',
+             input_entity_type: 'artist',
+    expected_relationship_type: undefined,
+       input_relationship_type: 'interview',
+limited_link_type_combinations: [
+                                  'interview',
+                                  'videochannel',
+                                ],
+       only_valid_entity_types: ['artist'],
+  },
+  {
+                     input_url: 'https://www.dailymotion.com/user/LYRIKALBESTIAL',
+             input_entity_type: 'artist',
+       input_relationship_type: 'interview',
+       only_valid_entity_types: [],
+                expected_error: {
+                                  error: 'Only video links are allowed as interviews.',
+                                  target: 'entity',
+                                },
+  },
+  {
+                     input_url: 'https://www.dailymotion.com/video/x84hri',
+             input_entity_type: 'artist',
+       input_relationship_type: 'videochannel',
+       only_valid_entity_types: [],
+                expected_error: {
+                                  error: 'Please link to a channel, not a specific video.',
+                                  target: 'relationship',
+                                },
+  },
+  {
+                     input_url: 'https://www.dailymotion.com/video/x84hri',
+             input_entity_type: 'event',
+       input_relationship_type: 'videochannel',
+       only_valid_entity_types: [],
+                expected_error: {
+                                  error: 'Please link to a channel, not a specific video.',
+                                  target: 'entity',
+                                },
+  },
+  {
                      input_url: 'http://www.dailymotion.com/video/xyztuvw_useless-slug?start=42',
              input_entity_type: 'recording',
     expected_relationship_type: 'streamingfree',
