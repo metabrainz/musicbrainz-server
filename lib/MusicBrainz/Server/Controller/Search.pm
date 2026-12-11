@@ -49,11 +49,6 @@ sub search : Path('')
                 if $form->field('method')->value eq 'direct';
             $c->forward('external');
         }
-        elsif ($type eq 'tag')
-        {
-            $form->field('method')->value('direct');
-            $c->forward('direct');
-        }
         elsif ($type eq 'doc')
         {
             $c->forward('doc');

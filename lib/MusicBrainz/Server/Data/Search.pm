@@ -913,17 +913,24 @@ sub external_search
             undef;
 
         # Use types as provided by jsonnew format
-        if ($type =~ /^(area|artist|event|instrument|label|place|recording|release|release-group|work|annotation|cdstub|editor)$/) {
+        if ($type =~ /^(area|artist|event|instrument|label|place|recording|release|release-group|work|annotation|cdstub|editor|tag)$/) {
             $xmltype .= 's';
         }
 
         foreach my $t (@{$data->{$xmltype}})
         {
             $self->schema_fixup($t, $type);
+
+            my $entity = $entity_model->new($t);
+            if ($type eq 'tag') {
+                my $loaded_tag = $self->c->model('Tag')->get_by_name($t->{name});
+                $entity = $loaded_tag if defined $loaded_tag;
+            }
+
             push @results, MusicBrainz::Server::Entity::SearchResult->new(
                     position => $pos++,
                     score  => $t->{score},
-                    entity => $entity_model->new($t),
+                    entity => $entity,
                     extra  => $t->{_extra} || [],   # Not all data fits into the object model, this is for those cases
                 );
         }
@@ -1000,6 +1007,12 @@ sub external_search
             my @entities = map { $_->entity } @results;
             $self->c->model('Series')->load_ids(@entities);
             $self->c->model('Series')->load_entity_count(@entities);
+        }
+
+        if ($type eq 'tag')
+        {
+            my @entities = map { $_->entity } @results;
+            $self->c->model('Genre')->load(@entities);
         }
 
         my $capped_total_hits = $total_hits;
