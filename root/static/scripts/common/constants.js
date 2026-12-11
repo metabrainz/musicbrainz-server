@@ -174,6 +174,7 @@ export const FAVICON_CLASSES: {
   'mobygames.com': 'mobygames',
   'mora.jp': 'mora',
   'music.amazon': 'amazonmusic',
+  'music-flo.com': 'flo',
   // eslint-disable-next-line sort-keys
   'classical.music.apple.com': 'appleclassical',
   'music.apple.com': 'applemusic',
