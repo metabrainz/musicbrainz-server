@@ -158,6 +158,7 @@ export default {
   'label/SpecialPurpose': (): Promise<unknown> => import('../label/SpecialPurpose.js'),
   'main/ConfirmSeed': (): Promise<unknown> => import('../main/ConfirmSeed.js'),
   'main/ImageEditingUnavailable': (): Promise<unknown> => import('../main/ImageEditingUnavailable.js'),
+  'main/error/BeginnerLimitReached': (): Promise<unknown> => import('../main/error/BeginnerLimitReached.js'),
   'main/error/Error400': (): Promise<unknown> => import('../main/error/Error400.js'),
   'main/error/Error401': (): Promise<unknown> => import('../main/error/Error401.js'),
   'main/error/Error403': (): Promise<unknown> => import('../main/error/Error403.js'),

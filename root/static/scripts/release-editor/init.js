@@ -418,6 +418,8 @@ releaseEditor.init = function (options) {
         addingWithoutVisitingTracklist={
           releaseEditor.addingWithoutVisitingTracklist()
         }
+        beginnerLimitMessage={releaseEditor.beginnerLimitExceeded()?.message}
+        beginnerLimitWarning={releaseEditor.beginnerLimitWarning() ?? ''}
         editPreviews={releaseEditor.editPreviews()}
         editsExist={releaseEditor.allEdits().length > 0}
         errorsExist={errorsExist()}
@@ -510,6 +512,7 @@ releaseEditor.allowsSubmission = function () {
     !this.submissionInProgress() &&
     !errorsExist() &&
     !this.addingWithoutVisitingTracklist() &&
+    !this.beginnerLimitExceeded() &&
     !this.rootField.invalidEditNote() &&
     !(this.action === 'add' && this.rootField.missingEditNote()) &&
     this.allEdits().length > 0

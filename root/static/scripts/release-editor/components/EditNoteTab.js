@@ -25,6 +25,8 @@ type ReleaseEditorFormT = FormT<{
 
 component EditNoteTab(
   addingWithoutVisitingTracklist?: boolean = false,
+  beginnerLimitMessage?: string = '',
+  beginnerLimitWarning?: string = '',
   editPreviews?: ReadonlyArray<EditPreviewT> = [],
   editsExist?: boolean = false,
   errorsExist?: boolean = false,
@@ -50,6 +52,21 @@ component EditNoteTab(
                 Click on the highlighted tabs and correct any visible
                 errors.`)}
           </p>
+        </div>
+      ) : null}
+
+      {beginnerLimitMessage ? (
+        <div className="warning">
+          <p
+            className="error"
+            dangerouslySetInnerHTML={{__html: beginnerLimitMessage}}
+          />
+        </div>
+      ) : null}
+
+      {beginnerLimitWarning ? (
+        <div className="warning">
+          <p dangerouslySetInnerHTML={{__html: beginnerLimitWarning}} />
         </div>
       ) : null}
 

@@ -21,6 +21,9 @@ use MusicBrainz::Server::Constants qw(
     $VARTIST_GID
     $CONTACT_URL
 );
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
+    beginner_limit_message
+);
 use MusicBrainz::Server::ControllerUtils::SSL qw( ensure_ssl );
 use MusicBrainz::Server::Data::Utils qw(
     boolean_to_json
@@ -183,6 +186,21 @@ sub default : Path {
     my ($self, $c) = @_;
 
     $c->detach('/error_404');
+}
+
+sub beginner_limit_reached : Private
+{
+    my ($self, $c, $status) = @_;
+
+    $c->response->status(HTTP_FORBIDDEN);
+    $c->stash(
+        component_path => 'main/error/BeginnerLimitReached',
+        component_props => {
+            kind => $status->{kind},
+            message => beginner_limit_message($c->user, $status),
+        },
+        current_view => 'Node',
+    );
 }
 
 sub error_400 : Private

@@ -33,6 +33,7 @@ use MusicBrainz::Server::Test qw( capture_edits post_json );
 use Test::More;
 use Test::Deep qw( cmp_deeply ignore );
 use Test::Routine;
+use t::Util::BeginnerLimits qw( make_beginner wrap_beginner_limits );
 
 with 't::Mechanize', 't::Context';
 
@@ -1511,6 +1512,136 @@ test 'Empty artist credit name defaults to the artist name' => sub {
 
     my $response = from_json($mech->content);
     is($response->{edits}->[0]->{response}, $WS_EDIT_RESPONSE_OK, 'ws response says OK');
+};
+
+test 'Beginners are limited in how many releases they can add per day' => sub {
+    my $test = shift;
+    my ($c, $mech) = ($test->c, $test->mech);
+
+    prepare_test_database($c);
+    make_beginner($c, 1);
+    MusicBrainz::Server::Test->prepare_test_database($c, <<~"SQL");
+        INSERT INTO editor (id, name, password, privs, email, email_confirm_date, member_since, ha1)
+        VALUES (2, 'experienced_editor', '{CLEARTEXT}password', 0, 'experienced\@editor.org', '2023-11-04', '2023-11-04', '');
+        SQL
+
+    my $wrapped_limits = wrap_beginner_limits(BEGINNER_DAILY_RELEASE_ADD_LIMIT => 2);
+
+    $mech->get_ok('/login');
+    $mech->submit_form( with_fields => { username => 'new_editor', password => 'password' } );
+
+    my $artist_credit = {
+        names => [
+            {
+                artist => { id => 5, name => 'David Bowie' },
+                name => 'David Bowie',
+                join_phrase => '',
+            },
+        ],
+    };
+
+    my $release_group_edits = [{
+        edit_type     => $EDIT_RELEASEGROUP_CREATE,
+        name          => 'Limit test',
+        artist_credit => $artist_credit,
+    }];
+
+    post_json($mech, '/ws/js/edit/create', encode_json({ edits => $release_group_edits }));
+    is($mech->status, HTTP_OK, 'release group is added');
+    my $release_group_id = from_json($mech->content)->{edits}->[0]->{entity}->{id};
+
+    my $release_edits = [{
+        edit_type        => $EDIT_RELEASE_CREATE,
+        name             => 'Limit test',
+        release_group_id => $release_group_id,
+        artist_credit    => $artist_credit,
+    }];
+
+    my $preview_limits = sub {
+        post_json($mech, '/ws/js/edit/preview', encode_json({ edits => $release_edits }));
+        my $limits = from_json($mech->content)->{beginnerLimits};
+        return [map { my %limit = %$_; delete @limit{qw( message warning )}; \%limit } @$limits];
+    };
+
+    my $preview_message = sub {
+        post_json($mech, '/ws/js/edit/preview', encode_json({ edits => $release_edits }));
+        return from_json($mech->content)->{beginnerLimits}[0]{message};
+    };
+
+    my $release_limit = sub {
+        my ($count) = @_;
+        return [{
+            limit => 2,
+            count => $count,
+            editType => $EDIT_RELEASE_CREATE,
+            alsoAppliesTo => [$EDIT_RELEASEGROUP_CREATE],
+        }];
+    };
+
+    my $add_release = sub {
+        post_json($mech, '/ws/js/edit/create', encode_json({
+            edits => $release_edits,
+            editNote => 'foo',
+        }));
+        return $mech->status;
+    };
+
+    $mech->get_ok('/release/add', 'release editor opens below the limit');
+    $mech->get_ok('/release-group/create', 'release group form opens below the limit');
+    is_deeply($preview_limits->(), $release_limit->(0), 'preview reports no adds yet');
+
+    is($add_release->(), HTTP_OK, 'first release is added');
+    post_json($mech, '/ws/js/edit/preview', encode_json({ edits => $release_edits }));
+    is(
+        from_json($mech->content)->{beginnerLimits}[0]{warning},
+        'As a <a href="https://wiki.musicbrainz.org/Editor" target="_blank">beginner editor</a>, you are limited to 2 new releases added per day. This will be the last release you can add for 24 hours.',
+        'preview warns that the next release is the last one',
+    );
+    is($add_release->(), HTTP_OK, 'second release is added');
+    is_deeply($preview_limits->(), $release_limit->(2), 'preview reports the limit is reached');
+    is(
+        $preview_message->(),
+        'As a <a href="https://wiki.musicbrainz.org/Editor" target="_blank">beginner editor</a>, you are limited to 2 new releases added per day. You can add a new release in 24 hours. ' .
+        'In the meantime, consider improving the <a href="/search/edits?auto_edit_filter=&amp;order=desc&amp;negation=0&amp;combinator=and&amp;conditions.0.field=editor&amp;conditions.0.operator=%3D&amp;conditions.0.name=new_editor&amp;conditions.0.args.0=1&amp;conditions.1.field=type&amp;conditions.1.operator=%3D&amp;conditions.1.args=31%2C216" target="_blank">releases you have already added</a> ' .
+        'by submitting additional information such as <a href="/doc/How_to_Use_the_Relationship_Editor" target="_blank">relationships</a>, ' .
+        '<a href="/doc/How_to_Add_Cover_Art" target="_blank">cover art</a>, or genres.',
+        'preview message says when another release can be added',
+    );
+
+    $mech->get('/release/add');
+    is($mech->status, HTTP_FORBIDDEN, 'release editor is blocked at the limit');
+    $mech->content_contains('Release limit reached');
+    $mech->content_contains('You can add a new release in 24 hours.');
+    $mech->content_contains('target="_blank">releases you have already added</a>');
+
+    $mech->get('/release-group/create');
+    is($mech->status, HTTP_FORBIDDEN, 'release group form is blocked at the limit');
+    $mech->content_contains('Release limit reached');
+
+    is($add_release->(), HTTP_FORBIDDEN, 'another release is rejected');
+    is(from_json($mech->content)->{error}{errorCode}, 3, 'error has the beginner limit code');
+    like(from_json($mech->content)->{error}{message}, qr/limited to 2 new releases added per day\. You can add a new release in 24 hours\./, 'error explains the limit');
+
+    post_json($mech, '/ws/js/edit/create', encode_json({ edits => $release_group_edits }));
+    is($mech->status, HTTP_FORBIDDEN, 'release group adds are rejected too');
+
+    my $release_add_count = $c->sql->select_single_value(
+        'SELECT count(*) FROM edit WHERE editor = 1 AND type = ?',
+        $EDIT_RELEASE_CREATE,
+    );
+    is($release_add_count, 2, 'only two release adds were entered');
+
+    $c->sql->do(q{UPDATE edit SET open_time = now() - interval '25 hours' WHERE editor = 1});
+    $mech->get_ok('/release/add', 'release editor opens once older adds leave the window');
+
+    $mech->get_ok('/logout');
+    $mech->get_ok('/login');
+    $mech->submit_form( with_fields => { username => 'experienced_editor', password => 'password' } );
+
+    $mech->get_ok('/release/add', 'non-beginners are not limited');
+    is_deeply($preview_limits->(), [], 'preview reports no limits for non-beginners');
+
+    undef $wrapped_limits;
 };
 
 test 'MBS-13309: Cross-origin requests are limited to bot accounts' => sub {

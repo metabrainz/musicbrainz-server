@@ -12,6 +12,9 @@ use MusicBrainz::Server::Constants qw(
     $EDIT_RELEASEGROUP_SET_COVER_ART
     %ENTITIES
 );
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
+    detach_if_beginner_limit_reached
+);
 use MusicBrainz::Server::ControllerUtils::JSON qw( serialize_pager );
 use MusicBrainz::Server::Entity::Util::JSON qw(
     to_json_array
@@ -134,6 +137,11 @@ with 'MusicBrainz::Server::Controller::Role::Create' => {
         }
     },
     dialog_template => 'release_group/edit_form.tt',
+};
+
+before create => sub {
+    my ($self, $c) = @_;
+    detach_if_beginner_limit_reached($c, edit_types => [$EDIT_RELEASEGROUP_CREATE]);
 };
 
 with 'MusicBrainz::Server::Controller::Role::Edit' => {

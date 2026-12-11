@@ -11,6 +11,10 @@ __PACKAGE__->config(
 
 use Try::Tiny;
 use MusicBrainz::Server::CGI::Expand qw( expand_hash );
+use MusicBrainz::Server::Constants qw( $EDIT_RELEASE_CREATE );
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
+    detach_if_beginner_limit_reached
+);
 use MusicBrainz::Server::Track qw( unformat_track_length );
 use MusicBrainz::Server::Data::Utils qw( non_empty sanitize trim );
 use MusicBrainz::Server::Entity::Util::JSON qw( to_json_object );
@@ -81,6 +85,8 @@ sub edit : Chained('/release/load') PathPart('edit') Edit RequireAuth
 sub add : Path('/release/add') Edit RequireAuth
 {
     my ($self, $c) = @_;
+
+    detach_if_beginner_limit_reached($c, edit_types => [$EDIT_RELEASE_CREATE]);
 
     my $release_group_gid = $c->req->query_params->{'release-group'};
     my $label_gid = $c->req->query_params->{'label'};

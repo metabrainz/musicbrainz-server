@@ -552,6 +552,8 @@ sub WS_TRACK_LIMIT { 500 }
 # AI scraping bots from DDoSing the site. Has no effect on the web service.
 sub REQUIRE_LOGIN_FOR_VIEWING { 0 }
 
+sub BEGINNER_DAILY_RELEASE_ADD_LIMIT { undef }
+
 ################################################################################
 # Profiling
 ################################################################################
