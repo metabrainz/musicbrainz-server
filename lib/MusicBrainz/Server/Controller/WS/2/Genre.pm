@@ -12,18 +12,19 @@ use MusicBrainz::Server::Validation qw( is_guid );
 my $ws_defs = Data::OptList::mkopt([
     genre => {
         method   => 'GET',
-        # TODO: Add include when implementing MBS-10062
-        # inc      => [ qw(aliases) ],
+        inc      => [ qw( aliases annotation _relations ) ],
         optional => [ qw(fmt limit offset) ],
         linked   => [ qw( collection ) ],
     },
     genre => {
         method   => 'GET',
+        inc      => [ qw( aliases annotation _relations ) ],
         optional => [ qw(fmt limit offset) ],
     },
     genre => {
         action   => '/ws/2/genre/lookup',
         method   => 'GET',
+        inc      => [ qw( aliases annotation _relations ) ],
         optional => [ qw(fmt) ],
     },
 ]);
@@ -48,8 +49,19 @@ sub serializers {
 
 sub base : Chained('root') PathPart('genre') CaptureArgs(0) { }
 
-# Nothing extra to load yet, but this is required by Role::Lookup
-sub genre_toplevel {}
+sub genre_toplevel {
+    my ($self, $c, $stash, $genres) = @_;
+
+    my $inc = $c->stash->{inc};
+    my @genres = @{$genres};
+
+    $c->model('Genre')->annotation->load_latest(@genres)
+        if $inc->annotation;
+
+    $self->linked_genres($c, $stash, $genres);
+
+    $self->load_relationships($c, $stash, @genres);
+}
 
 sub genre_browse : Private {
     my ($self, $c) = @_;
@@ -95,11 +107,14 @@ sub genre_all : Chained('base') PathPart('all') {
 
     my $genre_list;
     if ($c->stash->{args}{fmt} eq 'txt') {
-        # If fmt=txt, limit and offset are ignored.
+        # If fmt=txt, limit, offset and inc are ignored.
         $genre_list = $c->model('Genre')->get_all_names;
     } else {
         my ($genres, $hits) =
             $c->model('Genre')->get_all_limited($limit, $offset);
+
+        $self->genre_toplevel($c, $stash, $genres);
+
         $genre_list = $self->make_list($genres, $hits, $offset);
     }
 
