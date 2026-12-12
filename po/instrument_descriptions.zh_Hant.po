@@ -1,11 +1,12 @@
 # BestSteve <ibmibmibm.tw@gmail.com>, 2024, 2026.
 # guardiansock <guardian.sock5925@fastmail.com>, 2024.
 # jerry155756294 <a155750130@gmail.com>, 2026.
+# Knick Yen <knickyen@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-09-20 19:13+0000\n"
-"Last-Translator: BestSteve <ibmibmibm.tw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-12 09:13+0000\n"
+"Last-Translator: Knick Yen <knickyen@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translations.metabrainz.org/projects/musicbrainz/instrument-descriptions/"
 "zh_Hant/>\n"
@@ -14,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. name:rebab
 #: DB:instrument/description:239
@@ -1714,6 +1715,8 @@ msgid ""
 "> Used primarly in drum-sets, they are large cylindrical bass drums played "
 "with sticks."
 msgstr ""
+"筒鼓（Tom-tom） 是一種雙皮鼓，常見於爵士鼓組中，通常固定在大鼓上方或搭配鼓架"
+"使用，音色飽滿、適合做過門與節奏變化。"
 
 #. name:surdo
 #: DB:instrument/description:379
@@ -1724,6 +1727,9 @@ msgid ""
 "military marching bands. Its long double-membraned metal or wood frame can "
 "vary from 30 to 70 cm in diameter."
 msgstr ""
+"蘇爾杜鼓（Surdo）是一種源自巴西的大型圓柱形低音鼓，也是森巴（Samba）音樂與巴"
+"西嘉年華遊行中最核心的節奏基石。 它在樂團中扮演著「心跳」的角色，以渾厚深沉的"
+"低頻為整首曲子定下穩固的律動基礎。"
 
 #. name:VM Bhatt's Mohan veena
 #: DB:instrument/description:1212
@@ -3205,6 +3211,9 @@ msgid ""
 "bossa nova, its 1 meter long aluminium or wood cylindrical frame is strung "
 "with a single nylon membrane and played with the hands."
 msgstr ""
+"巴西打擊樂器（Tantã / Tantãn）：常見於森巴（Samba）與帕戈迪（Pagode）音樂，外"
+"型像圓柱或漏斗狀的手鼓，通常單面蒙皮、用手拍打演奏，常見尺寸有 12 吋與 14 吋"
+"。"
 
 #. name:pandero
 #: DB:instrument/description:1221
