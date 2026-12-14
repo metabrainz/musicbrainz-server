@@ -107,6 +107,7 @@ my @public_domain_collections = qw(
     area
     artist
     event
+    genre
     instrument
     label
     place
