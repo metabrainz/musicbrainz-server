@@ -12,6 +12,11 @@ use MusicBrainz::Server::Validation qw( is_guid );
 my $ws_defs = Data::OptList::mkopt([
     genre => {
         method   => 'GET',
+        required => [ qw(query) ],
+        optional => [ qw(fmt limit offset) ],
+    },
+    genre => {
+        method   => 'GET',
         inc      => [ qw( aliases annotation _relations ) ],
         optional => [ qw(fmt limit offset) ],
         linked   => [ qw( collection ) ],
@@ -92,7 +97,7 @@ sub genre_search : Chained('root') PathPart('genre') Args(0) {
     my ($self, $c) = @_;
 
     $c->detach('genre_browse') if $c->stash->{linked};
-    $c->detach('not_implemented');
+    $self->_search($c, 'genre');
 }
 
 sub genre_all : Chained('base') PathPart('all') {
