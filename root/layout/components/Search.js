@@ -33,6 +33,7 @@ const TYPE_OPTION_GROUPS: ReadonlyArray<SearchOptionGroupT> = [
   },
   { // other core entities
     area:          N_l('Area'),
+    genre:         N_l('Genre'),
     instrument:    N_l('Instrument'),
     label:         N_l('Label'),
     place:         N_l('Place'),

@@ -115,4 +115,22 @@ test 'MBS-14455: Direct search is filtered on depth' => sub {
     # depends on the requested page, thus not testing the pager here.
 };
 
+test 'MBS-13099: Direct search for genres' => sub {
+    my $test = shift;
+    my $mech = $test->mech;
+
+    MusicBrainz::Server::Test->prepare_test_database($test->c, '+webservice');
+
+    $mech->get_ok('/search?query=grime&type=genre&method=direct',
+                  'perform genre search');
+    html_ok($mech->content);
+    $mech->content_contains('1 result', 'has result count');
+    $mech->content_contains('grime', 'has correct search result');
+    $mech->content_contains('stuff', 'has the genre disambiguation');
+    $mech->content_contains('/genre/51cfaac4-6696-480b-8f1b-27cfc789109c',
+                            'has link to genre');
+    $mech->content_like(qr{<option[^>]+value="genre"},
+                        'has genre as a search type');
+};
+
 1;

@@ -86,4 +86,41 @@ test 'MBS-14470: WS/2 search sets X-MB-* headers alongside X-Accel-Redirect' => 
         'response carries X-MB-Container');
 };
 
+test 'MBS-13099: WS/2 search for genres' => sub {
+    my $test = shift;
+    my $mech = $test->mech;
+
+    my $requested_url;
+    LWP::UserAgent::Mockable->set_record_pre_callback(sub {
+        my ($request) = @_;
+        $requested_url = $request->uri->as_string;
+        my $response = HTTP::Response->new;
+        $response->code(HTTP_OK);
+        $response->content(<<~'EOF');
+            {
+              "offset": 0,
+              "count": 1,
+              "genres": [
+                {
+                  "id": "1b50083b-1afa-4778-82c8-548b309af783",
+                  "score": 100,
+                  "name": "dubstep"
+                }
+              ]
+            }
+            EOF
+        return $response;
+    });
+
+    $mech->get_ok('/ws/2/genre?query=dubstep&fmt=json', 'Genre search works');
+    like($requested_url, qr{/genre/}, 'Genre search queries the genre core');
+    is(decode_json($mech->content)->{genres}[0]{name}, 'dubstep',
+        'Genre search returns the response of the search server');
+
+    LWP::UserAgent::Mockable->finished;
+
+    $mech->get('/ws/2/genre/all?limit=1&fmt=json');
+    is($mech->status, HTTP_OK, 'The genre list still works');
+};
+
 1;
