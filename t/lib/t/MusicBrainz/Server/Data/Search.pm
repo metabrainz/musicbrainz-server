@@ -582,6 +582,50 @@ test all => sub {
     is($direct[1], 2, 'two search results');
     is($results->[0]->entity->name, 'Blonde on Blonde', 'exact phrase ranked first');
     is($results->[1]->entity->name, 'Blues on Blonde on Blonde', 'longer phrase ranked second');
+
+    # genre search
+    $data = load_data('genre', $test->c, <<~'EOF');
+        {
+          "created": "2022-05-11T17:24:09.000Z",
+          "count": 2,
+          "offset": 0,
+          "genres": [
+            {
+              "id": "1b50083b-1afa-4778-82c8-548b309af783",
+              "score": 100,
+              "name": "dubstep",
+              "disambiguation": "electronic dance music",
+              "aliases": [
+                {
+                  "sort-name": "dub step",
+                  "name": "dub step",
+                  "locale": null,
+                  "type": "Search hint",
+                  "primary": null,
+                  "begin-date": null,
+                  "end-date": null
+                }
+              ]
+            },
+            {
+              "id": "1dfc0cd3-bf39-4240-9265-96ced154425a",
+              "score": 87,
+              "name": "brostep"
+            }
+          ]
+        }
+        EOF
+
+    is(@{ $data->{results} }, 2, 'two genre results');
+    my $genre = $data->{results}->[0]->{entity};
+    isa_ok($genre, 'MusicBrainz::Server::Entity::Genre');
+    is($genre->name, 'dubstep');
+    is($genre->comment, 'electronic dance music');
+    is($genre->gid, '1b50083b-1afa-4778-82c8-548b309af783');
+    is($data->{results}->[0]->{score}, 100);
+    is($data->{results}->[1]->{entity}->name, 'brostep');
+    ok(!defined $data->{results}->[1]->{entity}->comment,
+       'a genre without disambiguation has no comment');
 };
 
 sub load_data {
