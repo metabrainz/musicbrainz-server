@@ -913,7 +913,7 @@ sub external_search
             undef;
 
         # Use types as provided by jsonnew format
-        if ($type =~ /^(area|artist|event|instrument|label|place|recording|release|release-group|work|annotation|cdstub|editor|tag)$/) {
+        if ($type =~ /^(area|artist|event|genre|instrument|label|place|recording|release|release-group|work|annotation|cdstub|editor|tag)$/) {
             $xmltype .= 's';
         }
 
