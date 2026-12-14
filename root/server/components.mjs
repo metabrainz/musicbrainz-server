@@ -335,6 +335,7 @@ export default {
   'search/components/DocResults': (): Promise<unknown> => import('../search/components/DocResults.js'),
   'search/components/EditorResults': (): Promise<unknown> => import('../search/components/EditorResults.js'),
   'search/components/EventResults': (): Promise<unknown> => import('../search/components/EventResults.js'),
+  'search/components/GenreResults': (): Promise<unknown> => import('../search/components/GenreResults.js'),
   'search/components/InstrumentResults': (): Promise<unknown> => import('../search/components/InstrumentResults.js'),
   'search/components/LabelResults': (): Promise<unknown> => import('../search/components/LabelResults.js'),
   'search/components/PaginatedSearchResults': (): Promise<unknown> => import('../search/components/PaginatedSearchResults.js'),
