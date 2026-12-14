@@ -80,6 +80,9 @@ INSERT INTO gender VALUES (1, 'Male', NULL, 1, NULL, '36d3d30a-839d-3eda-8cb3-29
 INSERT INTO gender VALUES (2, 'Female', NULL, 2, NULL, '93452b5a-a947-30c8-934f-6a4056b151c2');
 INSERT INTO gender VALUES (3, 'Other', NULL, 3, NULL, '081c0bf5-da60-37b0-95f8-2207a3f7f9d6');
 
+INSERT INTO genre_alias_type VALUES (1, 'Genre name', NULL, 0, NULL, '61e89fea-acce-3908-a590-d999dc627ac9');
+INSERT INTO genre_alias_type VALUES (2, 'Search hint', NULL, 0, NULL, '5d81fc72-598a-3a9d-a85a-a471c6ba84dc');
+
 INSERT INTO instrument_alias_type VALUES (1, 'Instrument name', NULL, 0, NULL, '2322fc94-fbf3-3c09-b23c-aa5ec8d14fcd');
 INSERT INTO instrument_alias_type VALUES (2, 'Search hint', NULL, 0, NULL, '7d5ef40f-4856-3000-8667-aa13b9db547d');
 

@@ -62,6 +62,7 @@ INSERT INTO url (id, edits_pending, gid, last_updated, url) VALUES (788381, 0, '
 INSERT INTO url (id, edits_pending, gid, last_updated, url) VALUES (788382, 0, 'e0a79771-e9f0-4127-b58a-f5e6869c8e96', '2011-01-18 16:23:38+00', 'http://www.discogs.com/artist/Paul+Allgood');
 INSERT INTO url (id, edits_pending, gid, last_updated, url) VALUES (788384, 0, '6f0fce21-abd4-4ef7-a7cf-d9ec9830b350', '2011-01-18 16:23:38+00', 'http://farm4.static.flickr.com/3652/3334818186_6e19173c33_b.jpg');
 INSERT INTO url (id, edits_pending, gid, last_updated, url) VALUES (788385, 0, '09ea2bb6-0280-4be1-aa7a-46e641c16451', '2011-01-18 16:23:38+00', 'http://members.boardhost.com/wedlock/');
+INSERT INTO url (id, edits_pending, gid, last_updated, url) VALUES (788386, 0, '2b398b9c-a784-46cc-b4b1-c8bb78c12e04', '2011-01-18 16:23:38+00', 'https://www.wikidata.org/wiki/Q1319219');
 
 -- Artists
 
@@ -1203,6 +1204,11 @@ INSERT INTO genre (id, gid, name) VALUES (7, '53a3cea3-17af-4421-a07a-5824b540ae
 INSERT INTO genre (id, gid, name) VALUES (8, 'aac07ae0-8acf-4249-b5c0-2762b53947a2', 'big beat');
 INSERT INTO genre (id, gid, name) VALUES (9, 'a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3', 'house');
 INSERT INTO genre (id, gid, name) VALUES (10, '18b010d7-7d85-4445-a4a8-1889a4688308', 'glitch');
+
+INSERT INTO genre_alias (genre, id, locale, name, primary_for_locale, sort_name, type) VALUES (3, 1, 'en', 'dirt', '0', 'dirt', 1);
+
+INSERT INTO link (attribute_count, begin_date_day, begin_date_month, begin_date_year, created, end_date_day, end_date_month, end_date_year, ended, id, link_type) VALUES (0, NULL, NULL, NULL, '2011-01-18 15:31:00.495651+00', NULL, NULL, NULL, '0', 1123781, 1087);
+INSERT INTO l_genre_url (edits_pending, entity0, entity1, id, last_updated, link) VALUES (0, 3, 788386, 1, '2011-01-18 16:23:37.789736+00', 1123781);
 
 INSERT INTO artist_tag_raw (artist, editor, tag, is_upvote) VALUES (242, 95821, 34, 't');
 INSERT INTO artist_tag_raw (artist, editor, tag, is_upvote) VALUES (242, 100000001, 34, 't');
