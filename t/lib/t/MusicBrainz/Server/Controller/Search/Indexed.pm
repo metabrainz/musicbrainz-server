@@ -139,4 +139,43 @@ test 'MBS-14455: Indexed search is filtered on depth' => sub {
     LWP::UserAgent::Mockable->finished;
 };
 
+test 'MBS-13099: Indexed search for genres' => sub {
+    my $test = shift;
+    my $mech = $test->mech;
+
+    my $requested_url;
+    LWP::UserAgent::Mockable->set_record_pre_callback(sub {
+        my ($request) = @_;
+        $requested_url //= $request->uri->as_string;
+        my $response = HTTP::Response->new;
+        $response->code(HTTP_OK);
+        $response->content(<<~'EOF');
+            {
+              "offset": 0,
+              "count": 1,
+              "genres": [
+                {
+                  "id": "51cfaac4-6696-480b-8f1b-27cfc789109c",
+                  "score": 100,
+                  "name": "grime",
+                  "disambiguation": "stuff"
+                }
+              ]
+            }
+            EOF
+        return $response;
+    });
+
+    $mech->get_ok('/search?query=dirt&type=genre', 'perform genre search');
+    html_ok($mech->content);
+    like($requested_url, qr{/genre/}, 'queries the genre core');
+    $mech->content_contains('1 result', 'has result count');
+    $mech->content_contains('grime', 'has correct search result');
+    $mech->content_contains('stuff', 'has the genre disambiguation');
+    $mech->content_contains('/genre/51cfaac4-6696-480b-8f1b-27cfc789109c',
+                            'has link to genre');
+
+    LWP::UserAgent::Mockable->finished;
+};
+
 1;

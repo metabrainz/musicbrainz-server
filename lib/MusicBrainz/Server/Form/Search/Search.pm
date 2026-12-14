@@ -48,6 +48,7 @@ sub options_type
         'editor'        => l('Editor'),
         'tag'           => lp('Tag', 'noun, folksonomy'),
         'instrument'    => l('Instrument'),
+        'genre'         => l('Genre'),
         'series'        => lp('Series', 'singular'),
         'event'         => l('Event'),
     );
