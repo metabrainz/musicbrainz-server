@@ -2916,6 +2916,63 @@ limited_link_type_combinations: [
              input_entity_type: 'release',
     expected_relationship_type: 'otherdatabases',
   },
+  // FLO
+  {
+                     input_url: 'https://www.music-flo.com/detail/artist/80245739/track?sortType=POPULARITY&roleType=ALL',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/artist/80245739/track',
+       only_valid_entity_types: ['artist'],
+  },
+  {
+                     input_url: 'https://www.music-flo.com/detail/artist/80245739/album?sortType=RECENT&roleType=ALL',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/artist/80245739/track',
+       only_valid_entity_types: ['artist'],
+  },
+  {
+                     input_url: 'https://www.music-flo.com/detail/artist/80245739',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/artist/80245739/track',
+       only_valid_entity_types: ['artist'],
+  },
+  {
+                     input_url: 'https://m.music-flo.com/detail/artist/80245739',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/artist/80245739/track',
+       only_valid_entity_types: ['artist'],
+  },
+  {
+                     input_url: 'https://www.music-flo.com/detail/album/403230931/intro',
+             input_entity_type: 'release',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/album/403230931/albumtrack',
+       only_valid_entity_types: ['release'],
+  },
+  {
+                     input_url: 'https://www.music-flo.com/detail/album/403230931',
+             input_entity_type: 'release',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/album/403230931/albumtrack',
+       only_valid_entity_types: ['release'],
+  },
+  {
+                     input_url: 'https://www.music-flo.com/detail/track/30677539/similar',
+             input_entity_type: 'recording',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/track/30677539/details',
+       only_valid_entity_types: ['recording'],
+  },
+  {
+                     input_url: 'https://www.music-flo.com/detail/track/30677539',
+             input_entity_type: 'recording',
+    expected_relationship_type: 'streamingpaid',
+            expected_clean_url: 'https://www.music-flo.com/detail/track/30677539/details',
+       only_valid_entity_types: ['recording'],
+  },
   // FolkWiki
   {
                      input_url: 'http://www.folkwiki.se/Personer/SvenDonat',
