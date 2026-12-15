@@ -318,13 +318,14 @@ sub _hash_to_row
     return $row;
 }
 
-=method load_ids
+=method load_ids_and_iso_3166_1
 
-Load internal IDs for area objects that only have GIDs.
+Load internal IDs and ISO 3166-1 codes for area objects that only have GIDs.
+The ISO codes are needed for flag display
 
 =cut
 
-sub load_ids
+sub load_ids_and_iso_3166_1
 {
     my ($self, @areas) = @_;
 
@@ -332,14 +333,21 @@ sub load_ids
     return () unless @gids;
 
     my $query = '
-        SELECT gid, id FROM area
-        WHERE gid IN (' . placeholders(@gids) . ')
+        SELECT area.gid, area.id, (SELECT array_agg(code) FROM iso_3166_1 WHERE iso_3166_1.area = area.id) AS iso_3166_1
+        FROM area
+        WHERE area.gid IN (' . placeholders(@gids) . ')
     ';
-    my %map = map { $_->[0] => $_->[1] }
-        @{ $self->sql->select_list_of_lists($query, @gids) };
+    my %map = map { $_->{gid} => $_ }
+        @{ $self->sql->select_list_of_hashes($query, @gids) };
 
     for my $area (@areas) {
-        $area->id($map{$area->gid}) if exists $map{$area->gid};
+        my $result = $map{$area->gid};
+        if ($result) {
+            $area->id($result->{id});
+            foreach my $code (@{ $result->{iso_3166_1} }) {
+                $area->add_iso_3166_1($code);
+            }
+        }
     }
 }
 

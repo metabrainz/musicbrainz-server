@@ -10,6 +10,8 @@
 import * as React from 'react';
 
 import {CatalystContext} from '../../context.mjs';
+import DescriptiveLink
+  from '../../static/scripts/common/components/DescriptiveLink.js';
 import EntityLink from '../../static/scripts/common/components/EntityLink.js';
 import formatDate from '../../static/scripts/common/utility/formatDate.js';
 import formatEndDate
@@ -41,7 +43,7 @@ function buildResult(result: SearchResultT<LabelT>, index: number) {
         {label.label_code ? formatLabelCode(label.label_code) : null}
       </td>
       <td>
-        {label.area ? <EntityLink entity={label.area} /> : null}
+        {label.area ? <DescriptiveLink entity={label.area} /> : null}
       </td>
       <td>{formatDate(label.begin_date)}</td>
       <td>{formatEndDate(label)}</td>

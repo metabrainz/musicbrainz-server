@@ -967,7 +967,7 @@ sub external_search
         if ($type eq 'area')
         {
             my @entities = map { $_->entity } @results;
-            $self->c->model('Area')->load_ids(@entities);
+            $self->c->model('Area')->load_ids_and_iso_3166_1(@entities);
             $self->c->model('Area')->load_containment(@entities);
         }
 
@@ -975,7 +975,15 @@ sub external_search
         {
             my @entities = map { $_->entity } @results;
             my @areas = grep { defined $_ } map { $_->area } @entities;
-            $self->c->model('Area')->load_ids(@areas);
+            $self->c->model('Area')->load_ids_and_iso_3166_1(@areas);
+            $self->c->model('Area')->load_containment(@areas);
+        }
+
+        if ($type eq 'label')
+        {
+            my @entities = map { $_->entity } @results;
+            my @areas = grep { defined $_ } map { $_->area } @entities;
+            $self->c->model('Area')->load_ids_and_iso_3166_1(@areas);
             $self->c->model('Area')->load_containment(@areas);
         }
 
@@ -984,7 +992,7 @@ sub external_search
             my @entities = map { $_->entity } @results;
             my @areas = uniq_by { refaddr $_ } grep { defined $_ }
                 map { ($_->area, $_->begin_area, $_->end_area) } @entities;
-            $self->c->model('Area')->load_ids(@areas);
+            $self->c->model('Area')->load_ids_and_iso_3166_1(@areas);
             $self->c->model('Area')->load_containment(@areas);
         }
 
