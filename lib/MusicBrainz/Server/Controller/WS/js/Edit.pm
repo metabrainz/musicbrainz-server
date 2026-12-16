@@ -34,6 +34,12 @@ use MusicBrainz::Server::Constants qw(
     $WS_EDIT_RESPONSE_OK
     $WS_EDIT_RESPONSE_NO_CHANGES
 );
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw(
+    beginner_limit_error
+    beginner_limit_message
+    beginner_limit_warning
+    remaining_edits
+);
 use MusicBrainz::Server::ControllerUtils::Relationship qw( merge_link_attributes );
 use MusicBrainz::Server::Data::Utils qw(
     boolean_from_json
@@ -61,6 +67,7 @@ use MusicBrainz::Server::Validation qw(
 );
 use MusicBrainz::Server::View::Base;
 use Readonly;
+use List::AllUtils qw( max );
 use Scalar::Util qw( looks_like_number );
 use Try::Tiny;
 use URI;
@@ -72,6 +79,7 @@ extends 'MusicBrainz::Server::Controller';
 
 Readonly our $ERROR_NOT_LOGGED_IN => 1;
 Readonly our $ERROR_NON_EXISTENT_ENTITIES => 2;
+Readonly our $ERROR_BEGINNER_LIMIT => 3;
 
 our $ALLOWED_EDIT_TYPES = [
     $EDIT_RELEASE_CREATE,
@@ -742,6 +750,14 @@ sub create_edits {
                 # request to fail, so pass.
             } elsif (ref($_) eq 'MusicBrainz::Server::Edit::Exceptions::FailedDependency') {
                 $c->forward('/ws/js/detach_with_error', ["$_"]);
+            } elsif (ref($_) eq 'MusicBrainz::Server::Edit::Exceptions::BeginnerLimitReached') {
+                $c->forward('/ws/js/detach_with_error', [
+                    {
+                        errorCode => $ERROR_BEGINNER_LIMIT,
+                        message => beginner_limit_message($c->user, $_->status),
+                    },
+                    HTTP_FORBIDDEN,
+                ]);
             } else {
                 MusicBrainz::Server::Controller::WS::js->critical_error($c, $_);
             }
@@ -809,6 +825,20 @@ sub submit_edits {
     my @edits;
 
     $c->model('MB')->with_transaction(sub {
+        my @edit_types = map { $_->{edit_type} } @{ $data->{edits} };
+
+        if (my $limit_error = beginner_limit_error(
+            $c,
+            edit_types => \@edit_types,
+            other_edits => max(0, remaining_edits($c) - @edit_types),
+            lock => 1,
+        )) {
+            $c->forward('/ws/js/detach_with_error', [
+                { errorCode => $ERROR_BEGINNER_LIMIT, message => $limit_error },
+                HTTP_FORBIDDEN,
+            ]);
+        }
+
         @edits = $self->create_edits($c, $data);
 
         my $edit_note = $data->{editNote};
@@ -913,7 +943,27 @@ sub preview : Chained('edit') PathPart('preview') Edit {
 
     MusicBrainz::Server::View::Base->_post_process($c);
 
-    $c->res->body(encode_json({ previews => \@previews }));
+    my @beginner_limits = map {
+        {
+            limit => $_->{limit},
+            count => $_->{count},
+            editType => $_->{edit_type},
+            alsoAppliesTo => $_->{also_applies_to},
+            warning => beginner_limit_warning($_),
+            message => beginner_limit_message($c->user, {
+                %$_,
+                wait => $c->model('Edit')->beginner_limit_wait(
+                    $_,
+                    defined $_->{edit_type} ? 1 : max(1, remaining_edits($c)),
+                ),
+            }),
+        }
+    } $c->model('Edit')->beginner_limit_statuses($c->user);
+
+    $c->res->body(encode_json({
+        previews => \@previews,
+        beginnerLimits => \@beginner_limits,
+    }));
 }
 
 no Moose;

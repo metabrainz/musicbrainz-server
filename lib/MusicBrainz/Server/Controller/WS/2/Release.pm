@@ -12,6 +12,7 @@ use MusicBrainz::Server::Constants qw(
     $EDIT_RELEASE_EDIT_BARCODES
 );
 use List::AllUtils qw( natatime partition_by uniq_by );
+use MusicBrainz::Server::ControllerUtils::BeginnerLimits qw( beginner_limit_text );
 use MusicBrainz::Server::Data::Utils qw( non_empty );
 use MusicBrainz::Server::WebService::XML::XPath;
 use MusicBrainz::Server::Validation qw( is_guid is_valid_barcode is_valid_gtin );
@@ -361,6 +362,9 @@ sub release_submit : Private
         }
         catch {
             my $e = $_;
+            if (blessed($e) && $e->isa('MusicBrainz::Server::Edit::Exceptions::BeginnerLimitReached')) {
+                $self->_error($c, beginner_limit_text($c->user, $e->status));
+            }
             $self->_error($c, "This edit could not be successfully created: $e");
         };
     }

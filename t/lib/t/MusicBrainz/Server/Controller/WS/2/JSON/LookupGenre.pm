@@ -5,7 +5,6 @@ use warnings;
 
 use JSON;
 use Test::Routine;
-use Test::More;
 use MusicBrainz::Server::Test ws_test_json => {
     version => 2,
 };

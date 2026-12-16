@@ -5,6 +5,7 @@ use namespace::autoclean;
 use 5.18.2;
 
 use Carp qw( carp croak confess );
+use DBDefs;
 use Data::Dumper::Concise;
 use Data::OptList;
 use DateTime;
@@ -12,7 +13,7 @@ use DateTime::Format::Duration;
 use DateTime::Format::Pg;
 use Encode qw( decode );
 use Try::Tiny;
-use List::AllUtils qw( any uniq zip );
+use List::AllUtils qw( any max min uniq zip );
 use MusicBrainz::Server::Data::Editor;
 use MusicBrainz::Server::Data::Utils qw(
     contains_string
@@ -26,6 +27,9 @@ use MusicBrainz::Server::Constants qw(
     :vote
     $AUTO_EDITOR_FLAG
     $BEGINNER_FLAG
+    $EDIT_RELEASE_ADD_COVER_ART
+    $EDIT_RELEASE_CREATE
+    $EDIT_RELEASEGROUP_CREATE
     $UNTRUSTED_FLAG
     $MINIMUM_RESPONSE_PERIOD
     $LIMIT_FOR_EDIT_LISTING
@@ -357,6 +361,114 @@ sub find_open_for_editor
     );
 }
 
+my @BEGINNER_DAILY_LIMITS = (
+    {
+        kind => 'release',
+        setting => 'BEGINNER_DAILY_RELEASE_ADD_LIMIT',
+        edit_type => $EDIT_RELEASE_CREATE,
+        also_applies_to => [$EDIT_RELEASEGROUP_CREATE],
+    },
+    {
+        kind => 'cover_art',
+        setting => 'BEGINNER_DAILY_COVER_ART_ADD_LIMIT',
+        edit_type => $EDIT_RELEASE_ADD_COVER_ART,
+        also_applies_to => [],
+    },
+    {
+        kind => 'edit',
+        setting => 'BEGINNER_DAILY_EDIT_LIMIT',
+        edit_type => undef,
+        also_applies_to => [],
+    },
+);
+
+sub recent_edit_expiries {
+    my ($self, $editor_id, $edit_type) = @_;
+
+    return $self->sql->select_single_column_array(
+        q{SELECT extract(epoch FROM open_time + interval '24 hours' - now())
+            FROM edit
+           WHERE editor = ?
+             AND (?::integer IS NULL OR type = ?)
+             AND open_time > now() - interval '24 hours'
+        ORDER BY open_time},
+        $editor_id,
+        $edit_type,
+        $edit_type,
+    );
+}
+
+sub beginner_limit_statuses {
+    my ($self, $editor, %opts) = @_;
+
+    return () if $editor->id == $EDITOR_MODBOT || !$editor->is_beginner;
+
+    my @limits = map {
+        my $setting = $_->{setting};
+        my $limit = DBDefs->$setting;
+        defined $limit ? { %$_, limit => 0 + $limit } : ();
+    } @BEGINNER_DAILY_LIMITS or return ();
+
+    if ($opts{lock}) {
+        $self->sql->do(
+            q{SELECT pg_advisory_xact_lock(hashtext('beginner_daily_limit'), ?)},
+            $editor->id,
+        );
+    }
+
+    return map {
+        my $expiries = $self->recent_edit_expiries($editor->id, $_->{edit_type});
+        +{ %$_, count => scalar @$expiries, expiries => $expiries }
+    } @limits;
+}
+
+sub beginner_limit_wait {
+    my ($self, $status, $planned) = @_;
+
+    my $count = $status->{count};
+    my $needed = min($count, max(1, $count + $planned - $status->{limit}));
+    return $needed ? 0 + $status->{expiries}[$needed - 1] : 0;
+}
+
+sub beginner_limit_exceeded {
+    my ($self, $editor, %opts) = @_;
+
+    my @edit_types = @{ $opts{edit_types} // [] };
+    my $edit_count = @edit_types + ($opts{other_edits} // 0);
+    return undef unless $edit_count;
+
+    for my $status ($self->beginner_limit_statuses($editor, lock => $opts{lock})) {
+        my $planned = $edit_count;
+
+        if (defined $status->{edit_type}) {
+            my $counted = grep { $_ == $status->{edit_type} } @edit_types;
+            my %also_applies_to = map { $_ => 1 } @{ $status->{also_applies_to} };
+            next unless $counted || any { $also_applies_to{$_} } @edit_types;
+            $planned = max(1, $counted);
+        }
+
+        return { %$status, wait => $self->beginner_limit_wait($status, $planned) }
+            if $status->{count} + $planned > $status->{limit};
+    }
+
+    return undef;
+}
+
+sub _enforce_beginner_limits {
+    my ($self, $edit) = @_;
+
+    if (my $exceeded = $self->beginner_limit_exceeded(
+        $edit->editor,
+        edit_types => [$edit->edit_type],
+        lock => 1,
+    )) {
+        MusicBrainz::Server::Edit::Exceptions::BeginnerLimitReached->throw(
+            message => "beginner daily $exceeded->{kind} limit reached",
+            status => $exceeded,
+        );
+    }
+}
+
 sub find_creation_edit {
     my ($self, $create_edit_type, $entity_id, %args) = @_;
     $args{id_field} ||= 'entity_id';
@@ -585,6 +697,8 @@ sub create {
     my $privs = delete $opts{privileges} || 0;
 
     my $edit = $self->_create_instance(0, %opts);
+
+    $self->_enforce_beginner_limits($edit);
 
     my $conditions = $edit->edit_conditions;
 

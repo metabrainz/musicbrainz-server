@@ -82,6 +82,8 @@ sub _insert_edit {
             $c->stash(duplicate_violation => 1);
         } elsif (ref($_) eq 'MusicBrainz::Server::Edit::Exceptions::OverlongString') {
             $c->stash(overlong_string => 1);
+        } elsif (ref($_) eq 'MusicBrainz::Server::Edit::Exceptions::BeginnerLimitReached') {
+            $c->detach('/beginner_limit_reached', [$_->status]);
         } else {
             croak 'The edit could not be created. Exception (' . (ref ne '' ? ref : 'string') . '): ' . $_;
         }

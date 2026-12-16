@@ -281,7 +281,11 @@ export type ReleaseRelationshipEditorActionT =
       readonly type: 'update-make-votable',
     }
   | {type: 'start-submission'}
-  | {readonly error?: string, type: 'stop-submission'}
+  | {
+      readonly error?: string,
+      readonly errorCode?: number,
+      type: 'stop-submission',
+    }
   | {
       readonly edits:
         | Array<[Array<RelationshipStateT>, WsJsEditRelationshipT]>

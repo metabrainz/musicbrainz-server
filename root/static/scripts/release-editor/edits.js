@@ -518,6 +518,56 @@ releaseEditor.allEdits = ko.computed(function () {
 
 releaseEditor.editPreviews = ko.observableArray([]);
 releaseEditor.loadingEditPreviews = ko.observable(false);
+releaseEditor.beginnerLimits = ko.observable([]);
+
+function plannedBeginnerLimitEdits(status, editTypes) {
+  if (status.editType == null) {
+    return editTypes.length;
+  }
+  const counted = editTypes.filter(
+    editType => editType === status.editType,
+  ).length;
+  if (!counted && !editTypes.some(
+    editType => status.alsoAppliesTo.includes(editType),
+  )) {
+    return 0;
+  }
+  return Math.max(1, counted);
+}
+
+releaseEditor.beginnerLimitExceeded = ko.computed(function () {
+  const editTypes = releaseEditor.allEdits().map(edit => edit.edit_type);
+
+  for (const status of releaseEditor.beginnerLimits()) {
+    const planned = plannedBeginnerLimitEdits(status, editTypes);
+    if (planned && status.count + planned > status.limit) {
+      return status;
+    }
+  }
+
+  return null;
+});
+
+releaseEditor.beginnerLimitWarning = ko.computed(function () {
+  if (releaseEditor.beginnerLimitExceeded()) {
+    return null;
+  }
+
+  const editTypes = releaseEditor.allEdits().map(edit => edit.edit_type);
+
+  for (const status of releaseEditor.beginnerLimits()) {
+    const planned = plannedBeginnerLimitEdits(status, editTypes);
+    if (
+      status.warning &&
+      planned &&
+      status.count + planned === status.limit
+    ) {
+      return status.warning;
+    }
+  }
+
+  return null;
+});
 
 
 releaseEditor.getEditPreviews = function () {
@@ -565,9 +615,16 @@ releaseEditor.getEditPreviews = function () {
       previewRequest.abort();
     }
 
-    previewRequest = MBEdit.preview({edits: addedEdits})
+    previewRequest = MBEdit.preview(
+      {edits: addedEdits},
+      null,
+      releaseEditor.allEdits().length,
+    )
       .done(function (data) {
         const newPreviews = data.previews;
+        if (data.beginnerLimits) {
+          releaseEditor.beginnerLimits(data.beginnerLimits);
+        }
         for (let i = 0; i < addedEdits.length; i++) {
           addPreview(addedEdits[i], newPreviews[i]);
         }
@@ -601,6 +658,8 @@ function chainEditSubmissions(release, submissions) {
     editNote: root.editNote(),
   };
 
+  let remainingEdits = releaseEditor.allEdits().length;
+
   function nextSubmission(index) {
     var current = submissions[index++];
 
@@ -628,7 +687,12 @@ function chainEditSubmissions(release, submissions) {
     let submitted = null;
 
     if (edits.length) {
-      submitted = MBEdit.create($.extend({edits}, args));
+      submitted = MBEdit.create(
+        $.extend({edits}, args),
+        null,
+        Math.max(remainingEdits, edits.length),
+      );
+      remainingEdits = Math.max(0, remainingEdits - edits.length);
     }
 
     function submissionDone(data) {

@@ -23,6 +23,7 @@ import {
   EMPTY_PARTIAL_DATE,
   RECORDING_OF_LINK_TYPE_ID,
   SERIES_ORDERING_TYPE_MANUAL,
+  WS_EDIT_ERROR_BEGINNER_LIMIT,
   WS_EDIT_RESPONSE_OK,
 } from '../../common/constants.js';
 import {
@@ -222,6 +223,7 @@ export function createInitialState(
     selectedWorks: tree.empty,
     showLoginMessage: false,
     submissionError: null,
+    submissionErrorCode: 0,
     submissionInProgress: false,
   };
 
@@ -276,6 +278,7 @@ function handleSubmissionError(
     : 0;
   dispatch({
     error: errorString,
+    errorCode,
     type: 'stop-submission',
   });
 
@@ -284,6 +287,13 @@ function handleSubmissionError(
     1 => {
       dispatch({showLoginMessage: true, type: 'toggle-login-message'});
     }
+    WS_EDIT_ERROR_BEGINNER_LIMIT => {
+      alert(
+        l('An error occurred:') + ' ' +
+        (new DOMParser().parseFromString(errorString, 'text/html')
+          .body?.textContent ?? ''),
+      );
+    },
     _ => {
       alert(l('An error occurred:') + ' ' + errorString);
     },
@@ -1229,11 +1239,13 @@ export const reducer: ((
     {type: 'start-submission'} => {
       newState.submissionInProgress = true;
       newState.submissionError = null;
+      newState.submissionErrorCode = 0;
     }
     // FlowIssue: using const error fails to be detected as exhaustive
     {type: 'stop-submission', ...} as action => {
       newState.submissionInProgress = false;
       newState.submissionError = action.error;
+      newState.submissionErrorCode = action.errorCode ?? 0;
     }
     {
       type: 'update-submitted-relationships',
@@ -1865,7 +1877,12 @@ component _ReleaseRelationshipEditor() {
       />
 
       {state.submissionError == null ? null : (
-        <ErrorMessage error={state.submissionError} />
+        <ErrorMessage
+          error={state.submissionError}
+          isHtml={
+            state.submissionErrorCode === WS_EDIT_ERROR_BEGINNER_LIMIT
+          }
+        />
       )}
 
       <form

@@ -15,6 +15,9 @@ use Exception::Class ( ## no critic 'ProhibitUnusedImport'
     'MusicBrainz::Server::Edit::Exceptions::Forbidden',
     'MusicBrainz::Server::Edit::Exceptions::NeedsDisambiguation',
     'MusicBrainz::Server::Edit::Exceptions::OverlongString',
+    'MusicBrainz::Server::Edit::Exceptions::BeginnerLimitReached' => {
+        fields => [qw( status )],
+    },
 );
 
 1;

@@ -329,6 +329,7 @@ export type ReleaseRelationshipEditorStateT = Readonly<{
   readonly selectedWorks: tree.ImmutableTree<WorkT>,
   readonly showLoginMessage: boolean,
   readonly submissionError: ?string,
+  readonly submissionErrorCode: number,
   readonly submissionInProgress: boolean,
 }>;
 
