@@ -3,7 +3,7 @@ use Carp;
 use Clone qw( clone );
 use Moose;
 use List::AllUtils qw( any );
-use MooseX::Types::Moose qw( ArrayRef Str Int );
+use MooseX::Types::Moose qw( ArrayRef Str Int Bool );
 use MooseX::Types::Structured qw( Dict Optional );
 use MusicBrainz::Server::Constants qw(
     $EDIT_MEDIUM_CREATE
@@ -39,14 +39,15 @@ sub edit_template { 'AddMedium' }
 
 has '+data' => (
     isa => Dict[
-        name         => Str,
-        format_id    => Optional[Int],
-        position     => Int,
-        release      => NullableOnPreview[Dict[
+        name                => Str,
+        format_id           => Optional[Int],
+        position            => Int,
+        release             => NullableOnPreview[Dict[
             id => Int,
             name => Str,
         ]],
-        tracklist    => ArrayRef[track()],
+        tracklist           => ArrayRef[track()],
+        video_track_mask    => ArrayRef[Bool],
     ],
 );
 
@@ -161,15 +162,25 @@ sub _insert_hash {
 
     # Create related data (artist credits and recordings)
     my $tracklist = $data->{tracklist};
+    my $video_track_mask = $data->{video_track_mask};
 
     verify_artist_credits($self->c, map {
         $_->{artist_credit}
     } @$tracklist);
 
-    for my $track (@$tracklist) {
+    if (@$tracklist ne @$video_track_mask) {
+        MusicBrainz::Server::Edit::Exceptions::GeneralError->throw(
+            'Video track mask length must match track list',
+        );
+    }
+
+    for my $i (0 .. $#$tracklist) {
+        my $track = $tracklist->[$i];
+        my $video_track = $video_track_mask->[$i];
         $track->{recording_id} ||= $self->c->model('Recording')->insert({
             %$track,
             artist_credit => $self->c->model('ArtistCredit')->find_or_insert($track->{artist_credit}),
+            video => $video_track,
         })->{id};
         delete $track->{medium_id};
     }

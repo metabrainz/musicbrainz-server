@@ -68,6 +68,9 @@
                 is_data_track: '0',
               },
             ],
+            video_track_mask: [
+              '0',
+            ],
           },
           old: {
             tracklist: [
@@ -92,6 +95,9 @@
                 },
                 is_data_track: '0',
               },
+            ],
+            video_track_mask: [
+              '0',
             ],
           },
           release: {

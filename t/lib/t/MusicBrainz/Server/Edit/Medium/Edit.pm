@@ -259,6 +259,7 @@ test 'Accept/failure conditions regarding links' => sub {
                     is_data_track => 0,
                 ),
             ],
+            video_track_mask => [0],
         );
 
         $c->model('Edit')->load_all($edit);
@@ -293,6 +294,7 @@ test 'Accept/failure conditions regarding links' => sub {
                     recording_id => 1,
                 ),
             ],
+            video_track_mask => [0],
         );
 
         ok !exception { $edit->accept };
@@ -337,6 +339,7 @@ test 'Accept/failure conditions regarding links' => sub {
                     recording_id => $merge_me->{id},
                 ),
             ],
+            video_track_mask => [0],
         );
 
         $c->model('Recording')->merge($merge_target->{id}, $merge_me->{id});
@@ -354,30 +357,32 @@ test 'Accept/failure conditions regarding links' => sub {
         $c->model('Track')->load_for_mediums($medium);
         $c->model('ArtistCredit')->load($medium->all_tracks);
         my $old_edits_pending = $medium->edits_pending;
+        my $new_tracklist = [
+            $medium->all_tracks,
+            Track->new(
+                name => 'New track 2',
+                artist_credit => ArtistCredit->new(
+                    names => [
+                        ArtistCreditName->new(
+                            name => 'Warp Industries',
+                            artist => Artist->new(
+                                id => 2,
+                                name => 'Artist',
+                            ),
+                        )]),
+                position => 2,
+                recording_id => $new_rec->{id},
+                length => undef,
+                is_data_track => 0,
+            ),
+        ];
 
         my $edit = $c->model('Edit')->create(
             editor_id => 1,
             edit_type => $EDIT_MEDIUM_EDIT,
             to_edit   => $medium,
-            tracklist => [
-                $medium->all_tracks,
-                Track->new(
-                    name => 'New track 2',
-                    artist_credit => ArtistCredit->new(
-                        names => [
-                            ArtistCreditName->new(
-                                name => 'Warp Industries',
-                                artist => Artist->new(
-                                    id => 2,
-                                    name => 'Artist',
-                                ),
-                            )]),
-                    position => 2,
-                    recording_id => $new_rec->{id},
-                    length => undef,
-                    is_data_track => 0,
-                ),
-            ],
+            tracklist => $new_tracklist,
+            video_track_mask => [ map { 0 } @$new_tracklist ],
         );
 
         $medium = $c->model('Medium')->get_by_id(1);
@@ -407,6 +412,7 @@ test 'Accept/failure conditions regarding links' => sub {
                     Track->meta->clone_object($_, name => 'Renamed track')
                 } $medium->all_tracks,
             ],
+            video_track_mask => [ map { 0 } $medium->all_tracks ],
         );
 
         my $recording = $c->model('Recording')->insert({
@@ -462,6 +468,7 @@ test 'Auto-editing edit medium' => sub {
                         is_data_track => 0,
                     ),
                 ],
+                video_track_mask => [0],
             )
         };
     };
@@ -482,6 +489,7 @@ test 'Auto-editing edit medium' => sub {
                 tracklist  => [
                     $track->meta->clone_object($track, recording_id => 1),
                 ],
+                video_track_mask => [0],
             )
         };
     };
@@ -594,6 +602,7 @@ test 'Tracks can be reordered' => sub {
             $medium->tracks->[1],
             $medium->tracks->[0],
         ],
+        video_track_mask => [0, 0],
     );
 
     $edit->accept;
@@ -606,12 +615,14 @@ test 'Tracks can be reordered' => sub {
                 {%{$track_hashes->[1]}, position => 1},
                 {%{$track_hashes->[0]}, position => 2},
             ],
+            video_track_mask => [0, 0],
         },
         old => {
             tracklist => [
                 $track_hashes->[0],
                 $track_hashes->[1],
             ],
+            video_track_mask => [0, 0],
         },
         release => {
             id => $release_row->{id},
@@ -698,6 +709,7 @@ test 'Tracklist merging (MBS-8752 / MBS-7475)' => sub {
         edit_type => $EDIT_MEDIUM_EDIT,
         to_edit => $medium,
         tracklist => $expected_tracklist,
+        video_track_mask => [ map { 0 } @$expected_tracklist ],
     );
 
     accept_edit($c, $edit);
@@ -839,6 +851,7 @@ sub create_edit {
         format_id => 1,
         name => 'Edited name',
         tracklist => $tracklist,
+        video_track_mask => [ map { 0 } @$tracklist ],
         position => 2,
     );
 }

@@ -52,6 +52,9 @@ my $edit = $c->model('Edit')->create(
     format_id => 1,
     release => $c->model('Release')->get_by_id(1),
     tracklist => $tracklist,
+    video_track_mask => [
+        0,
+    ],
 );
 
 cmp_set($edit->related_entities->{artist}, [ 1, 2 ]);
@@ -97,6 +100,10 @@ $edit = $c->model('Edit')->create(
         $tracklist->[0],
         $tracklist->[0]->meta->clone_object($tracklist->[0], position => 2),
     ],
+    video_track_mask => [
+        0,
+        0,
+    ],
 );
 
 my $medium_id = $edit->medium_id;
@@ -130,12 +137,21 @@ $edit = $c->model('Edit')->create(
     position => 2,
     format_id => 1,
     release => $c->model('Release')->get_by_id(1),
-    tracklist => $tracks_creating_recordings,
+    tracklist => [
+        $tracks_creating_recordings->[0],
+        $tracks_creating_recordings->[0]->meta->clone_object($tracks_creating_recordings->[0], position => 2),
+    ],
+    video_track_mask => [
+        0,
+        1,
+    ],
 );
 
 $c->model('Edit')->load_all($edit);
 ok($edit->display_data);
 ok(defined $edit->display_data->{tracks}->[0]->{recording}{id}, 'New recording was created');
+ok(defined $edit->display_data->{tracks}->[1]->{recording}{id}, 'New recording was created');
+ok($edit->display_data->{tracks}->[1]->{recording}{video}, 'New recording is video');
 
 };
 
