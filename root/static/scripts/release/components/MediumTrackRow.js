@@ -15,7 +15,8 @@ import {SanitizedCatalystContext} from '../../../../context.mjs';
 import loopParity from '../../../../utility/loopParity.js';
 import ArtistCreditLink
   from '../../common/components/ArtistCreditLink.js';
-import EntityLink from '../../common/components/EntityLink.js';
+import EntityLink, {Comment}
+  from '../../common/components/EntityLink.js';
 import RatingStars from '../../common/components/RatingStars.js';
 import formatTrackLength
   from '../../common/utility/formatTrackLength.js';
@@ -30,6 +31,12 @@ component _MediumTrackRow(
   const $c = React.useContext(SanitizedCatalystContext);
   const recordingAC = track.recording?.artistCredit;
   const recordingAlias = track.recording?.primaryAlias;
+  const recordingName = track.recording?.name;
+  const recordingComment = track.recording?.comment;
+  const showRecordingComment = (
+    nonEmpty(recordingComment) &&
+    track.name !== recordingName + ' (' + recordingComment + ')'
+  );
 
   return (
     <tr
@@ -45,6 +52,10 @@ component _MediumTrackRow(
           content={track.name}
           entity={track.recording}
         />
+
+        {(showRecordingComment /*:: && recordingComment */) ? (
+          <Comment className="comment" comment={recordingComment} />
+        ) : null}
 
         {/* Show recording primary alias only to logged in users to avoid
           * confusing visitors with recordings.

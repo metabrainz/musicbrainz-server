@@ -73,7 +73,7 @@ const iconClassPicker = {
   work: 'worklink',
 };
 
-component Comment(
+export component Comment(
   alias?: string,
   className: string,
   comment: string,
