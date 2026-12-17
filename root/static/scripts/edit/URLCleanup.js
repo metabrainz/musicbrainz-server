@@ -2377,7 +2377,29 @@ export const CLEANUPS: CleanupEntries = {
   'dailymotion': {
     hostname: 'dailymotion.com',
     match: [/^(https?:\/\/)?([^/]+\.)?(dailymotion\.com\/)/i],
-    restrict: [{...LINK_TYPES.streamingfree, ...LINK_TYPES.videochannel}],
+    restrict: [
+      LINK_TYPES.interview,
+      {...LINK_TYPES.streamingfree, ...LINK_TYPES.videochannel},
+    ],
+    select(url, sourceType) {
+      if (sourceType === 'artist') {
+        if (/^https:\/\/www\.dailymotion\.com\/(?!video\/)/.test(url)) {
+          return LINK_TYPES.videochannel.artist;
+        }
+        /*
+         * We do not autoselect interview for videos in case the user meant
+         * to add a channel link and made a mistake.
+         */
+        return false;
+      }
+      if (sourceType === 'recording') {
+        return LINK_TYPES.streamingfree.recording;
+      }
+      if (sourceType === 'release') {
+        return LINK_TYPES.streamingfree.release;
+      }
+      return false;
+    },
     clean(url) {
       const m = /^(?:https?:\/\/)?(?:www\.)?dailymotion\.com\/((([^/?#]+)(?:\/[^?#]*)?)(?:\?[^#]*)?(?:#(.+)?)?)$/.exec(url);
       if (m) {
@@ -2408,12 +2430,24 @@ export const CLEANUPS: CleanupEntries = {
       const m = /^https:\/\/www\.dailymotion\.com\/(?:(?:(user|video)\/)?[^/?#]+)$/.exec(url);
       if (m) {
         const prefix = m[1];
+        if (id === LINK_TYPES.interview.artist) {
+          if (prefix === 'video') {
+            return {result: true};
+          }
+          return {
+            error: l('Only video links are allowed as interviews.'),
+            result: false,
+            target: ERROR_TARGETS.ENTITY,
+          };
+        }
         if (Object.values(LINK_TYPES.videochannel).includes(id)) {
           if (prefix === 'video') {
             return {
               error: linkToChannelMsg(),
               result: false,
-              target: ERROR_TARGETS.ENTITY,
+              target: id === LINK_TYPES.videochannel.artist
+                ? ERROR_TARGETS.RELATIONSHIP
+                : ERROR_TARGETS.ENTITY,
             };
           }
           return {result: prefix === 'user'};
