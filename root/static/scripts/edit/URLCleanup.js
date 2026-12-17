@@ -456,6 +456,31 @@ type CleanupEntries = {
   readonly [type: string]: CleanupEntry,
 };
 
+const MASTODON_HOSTNAMES = [
+  'chaos.social',
+  'fedibird.com',
+  'fosstodon.org',
+  'hachyderm.io',
+  'infosec.exchange',
+  'mas.to',
+  'mastodon.*',
+  'mastodonapp.uk',
+  'metalhead.club',
+  'mstdn.*',
+  'ohai.social',
+  'pawoo.net',
+  'techhub.social',
+  'toot.community',
+  'universeodon.com',
+];
+
+const MASTODON_MATCH_REGEXPS = MASTODON_HOSTNAMES.map(host => {
+  const pattern = host.endsWith('.*')
+    ? host.slice(0, -1).replaceAll('.', '\\.') + '[^/]+'
+    : host.replaceAll('.', '\\.');
+  return new RegExp(`^(?:https?://)?(?:[^/]+\\.)?${pattern}/`, 'i');
+});
+
 /* eslint-disable sort-keys */
 export const CLEANUPS: CleanupEntries = {
   '7digital': {
@@ -4241,6 +4266,34 @@ export const CLEANUPS: CleanupEntries = {
             };
         }
         return {result: false, target: ERROR_TARGETS.RELATIONSHIP};
+      }
+      return {result: false, target: ERROR_TARGETS.URL};
+    },
+  },
+  'mastodon': {
+    hostname: MASTODON_HOSTNAMES,
+    match: MASTODON_MATCH_REGEXPS,
+    restrict: [LINK_TYPES.socialnetwork],
+    clean(url) {
+      url = url.replace(
+        /^(?:https?:\/\/)?(?:www\.)?([^/]+)\/(.*)$/i,
+        (_, host: string, path: string) => (
+          `https://${host.toLowerCase()}/${path}`
+        ),
+      );
+      url = url.replace(
+        /^https:\/\/([^/]+)\/users\/([^/?#]+)\/statuses\/(\d+)(?:[/?#].*)?$/,
+        'https://$1/@$2/$3',
+      );
+      url = url.replace(
+        /^https:\/\/([^/]+)\/(?:users\/|@)([^/?#]+)(\/\d+(?=[/?#]|$))?(?:[/?#].*)?$/,
+        'https://$1/@$2$3',
+      );
+      return url;
+    },
+    validate(url) {
+      if (/^https:\/\/[^/]+\/@[^/?#@]+$/.test(url)) {
+        return {result: true};
       }
       return {result: false, target: ERROR_TARGETS.URL};
     },

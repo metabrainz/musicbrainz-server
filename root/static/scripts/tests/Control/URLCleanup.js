@@ -4248,6 +4248,57 @@ limited_link_type_combinations: [
             expected_clean_url: 'http://www.maniadb.com/album/736792',
        only_valid_entity_types: ['release_group'],
   },
+  // Mastodon
+  {
+                     input_url: 'https://mastodon.social/@metabrainz',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'socialnetwork',
+            expected_clean_url: 'https://mastodon.social/@metabrainz',
+       only_valid_entity_types: ['artist', 'event', 'label', 'place', 'series'],
+  },
+  {
+                     input_url: 'mastodon.social/@metabrainz/?tab=media#bio',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'socialnetwork',
+            expected_clean_url: 'https://mastodon.social/@metabrainz',
+       only_valid_entity_types: ['artist', 'event', 'label', 'place', 'series'],
+  },
+  {
+                     input_url: 'http://www.Mastodon.Online/@MusicBrainz/followers',
+             input_entity_type: 'label',
+    expected_relationship_type: 'socialnetwork',
+            expected_clean_url: 'https://mastodon.online/@MusicBrainz',
+       only_valid_entity_types: ['artist', 'event', 'label', 'place', 'series'],
+  },
+  {
+                     input_url: 'https://mstdn.social/users/metabrainz',
+             input_entity_type: 'event',
+    expected_relationship_type: 'socialnetwork',
+            expected_clean_url: 'https://mstdn.social/@metabrainz',
+       only_valid_entity_types: ['artist', 'event', 'label', 'place', 'series'],
+  },
+  {
+                     input_url: 'https://mastodon.social/@metabrainz/111222333444555666',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'socialnetwork',
+            expected_clean_url: 'https://mastodon.social/@metabrainz/111222333444555666',
+       only_valid_entity_types: [],
+                expected_error: {
+                                  error: undefined,
+                                  target: 'url',
+                                },
+  },
+  {
+                     input_url: 'https://mastodon.social/explore',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'socialnetwork',
+            expected_clean_url: 'https://mastodon.social/explore',
+       only_valid_entity_types: [],
+                expected_error: {
+                                  error: undefined,
+                                  target: 'url',
+                                },
+  },
   // Melon
   {
                      input_url: 'https://www.melon.com/album/detail.htm?albumId=11074452#d_cmtpgn',
