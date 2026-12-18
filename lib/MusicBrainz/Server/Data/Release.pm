@@ -750,6 +750,7 @@ sub load_with_medium_for_recording
           track.length AS t_length,
           track.artist_credit AS t_artist_credit,
           track.number AS t_number,
+          track.is_data_track AS t_is_data_track,
           date_year, date_month, date_day
         FROM track
         JOIN medium ON medium.id = track.medium
