@@ -675,6 +675,25 @@ test 'load_with_medium_for_recording' => sub {
     );
 };
 
+test 'load_with_medium_for_recording preserves data tracks' => sub {
+    my $c = shift->c;
+    MusicBrainz::Server::Test->prepare_test_database($c, '+release');
+    $c->sql->do(<<~'SQL');
+        INSERT INTO recording (id, gid, name, artist_credit)
+            VALUES (1000, 'c117d690-4612-4c5c-82af-7fcb59a2a9a7', 'Data track', 1);
+        INSERT INTO track (id, gid, name, artist_credit, medium, position, number, recording, is_data_track)
+            VALUES (1000, 'c76e5b03-7672-4128-991f-db7d28eba197', 'Data track', 1, 1, 3, '3', 1000, TRUE);
+        SQL
+
+    my ($releases) = $c->model('Release')->load_with_medium_for_recording(1000, 25, 0);
+    my ($medium) = $releases->[0]->all_mediums;
+    my ($track) = $medium->all_tracks;
+
+    is($track->id, 1000, 'The release contains the requested track');
+    ok($track->is_data_track, 'The track retains its data-track flag');
+    is_deeply($medium->cdtoc_tracks, [], 'The data track is excluded from audio tracks');
+};
+
 test 'find_by_disc_id' => sub {
     my $test = shift;
     my $c = $test->c;
