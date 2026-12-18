@@ -144,7 +144,7 @@ INSERT INTO recording_gid_redirect (gid, new_id, created) VALUES
     ('23ba24f0-dc22-fcd4-b729-b86d381a9d8a', 20937085, '2012-04-09 20:07:05.161415+00');
 
 INSERT INTO release_group (id, gid, name, artist_credit, type, comment, edits_pending, last_updated) VALUES
-    (94299, 'df295d32-f18f-333d-a94c-e168c6323a9a', 'Demons', 20211, 2, '', 0, '2009-05-25 10:03:19.927951+00'),
+    (94299, 'df295d32-f18f-333d-a94c-e168c6323a9a', 'Demons', 20211, 2, 'Super Furry Animals single', 0, '2009-05-25 10:03:19.927951+00'),
     (1581583, '1fd18f5b-9a92-41fd-a590-da6b5cc60d85', '★', 956, 1, 'Blackstar', 0, '2019-02-26 13:00:56.920656+00'),
     (1954919, '566b08ae-2b02-4fdb-a5d8-6a54fd16df27', 'Weapons of Mass Seduction', 2196047, 1, '', 0, '2018-04-11 10:09:52.335103+00');
 
