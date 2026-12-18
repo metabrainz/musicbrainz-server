@@ -216,6 +216,7 @@ Images:
     icons/add_row.svg
     icons/delete_row.svg
     icons/edit.svg
+    icons/information.svg
     icons/open_edits_for_entity.svg
     icons/open_edits_for_rel.svg
 

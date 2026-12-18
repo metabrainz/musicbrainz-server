@@ -7,8 +7,15 @@
  * later version: http://www.gnu.org/licenses/gpl-2.0.txt
  */
 
+import * as React from 'react';
+
 import UserAccountLayout from '../components/UserAccountLayout.js';
 import {CONTACT_URL} from '../constants.js';
+import {SanitizedCatalystContext} from '../context.mjs';
+import {
+  getRestrictionsMessage,
+  getRestrictionsVisibleToUser,
+} from '../static/scripts/common/utility/privileges.js';
 import FormCsrfToken
   from '../static/scripts/edit/components/FormCsrfToken.js';
 import FormRow from '../static/scripts/edit/components/FormRow.js';
@@ -69,6 +76,11 @@ const reportReasonOptions = {
 };
 
 component ReportUser(form: ReportUserFormT, user: AccountLayoutUserT) {
+  const $c = React.useContext(SanitizedCatalystContext);
+  const restrictionsMessage = getRestrictionsMessage(
+    getRestrictionsVisibleToUser(user, $c.user),
+  );
+
   return (
     <UserAccountLayout
       entity={user}
@@ -89,6 +101,10 @@ component ReportUser(form: ReportUserFormT, user: AccountLayoutUserT) {
         </p>
       ) : (
         <>
+          {restrictionsMessage == null ? null : (
+            <p>{restrictionsMessage}</p>
+          )}
+
           <p>
             {exp.l(
               `Please review our {uri|Code of Conduct} before

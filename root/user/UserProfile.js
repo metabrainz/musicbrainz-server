@@ -13,6 +13,7 @@ import UserAccountLayout, {
   sanitizedAccountLayoutUser,
 } from '../components/UserAccountLayout.js';
 import {CatalystContext, SanitizedCatalystContext} from '../context.mjs';
+import informationIconUrl from '../static/images/icons/information.svg';
 import manifest from '../static/manifest.mjs';
 import {
   StandaloneSpammerButton,
@@ -33,7 +34,8 @@ import bracketed, {bracketedText}
 import escapeRegExp from '../static/scripts/common/utility/escapeRegExp.mjs';
 import nonEmpty from '../static/scripts/common/utility/nonEmpty.js';
 import {
-  getRestrictionsForUser,
+  getRestrictionsMessage,
+  getRestrictionsVisibleToUser,
   isAccountAdmin,
   isAddingNotesDisabled,
   isAutoEditor,
@@ -42,7 +44,6 @@ import {
   isLocationEditor,
   isRelationshipEditor,
   isSpammer,
-  isUntrusted,
   isWikiTranscluder,
 } from '../static/scripts/common/utility/privileges.js';
 import {formatCount, formatPercentage} from '../statistics/utilities.js';
@@ -881,11 +882,8 @@ component UserProfile(
   const adminViewing = $c.user != null && isAccountAdmin($c.user);
   const userIsSpammer = isSpammer(user);
   const encodedName = encodeURIComponent(user.name);
-  const restrictions = getRestrictionsForUser(user);
-  // We specifically never show "untrusted" to non-admin users
-  if (adminViewing && isUntrusted(user)) {
-    restrictions.push(l_admin('Untrusted'));
-  }
+  const restrictions = getRestrictionsVisibleToUser(user, $c.user);
+  const restrictionsMessage = getRestrictionsMessage(restrictions);
   const searchEditNotesURL = $c.user == null
     ? ''
     : '/search/edits' +
@@ -976,12 +974,23 @@ component UserProfile(
                 </>
               ) : null}
               {viewingOwnProfile ? null : (
-                <a
-                  className="styled-button negative"
-                  href={`/user/${encodedName}/report`}
-                >
-                  {l('Report this user for bad behavior')}
-                </a>
+                <>
+                  <a
+                    className="styled-button negative"
+                    href={`/user/${encodedName}/report`}
+                  >
+                    {l('Report this user for bad behavior')}
+                  </a>
+                  {restrictionsMessage == null ? null : (
+                    <img
+                      alt={restrictionsMessage}
+                      className="restrictions-info"
+                      height={16}
+                      src={informationIconUrl}
+                      title={restrictionsMessage}
+                    />
+                  )}
+                </>
               )}
               <a className="styled-button" href={searchEditNotesURL}>
                 {viewingOwnProfile

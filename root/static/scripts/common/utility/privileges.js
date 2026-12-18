@@ -24,6 +24,7 @@ import {
   VOTING_DISABLED_FLAG,
   WIKI_TRANSCLUSION_FLAG,
 } from '../../../../constants.js';
+import {commaListText} from '../i18n/commaList.js';
 
 type EditorPropT = ?{readonly privileges: number, ...};
 
@@ -168,4 +169,32 @@ export function getRestrictionsForUser(editor: EditorPropT): Array<string> {
   }
 
   return restrictions;
+}
+
+export function getRestrictionsVisibleToUser(
+  editor: EditorPropT,
+  viewer: EditorPropT,
+): Array<string> {
+  const restrictions = getRestrictionsForUser(editor);
+  // We specifically never show "untrusted" to non-admin users
+  if (isAccountAdmin(viewer) && isUntrusted(editor)) {
+    restrictions.push(l_admin('Untrusted'));
+  }
+  return restrictions;
+}
+
+export function getRestrictionsMessage(
+  restrictions: ReadonlyArray<string>,
+): string | null {
+  if (!restrictions.length) {
+    return null;
+  }
+  return texp.ln(
+    `This user already has the following restriction applied:
+     {restrictions}.`,
+    `This user already has the following restrictions applied:
+     {restrictions}.`,
+    restrictions.length,
+    {restrictions: commaListText(restrictions)},
+  );
 }
