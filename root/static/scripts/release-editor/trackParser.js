@@ -191,8 +191,15 @@ const trackParser = releaseEditor.trackParser = {
        * can't easily do anything with it because the parsed text likely
        * contains bits for every artist.
        */
-      if (data.artist && data.artistCredit.names.length === 1) {
-        data.artistCredit.names[0].name = data.artist;
+      if (
+        data.artist &&
+        data.artistCredit.names.length === 1 &&
+        data.artistCredit.names[0].name !== data.artist
+      ) {
+        data.artistCredit = {
+          ...data.artistCredit,
+          names: [{...data.artistCredit.names[0], name: data.artist}],
+        };
       }
 
       if (matchedTrack) {
