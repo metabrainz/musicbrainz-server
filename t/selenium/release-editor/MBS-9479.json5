@@ -20,6 +20,11 @@
       value: '',
     },
     {
+      command: 'assertTextMatches',
+      target: 'css=#information .duplicate-release-groups-list label:first-child span',
+      value: 'Super Furry Animals single',
+    },
+    {
       command: 'assertEval',
       target: "document.querySelector('#release-group').value",
       value: 'Demons',

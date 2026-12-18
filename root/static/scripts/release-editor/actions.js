@@ -137,6 +137,7 @@ const actions = {
         const results = data.slice(0, -1).map((rg) => {
           rg.details = bracketedText(
             commaOnlyList([
+              rg.comment,
               rg.l_type_name,
               texp.ln(
                 '{num} release',
