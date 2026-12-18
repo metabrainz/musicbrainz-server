@@ -203,6 +203,41 @@ parserTest((
 });
 
 parserTest((
+  'case changes replace a reused track artist credit (MBS-14585)'
+), function (t) {
+  t.plan(4);
+
+  Object.assign(trackParser.options, {
+    hasTrackArtists: true,
+    useTrackArtists: true,
+  });
+
+  const release = new fields.Release({
+    artistCredit: common.testArtistCredit,
+    mediums: [{
+      tracks: [{
+        artistCredit: common.testArtistCredit,
+        name: 'Example track',
+      }],
+    }],
+  });
+  const medium = release.mediums()[0];
+  const originalTrack = medium.tracks()[0];
+  const originalCredit = originalTrack.artistCredit();
+  const [track] = trackParser.parse('Example track - BOREDOMS', medium);
+  const updatedCredit = track.artistCredit();
+
+  t.equal(track, originalTrack, 'the existing track is reused');
+  t.notEqual(updatedCredit, originalCredit, 'the editor receives a new credit');
+  t.equal(originalCredit.names[0].name, 'Boredoms', 'the old credit is intact');
+  t.deepEqual(
+    updatedCredit.names[0],
+    {...originalCredit.names[0], name: 'BOREDOMS'},
+    'the new credited name retains the linked artist',
+  );
+});
+
+parserTest((
   'MBS-7451: track parser can clear TOC track lengths'
 ), function (t) {
   t.plan(1);
