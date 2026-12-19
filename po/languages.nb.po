@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2026-11-12 20:13+0000\n"
+"PO-Revision-Date: 2026-12-08 14:13+0000\n"
 "Last-Translator: Akira Holm "
 "<apekattquest_monkeypython@users.noreply.translations.metabrainz.org>\n"
 "Language-Team: Norwegian Bokmål <https://translations.metabrainz.org/"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. frequency:1 iso_code_3:abk
 #: DB:language/name:2
@@ -742,7 +742,7 @@ msgstr "Estisk"
 #. frequency:1 iso_code_3:ewe
 #: DB:language/name:124
 msgid "Ewe"
-msgstr "Ewe"
+msgstr "Eve"
 
 #. frequency:1 iso_code_3:ewo
 #: DB:language/name:125
@@ -822,7 +822,7 @@ msgstr ""
 #. frequency:1 iso_code_3:fur
 #: DB:language/name:139
 msgid "Friulian"
-msgstr "Friulisk"
+msgstr "Friulsk"
 
 #. frequency:1 iso_code_3:ful
 #: DB:language/name:138
@@ -842,7 +842,7 @@ msgstr ""
 #. frequency:1 iso_code_3:glg
 #: DB:language/name:150
 msgid "Galician"
-msgstr "Gælisk"
+msgstr "Galisisk"
 
 #. frequency:1 iso_code_3:lug
 #: DB:language/name:249
@@ -867,7 +867,7 @@ msgstr ""
 #. frequency:1 iso_code_3:gez
 #: DB:language/name:146
 msgid "Geez"
-msgstr "Ge'ez"
+msgstr "Geez"
 
 #. frequency:1 iso_code_3:kat
 #: DB:language/name:144
