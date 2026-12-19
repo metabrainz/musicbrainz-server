@@ -6,13 +6,14 @@
 # Translators:
 # Никола Крстевски <email address hidden>, 2015
 # Никола Крстевски <email address hidden>, 2015
+# eevan <ivan.pesic@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 18:10+0100\n"
-"PO-Revision-Date: 2024-04-17 17:39+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-13 14:13+0000\n"
+"Last-Translator: eevan <ivan.pesic@gmail.com>\n"
 "Language-Team: Serbian <https://translations.metabrainz.org/projects/"
 "musicbrainz/server/sr/>\n"
 "Language: sr\n"
@@ -21,11 +22,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: ../root/components/common-macros.tt:11
 msgid " ({text})"
-msgstr "({text})"
+msgstr " ({text})"
 
 #: ../root/cdstub/cdstub.tt:4 ../root/release/edit/tracklist.tt:161
 #: ../root/release/edit/tracklist.tt:511 ../root/cdstub/CDStubInfo.js:19
@@ -980,7 +981,7 @@ msgstr ""
 #: ../root/components/forms.tt:170 ../root/components/forms.tt:195
 #: ../root/static/scripts/edit/components/GuessCaseOptions.js:101
 msgid "English"
-msgstr "Енглески"
+msgstr "енглески"
 
 #: ../root/release/edit/tracklist.tt:3
 msgid "Enter a tracklist below:"
@@ -1219,7 +1220,7 @@ msgstr[2] ""
 #: ../root/components/forms.tt:172 ../root/components/forms.tt:197
 #: ../root/static/scripts/edit/components/GuessCaseOptions.js:103
 msgid "French"
-msgstr "Француски"
+msgstr "француски"
 
 #: ../root/cdstub/index.tt:30 ../root/cdstub/CDStubIndex.js:51
 #: ../root/cdtoc/CDTocInfo.js:22
@@ -3163,7 +3164,7 @@ msgstr ""
 #: ../root/components/forms.tt:173 ../root/components/forms.tt:198
 #: ../root/static/scripts/edit/components/GuessCaseOptions.js:104
 msgid "Turkish"
-msgstr "Турски"
+msgstr "турски"
 
 #: ../root/artist/edit_form.tt:18 ../root/edit/search_macros.tt:480
 #: ../root/label/edit_form.tt:13 ../root/place/edit_form.tt:17
