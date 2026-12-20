@@ -11,7 +11,7 @@ import test from 'tape';
 import utils from '../../release-editor/utils.js';
 
 test('unformatTrackLength', function (t) {
-  t.plan(7);
+  t.plan(11);
 
   const seconds = 1000;
   const minutes = 60 * seconds;
@@ -39,6 +39,26 @@ test('unformatTrackLength', function (t) {
     utils.unformatTrackLength('14:15:16'),
     (14 * hours) + (15 * minutes) + (16 * seconds),
     'unformatTrackLength',
+  );
+  t.equal(
+    utils.unformatTrackLength('1.23.45'),
+    hours + (23 * minutes) + (45 * seconds),
+    'unformatTrackLength handles multiple dot separators',
+  );
+  t.equal(
+    utils.unformatTrackLength('1:23.45'),
+    hours + (23 * minutes) + (45 * seconds),
+    'unformatTrackLength handles mixed colon and dot separators',
+  );
+  t.equal(
+    utils.unformatTrackLength('03,45'),
+    (3 * minutes) + (45 * seconds),
+    'unformatTrackLength handles comma separator',
+  );
+  t.equal(
+    utils.unformatTrackLength("03'45"),
+    (3 * minutes) + (45 * seconds),
+    'unformatTrackLength handles apostrophe separator',
   );
 });
 
