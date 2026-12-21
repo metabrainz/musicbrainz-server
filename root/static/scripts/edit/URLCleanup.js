@@ -2984,29 +2984,6 @@ export const CLEANUPS: CleanupEntries = {
     hostname: 'music-flo.com',
     match: [/^(https?:\/\/)?((www|m)\.)?music-flo\.com\//i],
     restrict: [LINK_TYPES.streamingpaid],
-    select(url, sourceType) {
-      const m = /^https:\/\/www\.music-flo\.com\/detail\/(album|artist|track)\/\d+(?:[/?#]|$)/.exec(url);
-      if (m) {
-        switch (m[1]) {
-          case 'album':
-            if (sourceType === 'release') {
-              return LINK_TYPES.streamingpaid.release;
-            }
-            break;
-          case 'artist':
-            if (sourceType === 'artist') {
-              return LINK_TYPES.streamingpaid.artist;
-            }
-            break;
-          case 'track':
-            if (sourceType === 'recording') {
-              return LINK_TYPES.streamingpaid.recording;
-            }
-            break;
-        }
-      }
-      return false;
-    },
     clean(url) {
       url = url.replace(/^(?:https?:\/\/)?(?:(?:www|m)\.)?music-flo\.com\//i, 'https://www.music-flo.com/');
       url = url.replace(/^(https:\/\/www\.music-flo\.com\/detail\/album\/\d+)(?:\/albumtrack)?(?:[/?#].*)?$/, '$1/albumtrack');
