@@ -2980,6 +2980,40 @@ export const CLEANUPS: CleanupEntries = {
       return {result: true, target: ERROR_TARGETS.URL};
     },
   },
+  'flo': {
+    hostname: 'music-flo.com',
+    match: [/^(https?:\/\/)?((www|m)\.)?music-flo\.com\//i],
+    restrict: [LINK_TYPES.streamingpaid],
+    clean(url) {
+      url = url.replace(/^(?:https?:\/\/)?(?:(?:www|m)\.)?music-flo\.com\//i, 'https://www.music-flo.com/');
+      url = url.replace(/^(https:\/\/www\.music-flo\.com\/detail\/album\/\d+)(?:\/albumtrack)?(?:[/?#].*)?$/, '$1/albumtrack');
+      url = url.replace(/^(https:\/\/www\.music-flo\.com\/detail\/artist\/\d+)(?:[/?#].*)?$/, '$1/track');
+      url = url.replace(/^(https:\/\/www\.music-flo\.com\/detail\/track\/\d+)(?:[/?#].*)?$/, '$1/details');
+      return url;
+    },
+    validate(url, id) {
+      if (/^https:\/\/www\.music-flo\.com\/search\//.test(url)) {
+        return {
+          error: noLinkToSearchMsg(),
+          result: false,
+          target: ERROR_TARGETS.URL,
+        };
+      }
+      const m = /^https:\/\/www\.music-flo\.com\/detail\/(album|artist|track)\/\d+(?:[/?#]|$)/.exec(url);
+      if (m) {
+        switch (id) {
+          case LINK_TYPES.streamingpaid.release:
+            return {result: m[1] === 'album', target: ERROR_TARGETS.ENTITY};
+          case LINK_TYPES.streamingpaid.artist:
+            return {result: m[1] === 'artist', target: ERROR_TARGETS.ENTITY};
+          case LINK_TYPES.streamingpaid.recording:
+            return {result: m[1] === 'track', target: ERROR_TARGETS.ENTITY};
+        }
+        return {result: false, target: ERROR_TARGETS.RELATIONSHIP};
+      }
+      return {result: false, target: ERROR_TARGETS.URL};
+    },
+  },
   'foursquare': {
     hostname: 'foursquare.com',
     match: [/^(https?:\/\/)?([^/]+\.)?foursquare\.com\//i],
