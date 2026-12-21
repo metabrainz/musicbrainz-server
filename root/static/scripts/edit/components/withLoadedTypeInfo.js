@@ -102,8 +102,12 @@ export default function withLoadedTypeInfo<Config extends {...}>(
         if (typeInfoPromise == null) {
           typeInfoPromise = loadTypeInfo(typeName);
           typeInfoPromises.set(typeName, typeInfoPromise);
-          await typeInfoPromise;
-          typeInfoPromises.delete(typeName);
+          try {
+            await typeInfoPromise;
+          } finally {
+            // Drop failed loads too, so a later retry fetches again.
+            typeInfoPromises.delete(typeName);
+          }
         } else {
           await typeInfoPromise;
           await sleep(500);
@@ -113,20 +117,24 @@ export default function withLoadedTypeInfo<Config extends {...}>(
       setLoading(false);
     }, [loadTypeInfo]);
 
+    const handleLoadError = React.useCallback((error: Error) => {
+      setTypeInfoLoadErrors(errors => [...errors, error.message]);
+    }, []);
+
     React.useEffect(() => {
       loadingCanceledRef.current = false;
 
-      loadAllTypeInfo().catch((error) => {
-        setTypeInfoLoadErrors([
-          ...typeInfoLoadErrors,
-          error.message,
-        ]);
-      });
+      loadAllTypeInfo().catch(handleLoadError);
 
       return () => {
         loadingCanceledRef.current = true;
       };
-    }, [loadAllTypeInfo, typeInfoLoadErrors]);
+    }, [handleLoadError, loadAllTypeInfo]);
+
+    const retryLoadingTypeInfo = React.useCallback(() => {
+      setTypeInfoLoadErrors([]);
+      loadAllTypeInfo().catch(handleLoadError);
+    }, [handleLoadError, loadAllTypeInfo]);
 
     return (
       isLoading ? (
@@ -135,6 +143,11 @@ export default function withLoadedTypeInfo<Config extends {...}>(
             {typeInfoLoadErrors.map((error, index) => (
               <li key={index}>{error}</li>
             ))}
+            <li>
+              <button onClick={retryLoadingTypeInfo} type="button">
+                {l('Try again')}
+              </button>
+            </li>
           </ul>
         ) : (
           <p className="loading-message">
