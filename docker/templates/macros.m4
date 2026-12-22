@@ -80,6 +80,7 @@ m4_define(
     `mbs_build_deps',
     `m4_dnl
 build-essential
+libcurl4-openssl-dev
 libdb-dev
 libexpat1-dev
 libicu-dev
@@ -101,6 +102,7 @@ bzip2
 ca-certificates
 file
 iproute2
+libcurl4t64
 libdb5.3
 libexpat1
 libicu74
