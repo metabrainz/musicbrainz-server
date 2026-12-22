@@ -23,96 +23,93 @@ Readonly my $REVIEW_FAILURE_CACHE_TIMEOUT => 60 * 5; # 5 minutes
 # The sidebar is optional; don't hold a page for long waiting on it.
 Readonly my $REVIEW_REQUEST_TIMEOUT => 2;
 
+Readonly my %REVIEW_SORTS => (
+    recent => 'published_on',
+    popular => 'rating',
+);
+
+sub load_review_count {
+    my ($self, $entity) = @_;
+
+    my $cached = $self->_get_cached_reviews($entity, 'recent');
+    my $recent = $cached->{recent} //
+        $self->_fetch_review(_build_curl(), $entity, 'recent');
+    return if $recent->{failed};
+
+    $entity->review_count($recent->{count});
+}
+
 sub load_display_reviews {
     my ($self, $entity) = @_;
 
-    my $summary = $self->_get_review_summary($entity);
-    return unless $summary && !$summary->{failed};
+    my $curl = _build_curl();
+    my $cached = $self->_get_cached_reviews($entity, 'recent', 'popular');
+    my $recent = $cached->{recent} //
+        $self->_fetch_review($curl, $entity, 'recent');
+    return if $recent->{failed};
 
-    $entity->review_count($summary->{count});
-    $entity->most_recent_review(_parse_review($summary->{most_recent}));
+    $entity->review_count($recent->{count});
+    $entity->most_recent_review(_parse_review($recent->{review}));
+    return unless $entity->review_count > 1;
 
-    if ($entity->review_count > 1 && $summary->{most_popular}) {
-        $entity->most_popular_review(_parse_review($summary->{most_popular}));
-    }
+    my $popular = $cached->{popular} //
+        $self->_fetch_review($curl, $entity, 'popular');
+    return if $popular->{failed};
+
+    $entity->most_popular_review(_parse_review($popular->{review}));
+}
+
+sub _build_curl {
+    return MusicBrainz::Curl->new(timeout => $REVIEW_REQUEST_TIMEOUT);
+}
+
+sub _cache {
+    my ($self) = @_;
+    return $self->c->cache_manager->cache('critiquebrainz');
 }
 
 sub _review_cache_key {
-    my ($entity) = @_;
-    return 'critiquebrainz:review_summary:' . $entity->entity_type . ':' . $entity->gid;
+    my ($entity, $kind) = @_;
+    return join q(:), 'critiquebrainz:review', $kind, $entity->entity_type, $entity->gid;
 }
 
-sub _get_review_summary {
-    my ($self, $entity) = @_;
+sub _get_cached_reviews {
+    my ($self, $entity, @kinds) = @_;
 
-    my $key = _review_cache_key($entity);
-    my $cache = $self->c->cache_manager->cache('critiquebrainz');
-
-    my $summary = $cache->get($key);
-    return $summary if $summary;
-
-    $summary = $self->_fetch_review_summary($entity);
-    if ($summary) {
-        $cache->set($key => $summary, $summary->{partial}
-            ? $REVIEW_FAILURE_CACHE_TIMEOUT
-            : $REVIEW_CACHE_TIMEOUT);
-    } else {
-        $summary = { failed => 1 };
-        $cache->set($key => $summary, $REVIEW_FAILURE_CACHE_TIMEOUT);
-    }
-
-    return $summary;
+    my %keys = map { $_ => _review_cache_key($entity, $_) } @kinds;
+    my $cached = $self->_cache->get_multi(values %keys);
+    return { map { $_ => $cached->{$keys{$_}} } @kinds };
 }
 
-sub _fetch_review_summary {
-    my ($self, $entity) = @_;
+sub _fetch_review {
+    my ($self, $curl, $entity, $kind) = @_;
 
     my $url = URI->new(DBDefs->CRITIQUEBRAINZ_INTERNAL_SERVER . '/ws/1/review/');
 
-    my %params = (
+    $url->query_form(
         entity_id => $entity->gid,
         entity_type => $entity->entity_type,
         offset => 0,
         limit => 1,
         review_type => 'review', # Get only text reviews, not bare ratings
-        sort => 'published_on',
+        sort => $REVIEW_SORTS{$kind},
     );
-
-    $url->query_form(%params);
-
-    my $curl = MusicBrainz::Curl->new(timeout => $REVIEW_REQUEST_TIMEOUT);
-    my $content = $self->_get_review($curl, $url);
-    return unless $content;
-
-    my %summary = (
-        count => $content->{count},
-        most_recent => $content->{reviews}[0],
-    );
-
-    if (($content->{count} // 0) > 1) {
-        $params{sort} = 'rating';
-        $url->query_form(%params);
-
-        $content = $self->_get_review($curl, $url);
-        if ($content) {
-            $summary{most_popular} = $content->{reviews}[0];
-        } else {
-            # Still show what we have, but retry soon.
-            $summary{partial} = 1;
-        }
-    }
-
-    return \%summary;
-}
-
-sub _get_review {
-    my ($self, $curl, $url) = @_;
 
     my $response = $curl->get($url);
-    $response->is_success or return;
+    my $content = $response->is_success
+        ? eval { decode_json($response->content) }
+        : undef;
 
-    my $review = eval { decode_json($response->content) };
-    return $review;
+    my $result = $content
+        ? { count => $content->{count}, review => $content->{reviews}[0] }
+        : { failed => 1 };
+
+    $self->_cache->set(
+        _review_cache_key($entity, $kind) => $result,
+        $content ? $REVIEW_CACHE_TIMEOUT : $REVIEW_FAILURE_CACHE_TIMEOUT,
+    );
+
+    return $result;
 }
 
 sub _parse_review {
