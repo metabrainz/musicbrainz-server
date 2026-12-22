@@ -59,7 +59,10 @@ utils.unformatTrackLength = function (duration) {
     return parseInt(duration, 10);
   }
 
-  var parts = duration.split(/[:.',]/);
+  // Ignore milliseconds while keeping mixed separators in 1:23.45.
+  var parts = duration
+    .replace(/([:.',]\d{1,2})[.,]\d{3}\s*$/, '$1')
+    .split(/[:.',]/);
   if (parts[0] == '?' || parts[0] == '??' || duration === '') {
     return null;
   }
