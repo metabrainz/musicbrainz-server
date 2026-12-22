@@ -73,6 +73,7 @@ requires 'MooseX::Types'                              => '0.51';
 requires 'MooseX::Types::Structured'                  => '0.36';
 requires 'MooseX::Types::URI'                         => '0.10';
 requires 'MRO::Compat'                                => '0.15';
+requires 'Net::Curl'                                  => '0.60';
 requires 'Plack'                                      => '1.0054';
 requires 'Plack::Middleware::Debug'                   => '0.18';
 requires 'Readonly'                                   => '2.05';

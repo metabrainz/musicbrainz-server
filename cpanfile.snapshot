@@ -4573,6 +4573,29 @@ DISTRIBUTIONS
       perl 5.006
       strict 0
       warnings 0
+  Net-Curl-0.60
+    pathname: S/SY/SYP/Net-Curl-0.60.tar.gz
+    provides:
+      Net::Curl 0.60
+      Net::Curl::Compat 4.15
+      Net::Curl::Easy 0.60
+      Net::Curl::Easy::Code 0.60
+      Net::Curl::Form 0.60
+      Net::Curl::Form::Code 0.60
+      Net::Curl::Multi 0.60
+      Net::Curl::Multi::Code 0.60
+      Net::Curl::Share 0.60
+      Net::Curl::Share::Code 0.60
+    requirements:
+      Carp 0
+      DynaLoader 0
+      Exporter 0
+      ExtUtils::MakeMaker 0
+      ExtUtils::MakeMaker::Config 0
+      overload 0
+      perl 5.008001
+      strict 0
+      warnings 0
   Net-DNS-1.54
     pathname: N/NL/NLNETLABS/Net-DNS-1.54.tar.gz
     provides:

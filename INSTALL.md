@@ -196,6 +196,7 @@ Below outlines how to setup MusicBrainz server with local::lib.
     dependencies. Run the following steps as a normal user on your system.
 
         sudo apt-get install \
+            libcurl4-openssl-dev \
             libdb-dev \
             libexpat1-dev \
             libicu-dev \
