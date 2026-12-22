@@ -16,7 +16,7 @@ with 'MusicBrainz::Server::Data::Role::Context';
 
 # Review summaries are shown in entity sidebars and change rarely, so they are
 # cached instead of being fetched from CritiqueBrainz on every page view.
-Readonly my $REVIEW_CACHE_TIMEOUT => 60 * 60; # 1 hour
+Readonly my $REVIEW_CACHE_TIMEOUT => 24 * 60 * 60; # 1 day
 # When CritiqueBrainz can't be reached, remember that for a short while so
 # that every page view doesn't wait for another timeout.
 Readonly my $REVIEW_FAILURE_CACHE_TIMEOUT => 60 * 5; # 5 minutes
