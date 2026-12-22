@@ -104,6 +104,7 @@ sub CANONICAL_SERVER          { 'https://musicbrainz.org' }
 
 # The server used to link to CritiqueBrainz users and reviews.
 sub CRITIQUEBRAINZ_SERVER     { 'https://critiquebrainz.org' }
+sub CRITIQUEBRAINZ_INTERNAL_SERVER { shift->CRITIQUEBRAINZ_SERVER }
 
 # The URL where static resources are located, excluding the trailing slash.
 sub STATIC_RESOURCES_LOCATION { '//' . shift->WEB_SERVER . '/static/build' }

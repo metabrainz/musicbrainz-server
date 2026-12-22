@@ -67,7 +67,7 @@ sub _get_review_summary {
 sub _fetch_review_summary {
     my ($self, $entity) = @_;
 
-    my $url = URI->new(DBDefs->CRITIQUEBRAINZ_SERVER . '/ws/1/review/');
+    my $url = URI->new(DBDefs->CRITIQUEBRAINZ_INTERNAL_SERVER . '/ws/1/review/');
 
     my %params = (
         entity_id => $entity->gid,
