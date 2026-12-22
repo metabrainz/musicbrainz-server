@@ -7,6 +7,7 @@ use JSON;
 use Readonly;
 use Text::Markdown qw( markdown );
 use URI;
+use MusicBrainz::Curl;
 use MusicBrainz::Server::Data::Utils qw( non_empty );
 use aliased 'MusicBrainz::Server::Entity::CritiqueBrainz::Review';
 use aliased 'MusicBrainz::Server::Entity::CritiqueBrainz::User';
@@ -79,7 +80,8 @@ sub _fetch_review_summary {
 
     $url->query_form(%params);
 
-    my $content = $self->_get_review($url->as_string);
+    my $curl = MusicBrainz::Curl->new(timeout => $REVIEW_REQUEST_TIMEOUT);
+    my $content = $self->_get_review($curl, $url);
     return unless $content;
 
     my %summary = (
@@ -91,7 +93,7 @@ sub _fetch_review_summary {
         $params{sort} = 'rating';
         $url->query_form(%params);
 
-        $content = $self->_get_review($url->as_string);
+        $content = $self->_get_review($curl, $url);
         if ($content) {
             $summary{most_popular} = $content->{reviews}[0];
         } else {
@@ -104,15 +106,9 @@ sub _fetch_review_summary {
 }
 
 sub _get_review {
-    my ($self, $url) = @_;
+    my ($self, $curl, $url) = @_;
 
-    my $lwp = $self->c->lwp;
-    my $timeout = $lwp->timeout;
-    $lwp->timeout($REVIEW_REQUEST_TIMEOUT);
-    my $response = eval { $lwp->get($url) };
-    $lwp->timeout($timeout);
-
-    $response or return;
+    my $response = $curl->get($url);
     $response->is_success or return;
 
     my $review = eval { decode_json($response->content) };
