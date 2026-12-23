@@ -7,6 +7,7 @@
  * later version: http://www.gnu.org/licenses/gpl-2.0.txt
  */
 
+import type {CowContext} from 'mutate-cow';
 import mutate from 'mutate-cow';
 import * as React from 'react';
 
@@ -34,7 +35,10 @@ import FormCsrfToken from '../../edit/components/FormCsrfToken.js';
 import FormLabel from '../../edit/components/FormLabel.js';
 import FormRow from '../../edit/components/FormRow.js';
 import FormRowEmailLong from '../../edit/components/FormRowEmailLong.js';
-import FormRowPartialDate from '../../edit/components/FormRowPartialDate.js';
+import FormRowPartialDate, {
+  type ActionT as PartialDateActionT,
+  runReducer as runPartialDateReducer,
+} from '../../edit/components/FormRowPartialDate.js';
 import FormRowSelect from '../../edit/components/FormRowSelect.js';
 import FormRowTextArea from '../../edit/components/FormRowTextArea.js';
 import FormRowURLLong from '../../edit/components/FormRowURLLong.js';
@@ -65,6 +69,10 @@ type ActionT =
   | {
       readonly action: AutocompleteActionT<AreaT>,
       readonly type: 'update-area',
+    }
+  | {
+      readonly action: PartialDateActionT,
+      readonly type: 'update-birth-date',
     };
 /* eslint-enable ft-flow/sort-keys */
 
@@ -119,7 +127,43 @@ function createInitialState(
     form: initialForm,
   };
 }
+function validateBirthYear(
+  birthDateCtx: CowContext<PartialDateFieldT>,
+): void {
+  const birthDate = birthDateCtx.read();
+  const year = String(birthDate.field.year.value ?? '');
 
+  const minimumYearError = l('Birth year must be 1900 or later');
+  const maximumYearError =
+    l('Birth year must be no later than the current year');
+
+  const pendingErrors = (birthDate.pendingErrors ?? []).filter(
+    error => error !== minimumYearError && error !== maximumYearError,
+  );
+
+  if (/^\d{4}$/.test(year)) {
+    const numericYear = Number(year);
+    const currentYear = new Date().getFullYear();
+
+    if (numericYear < 1900 && !pendingErrors.includes(minimumYearError)) {
+      pendingErrors.push(minimumYearError);
+    }
+
+    if (
+      numericYear > currentYear &&
+      !pendingErrors.includes(maximumYearError)
+    ) {
+      pendingErrors.push(maximumYearError);
+    }
+  }
+
+  birthDateCtx
+    .set('pendingErrors', pendingErrors)
+    .set(
+      'errors',
+      birthDate.errors.filter(error => pendingErrors.includes(error)),
+    );
+}
 function reducer(state: StateT, action: ActionT): StateT {
   const newStateCtx = mutate(state);
   match (action) {
@@ -144,7 +188,18 @@ function reducer(state: StateT, action: ActionT): StateT {
         autocompleteReducer(state.area, action),
       );
     }
+    {type: 'update-birth-date', const action} => {
+      const birthDateCtx = newStateCtx.get(
+        'form',
+        'field',
+        'birth_date',
+      );
+
+      runPartialDateReducer(birthDateCtx, action);
+      validateBirthYear(birthDateCtx);
+    }
   }
+
   return newStateCtx.final();
 }
 
@@ -172,6 +227,11 @@ component EditProfileForm(
 
   const handleLanguageAdd = React.useCallback(() => {
     dispatch({type: 'add-language'});
+  }, [dispatch]);
+  const birthDateDispatch = React.useCallback((
+    action: PartialDateActionT,
+  ) => {
+    dispatch({action, type: 'update-birth-date'});
   }, [dispatch]);
 
   const form = state.form;
@@ -256,9 +316,9 @@ component EditProfileForm(
       </FormRow>
 
       <FormRowPartialDate
+        dispatch={birthDateDispatch}
         field={field.birth_date}
         label={l('Birth date:')}
-        uncontrolled
       />
       <FormRow hasNoLabel>
         {l(
