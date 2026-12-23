@@ -35,6 +35,20 @@ test all => sub {
     } );
     $mech->content_contains('invalid date', 'Invalid date 0-1-1 triggers validation failure.');
     $mech->submit_form( with_fields => {
+        'profile.birth_date.year' => 1899,
+        'profile.birth_date.month' => 1,
+        'profile.birth_date.day' => 1,
+    } );
+    $mech->content_contains('Birth year must be 1900 or later');
+
+    $mech->submit_form( with_fields => {
+        'profile.birth_date.year' => 9999,
+        'profile.birth_date.month' => 1,
+        'profile.birth_date.day' => 1,
+    } );
+    $mech->content_contains('Birth year must be no later than the current year');
+
+    $mech->submit_form( with_fields => {
         'profile.website' => 'http://example.com/~new_editor/',
         'profile.biography' => 'hello world!',
         'profile.email' => 'new_email@example.com',

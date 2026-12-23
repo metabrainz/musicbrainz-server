@@ -2,6 +2,7 @@ package MusicBrainz::Server::Form::Role::UserProfile;
 use strict;
 use warnings;
 
+use DateTime;
 use HTML::FormHandler::Moose::Role;
 use List::AllUtils qw( all any );
 use MusicBrainz::Server::Form::Utils qw( language_options select_options_tree validate_username );
@@ -91,8 +92,16 @@ sub validate_birth_date {
         return $field->add_error(l('You must supply a complete birth date for us to display your age.'));
     }
 
-    if ($field->field('year')->value < 1900) {
-        $field->field('year')->add_error(l('Birth year must be after 1900'));
+    if (defined $year) {
+        my $current_year = DateTime->now()->year;
+
+        if ($year < 1900) {
+            $field->field('year')->add_error(l('Birth year must be 1900 or later'));
+        }
+
+        if ($year > $current_year) {
+            $field->field('year')->add_error(l('Birth year must be no later than the current year'));
+        }
     }
 
     return $field->add_error(l('invalid date')) unless Date::Calc::check_date($year, $month, $day);
