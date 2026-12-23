@@ -13,6 +13,9 @@ import 'knockout-arraytransforms';
 import '../../lib/jquery.ui/ui/jquery-ui.custom.js';
 
 import {
+  RELEASE_STATUS_PSEUDORELEASE,
+} from '../../../constants.js';
+import {
   BRACKET_PAIRS,
   COUNTRY_JA_AREA_ID,
   LANGUAGE_ENG_ID,
@@ -1210,6 +1213,40 @@ class Release extends mbEntity.Release {
 
     this.needsLabels = errorField(this.labels.any('needsLabel'));
     this.hasDuplicateLabels = errorField(this.labels.any('isDuplicate'));
+
+    this.isPseudoRelease = ko.computed(function () {
+      return Number(self.statusID()) === RELEASE_STATUS_PSEUDORELEASE;
+    });
+
+    this.hasDiscouragedPseudoReleaseData = ko.computed(function () {
+      if (!self.isPseudoRelease()) {
+        return false;
+      }
+
+      const barcode = self.barcode.value();
+      const packagingID = self.packagingID();
+
+      const hasBarcodeInformation =
+        barcode !== null && barcode !== undefined;
+
+      const hasPackaging =
+        packagingID !== null &&
+        packagingID !== undefined &&
+        packagingID !== '';
+
+      const hasReleaseEvent =
+        self.events().some(event => Boolean(nonEmptyEvent(event)));
+
+      const hasReleaseLabel =
+        self.labels().some(nonEmptyReleaseLabel);
+
+      return (
+        hasBarcodeInformation ||
+        hasPackaging ||
+        hasReleaseEvent ||
+        hasReleaseLabel
+      );
+    });
 
     this.releaseGroup = ko.observable(
       new ReleaseGroup(data.releaseGroup || {}),

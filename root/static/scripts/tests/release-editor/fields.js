@@ -12,6 +12,9 @@ import test from 'tape';
 
 import '../../common/MB/Control/Autocomplete.js';
 
+import {
+  RELEASE_STATUS_PSEUDORELEASE,
+} from '../../../../constants.js';
 import {last} from '../../common/utility/arrays.js';
 import fields from '../../release-editor/fields.js';
 
@@ -268,4 +271,92 @@ fieldTest((
       'length ' + input + ' is formatted as ' + output,
     );
   });
+});
+
+fieldTest((
+  'discouraged pseudo-release data triggers a warning'
+), function (t, release) {
+  t.plan(12);
+
+  t.notOk(
+    release.hasDiscouragedPseudoReleaseData(),
+    'normal empty release does not warn',
+  );
+
+  release.statusID(RELEASE_STATUS_PSEUDORELEASE);
+
+  t.notOk(
+    release.hasDiscouragedPseudoReleaseData(),
+    'empty pseudo-release does not warn',
+  );
+
+  release.barcode.value('036000291452');
+
+  t.ok(
+    release.hasDiscouragedPseudoReleaseData(),
+    'pseudo-release with a barcode warns',
+  );
+
+  release.barcode.value(null);
+
+  t.notOk(
+    release.hasDiscouragedPseudoReleaseData(),
+    'warning disappears after clearing the barcode',
+  );
+
+  release.barcode.none(true);
+
+  t.ok(
+    release.hasDiscouragedPseudoReleaseData(),
+    'explicitly setting no barcode warns',
+  );
+
+  release.barcode.none(false);
+
+  t.notOk(
+    release.hasDiscouragedPseudoReleaseData(),
+    'unsetting the no-barcode option removes the warning',
+  );
+
+  release.packagingID(1);
+
+  t.ok(
+    release.hasDiscouragedPseudoReleaseData(),
+    'pseudo-release with packaging warns',
+  );
+
+  release.packagingID(null);
+
+  t.notOk(
+    release.hasDiscouragedPseudoReleaseData(),
+    'warning disappears after clearing packaging',
+  );
+
+  release.events()[0].countryID(107);
+
+  t.ok(
+    release.hasDiscouragedPseudoReleaseData(),
+    'pseudo-release with a release event warns',
+  );
+
+  release.events()[0].countryID(null);
+
+  t.notOk(
+    release.hasDiscouragedPseudoReleaseData(),
+    'warning disappears after clearing the release event',
+  );
+
+  release.labels()[0].catalogNumber('TEST-001');
+
+  t.ok(
+    release.hasDiscouragedPseudoReleaseData(),
+    'pseudo-release with a label or catalog number warns',
+  );
+
+  release.statusID(1);
+
+  t.notOk(
+    release.hasDiscouragedPseudoReleaseData(),
+    'the same data does not warn for an official release',
+  );
 });
