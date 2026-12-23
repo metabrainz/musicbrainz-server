@@ -286,6 +286,35 @@
     </table>
   </fieldset>
 
+  <!-- ko if: hasDiscouragedPseudoReleaseData -->
+    <div class="warning pseudo-release-data-warning">
+      [%- warning_icon %]
+      <p>
+        <strong>[% add_colon(l('Warning')) %]</strong>
+        [% l(
+          'Pseudo-releases should generally not contain release events,
+           labels, catalog numbers, barcodes, or packaging. This information
+           normally belongs on the corresponding original release.',
+        ) %]
+      </p>
+      <p>
+        [% l(
+          'If the original release is not yet in MusicBrainz, additional
+           identifying information may be added temporarily. See the
+           {guidelines|guidelines for pseudo-releases} for more information.',
+          {
+            guidelines => {
+              href => doc_link(
+                'Style/Specific_types_of_releases/Pseudo-Releases',
+              ),
+              target => '_blank',
+            },
+          },
+        ) %]
+      </p>
+    </div>
+  <!-- /ko -->
+
   <fieldset class="information">
     <legend>[% l('Additional information') %]</legend>
     <table class="row-form">
