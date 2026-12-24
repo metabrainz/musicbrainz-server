@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2026-12-03 12:08+0000\n"
+"PO-Revision-Date: 2026-12-04 13:13+0000\n"
 "Last-Translator: BáthoryPéter <bathory86p@gmail.com>\n"
 "Language-Team: Hungarian <https://translations.metabrainz.org/projects/"
 "musicbrainz/relationship-types/hu/>\n"
@@ -155,31 +155,31 @@ msgstr "BookBrainz oldala"
 #. name:CD Baby
 #: DB:link_type/name:919 DB:link_type/link_phrase:919
 msgid "CD Baby"
-msgstr ""
+msgstr "CD Baby"
 
 #. name:CD Baby
 #: DB:link_type/reverse_link_phrase:919
 msgid "CD Baby page for"
-msgstr ""
+msgstr "CD Baby oldala"
 
 #. name:CPDL
 #: DB:link_type/name:981 DB:link_type/link_phrase:981
 msgid "CPDL"
-msgstr ""
+msgstr "CPDL"
 
 #. name:CPDL
 #: DB:link_type/reverse_link_phrase:981
 msgid "CPDL page for"
-msgstr ""
+msgstr "CPDL oldala"
 
 #: DB:link_type/name:227 DB:link_type/name:8
 msgid "DJ-mix"
-msgstr ""
+msgstr "DJ-mix"
 
 #. name:DJ-mix
 #: DB:link_type/link_phrase:227 DB:link_type/link_phrase:8
 msgid "DJ-mix of"
-msgstr ""
+msgstr "DJ-mixe"
 
 #. name:mix-DJ
 #: DB:link_type/link_phrase:155 DB:link_type/long_link_phrase:155
@@ -258,7 +258,7 @@ msgstr ""
 #: DB:link_type/link_phrase:1275 DB:link_type/link_phrase:705
 #: DB:link_type/reverse_link_phrase:971
 msgid "Discogs"
-msgstr ""
+msgstr "Discogs"
 
 #. name:discogs
 #: DB:link_type/link_phrase:971 DB:link_type/reverse_link_phrase:1089
@@ -267,7 +267,7 @@ msgstr ""
 #: DB:link_type/reverse_link_phrase:747 DB:link_type/reverse_link_phrase:1275
 #: DB:link_type/reverse_link_phrase:705
 msgid "Discogs page for"
-msgstr ""
+msgstr "Discogs oldala"
 
 #. name:step
 #: DB:link_attribute_type/description:1020
@@ -295,12 +295,12 @@ msgstr ""
 #. name:geonames
 #: DB:link_type/link_phrase:934 DB:link_type/link_phrase:713
 msgid "Geonames"
-msgstr ""
+msgstr "Geonames"
 
 #. name:geonames
 #: DB:link_type/reverse_link_phrase:934 DB:link_type/reverse_link_phrase:713
 msgid "Geonames page for"
-msgstr ""
+msgstr "Geonames oldala"
 
 #: DB:link_type/name:83 DB:link_type/name:258
 msgid "IMDB samples"
@@ -313,7 +313,7 @@ msgstr ""
 #: DB:link_type/link_phrase:178 DB:link_type/link_phrase:97
 #: DB:link_type/link_phrase:706 DB:link_type/reverse_link_phrase:843
 msgid "IMDb"
-msgstr ""
+msgstr "IMDb"
 
 #. name:IMDB samples
 #: DB:link_type/reverse_link_phrase:83 DB:link_type/reverse_link_phrase:258
@@ -325,17 +325,17 @@ msgstr ""
 #: DB:link_type/reverse_link_phrase:313 DB:link_type/reverse_link_phrase:178
 #: DB:link_type/reverse_link_phrase:97 DB:link_type/reverse_link_phrase:706
 msgid "IMDb page for"
-msgstr ""
+msgstr "IMDb oldala"
 
 #. name:IMSLP
 #: DB:link_type/name:754 DB:link_type/link_phrase:754
 msgid "IMSLP"
-msgstr ""
+msgstr "IMSLP"
 
 #. name:IMSLP
 #: DB:link_type/reverse_link_phrase:754
 msgid "IMSLP page for"
-msgstr ""
+msgstr "IMSLP oldala"
 
 #. name:bonus
 #: DB:link_attribute_type/description:516
@@ -1199,13 +1199,13 @@ msgstr ""
 #: DB:link_type/link_phrase:215 DB:link_type/link_phrase:462
 #: DB:link_type/link_phrase:189
 msgid "Myspace"
-msgstr ""
+msgstr "Myspace"
 
 #. name:myspace
 #: DB:link_type/reverse_link_phrase:215 DB:link_type/reverse_link_phrase:462
 #: DB:link_type/reverse_link_phrase:189
 msgid "Myspace page for"
-msgstr ""
+msgstr "Myspace oldala"
 
 #. name:other vocals
 #: DB:link_attribute_type/description:461
@@ -1263,6 +1263,8 @@ msgid ""
 "Points to the Wikidata page for this area, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A terület Wikidata oldalára mutat, és a Wikipédiából készített összefoglalók "
+"lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:352
@@ -1270,6 +1272,8 @@ msgid ""
 "Points to the Wikidata page for this artist, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A művész Wikidata oldalára mutat, és a Wikipédiából készített összefoglalók "
+"lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:790
@@ -1277,6 +1281,8 @@ msgid ""
 "Points to the Wikidata page for this event, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"Az esemény Wikidata oldalára mutat, és a Wikipédiából készített "
+"összefoglalók lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:1087
@@ -1284,6 +1290,8 @@ msgid ""
 "Points to the Wikidata page for this genre, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A műfaj Wikidata oldalára mutat, és a Wikipédiából készített összefoglalók "
+"lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:733
@@ -1291,6 +1299,8 @@ msgid ""
 "Points to the Wikidata page for this instrument, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A hangszer Wikidata oldalára mutat, és a Wikipédiából készített "
+"összefoglalók lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:354
@@ -1298,6 +1308,8 @@ msgid ""
 "Points to the Wikidata page for this label, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A kiadó Wikidata oldalára mutat, és a Wikipédiából készített összefoglalók "
+"lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:594
@@ -1305,6 +1317,8 @@ msgid ""
 "Points to the Wikidata page for this place, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A hely Wikidata oldalára mutat, és a Wikipédiából készített összefoglalók "
+"lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:353
@@ -1312,6 +1326,8 @@ msgid ""
 "Points to the Wikidata page for this release group, and will be used to "
 "fetch Wikipedia summaries."
 msgstr ""
+"A kiadványcsoport Wikidata oldalára mutat, és a Wikipédiából készített "
+"összefoglalók lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:749
@@ -1319,6 +1335,8 @@ msgid ""
 "Points to the Wikidata page for this series, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A sorozat Wikidata oldalára mutat, és a Wikipédiából készített összefoglalók "
+"lekérésére lesz felhasználva."
 
 #. name:wikidata
 #: DB:link_type/description:351
@@ -1326,51 +1344,53 @@ msgid ""
 "Points to the Wikidata page for this work, and will be used to fetch "
 "Wikipedia summaries."
 msgstr ""
+"A mű Wikidata oldalára mutat, és a Wikipédiából készített összefoglalók "
+"lekérésére lesz felhasználva."
 
 #. name:wikipedia
 #: DB:link_type/description:89
 msgid "Points to the Wikipedia page for this album."
-msgstr ""
+msgstr "Az album Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:355
 msgid "Points to the Wikipedia page for this area."
-msgstr ""
+msgstr "A terület Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:179
 msgid "Points to the Wikipedia page for this artist."
-msgstr ""
+msgstr "Az előadó Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:789
 msgid "Points to the Wikipedia page for this event."
-msgstr ""
+msgstr "Az esemény Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:731
 msgid "Points to the Wikipedia page for this instrument."
-msgstr ""
+msgstr "A hangszer Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:216
 msgid "Points to the Wikipedia page for this label."
-msgstr ""
+msgstr "A kiadó Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:595
 msgid "Points to the Wikipedia page for this place."
-msgstr ""
+msgstr "A hely Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:744
 msgid "Points to the Wikipedia page for this series."
-msgstr ""
+msgstr "A sorozat Wikipédia oldalára mutat."
 
 #. name:wikipedia
 #: DB:link_type/description:279
 msgid "Points to the Wikipedia page for this work."
-msgstr ""
+msgstr "A mű Wikipédia oldalára mutat."
 
 #. name:publishing
 #: DB:link_type/description:127
@@ -1383,60 +1403,60 @@ msgstr ""
 #. name:purevolume
 #: DB:link_type/link_phrase:174
 msgid "PureVolume"
-msgstr ""
+msgstr "PureVolume"
 
 #. name:purevolume
 #: DB:link_type/reverse_link_phrase:174
 msgid "PureVolume page for"
-msgstr ""
+msgstr "PureVolume oldala"
 
 #. name:secondhandsongs
 #: DB:link_type/link_phrase:308 DB:link_type/link_phrase:976
 #: DB:link_type/link_phrase:977 DB:link_type/link_phrase:307
 #: DB:link_type/reverse_link_phrase:280
 msgid "SecondHandSongs"
-msgstr ""
+msgstr "SecondHandSongs"
 
 #. name:secondhandsongs
 #: DB:link_type/link_phrase:280 DB:link_type/reverse_link_phrase:308
 #: DB:link_type/reverse_link_phrase:976 DB:link_type/reverse_link_phrase:977
 #: DB:link_type/reverse_link_phrase:307
 msgid "SecondHandSongs page for"
-msgstr ""
+msgstr "SecondHandSongs oldala"
 
 #. name:songfacts
 #: DB:link_type/reverse_link_phrase:289
 msgid "Songfacts"
-msgstr ""
+msgstr "Songfacts"
 
 #. name:songfacts
 #: DB:link_type/link_phrase:289
 msgid "Songfacts page for"
-msgstr ""
+msgstr "Songfacts oldala"
 
 #. name:songkick
 #: DB:link_type/link_phrase:786 DB:link_type/link_phrase:785
 #: DB:link_type/link_phrase:787
 msgid "Songkick"
-msgstr ""
+msgstr "Songkick"
 
 #. name:songkick
 #: DB:link_type/reverse_link_phrase:786 DB:link_type/reverse_link_phrase:785
 #: DB:link_type/reverse_link_phrase:787
 msgid "Songkick page for"
-msgstr ""
+msgstr "Songkick oldala"
 
 #. name:soundcloud
 #: DB:link_type/link_phrase:870 DB:link_type/link_phrase:291
 #: DB:link_type/link_phrase:290 DB:link_type/link_phrase:940
 msgid "SoundCloud"
-msgstr ""
+msgstr "SoundCloud"
 
 #. name:soundcloud
 #: DB:link_type/reverse_link_phrase:870 DB:link_type/reverse_link_phrase:291
 #: DB:link_type/reverse_link_phrase:290 DB:link_type/reverse_link_phrase:940
 msgid "SoundCloud page for"
-msgstr ""
+msgstr "SoundCloud oldala"
 
 #. name:level of studies
 #: DB:link_attribute_type/description:1135
@@ -1529,6 +1549,11 @@ msgid ""
 "Can't find an instrument? <a href=\"https://musicbrainz.org/doc/"
 "How_to_Add_Instruments\" target=\"_blank\">Request it!</a>"
 msgstr ""
+"Ez az attribútum azokat a hangszereket írja le, amelyek egy előadás "
+"részeként felvehetők.\n"
+"<br>\n"
+"Nem találod a kívánt hangszert? <a href=\"https://musicbrainz.org/doc/"
+"How_to_Add_Instruments\" target=\"_blank\">Igényeljed!</a>"
 
 #. name:guest
 #: DB:link_attribute_type/description:194
@@ -2914,7 +2939,7 @@ msgstr ""
 #. name:discogs
 #: DB:link_type/description:747
 msgid "This is used to link a series to the equivalent entry in Discogs."
-msgstr ""
+msgstr "Ezzel egy sorozatot lehet a Discogs megfelelő bejegyzéséhez kapcsolni."
 
 #. name:secondhandsongs
 #: DB:link_type/description:280
@@ -2967,37 +2992,37 @@ msgstr ""
 #. name:discogs
 #: DB:link_type/description:180
 msgid "This is used to link the Discogs page for this artist."
-msgstr ""
+msgstr "A művész Discogs-oldalára lehet vele hivatkozni."
 
 #. name:discogs
 #: DB:link_type/description:1275
 msgid "This is used to link the Discogs page for this event."
-msgstr ""
+msgstr "Az esemény Discogs-oldalára lehet vele hivatkozni."
 
 #. name:discogs
 #: DB:link_type/description:1089
 msgid "This is used to link the Discogs page for this genre/style."
-msgstr ""
+msgstr "A műfaj/stílus Discogs-oldalára lehet vele hivatkozni."
 
 #. name:discogs
 #: DB:link_type/description:217
 msgid "This is used to link the Discogs page for this label."
-msgstr ""
+msgstr "A kiadó Discogs-oldalára lehet vele hivatkozni."
 
 #. name:discogs
 #: DB:link_type/description:90
 msgid "This is used to link the Discogs page for this release group."
-msgstr ""
+msgstr "A kiadványcsoport Discogs-oldalára lehet vele hivatkozni."
 
 #. name:discogs
 #: DB:link_type/description:76
 msgid "This is used to link the Discogs page for this release."
-msgstr ""
+msgstr "A kiadás Discogs-oldalára lehet vele hivatkozni."
 
 #. name:discogs
 #: DB:link_type/description:971
 msgid "This is used to link the Discogs page for this work."
-msgstr ""
+msgstr "A mű Discogs-oldalára lehet vele hivatkozni."
 
 #. name:purchase for download
 #: DB:link_type/description:176
@@ -3005,6 +3030,8 @@ msgid ""
 "This is used to link to a page where the artist's releases can be purchased "
 "for download."
 msgstr ""
+"Egy olyan oldalra lehet vele hivatkozni, ahol az előadó kiadványai "
+"letöltésre megvásárolhatók."
 
 #. name:purchase for download
 #: DB:link_type/description:959
@@ -3012,6 +3039,8 @@ msgid ""
 "This is used to link to a page where the label's releases can be purchased "
 "for download."
 msgstr ""
+"Egy olyan oldalra lehet vele hivatkozni, ahol a kiadó kiadványai letöltésre "
+"megvásárolhatók."
 
 #. name:purchase for download
 #: DB:link_type/description:254
@@ -3019,6 +3048,8 @@ msgid ""
 "This is used to link to a page where the recording can be purchased for "
 "download."
 msgstr ""
+"Egy olyan oldalra lehet vele hivatkozni, ahol a felvétel letöltésre "
+"megvásárolható."
 
 #. name:purchase for download
 #: DB:link_type/description:74
@@ -5695,7 +5726,7 @@ msgstr ""
 #. name:cover art link
 #: DB:link_type/link_phrase:78
 msgid "cover art"
-msgstr ""
+msgstr "borítókép"
 
 #. name:cover art link
 #: DB:link_type/reverse_link_phrase:78

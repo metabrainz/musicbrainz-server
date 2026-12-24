@@ -5,13 +5,14 @@
 #
 # Translators:
 # pXF <pxf@users.noreply.translations.metabrainz.org>, 2026.
+# BáthoryPéter <bathory86p@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 18:10+0100\n"
-"PO-Revision-Date: 2026-09-15 12:13+0000\n"
-"Last-Translator: pXF <pxf@users.noreply.translations.metabrainz.org>\n"
+"PO-Revision-Date: 2026-12-24 23:14+0000\n"
+"Last-Translator: BáthoryPéter <bathory86p@gmail.com>\n"
 "Language-Team: Hungarian <https://translations.metabrainz.org/projects/"
 "musicbrainz/server/hu/>\n"
 "Language: hu\n"
@@ -19,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: ../root/components/common-macros.tt:11
 msgid " ({text})"
@@ -807,7 +808,7 @@ msgstr ""
 
 #: ../root/layout.tt:115 ../root/layout/components/Footer.js:26
 msgid "Donate"
-msgstr "Adámonyoz"
+msgstr "Adományozás"
 
 #: ../root/release/edit/macros.tt:54
 #: ../root/static/scripts/edit/components/ArtistCreditBubble.js:59
@@ -3062,7 +3063,7 @@ msgstr ""
 #: ../root/search/components/ReleaseResults.js:122
 #: ../root/static/scripts/release-group/components/SetCoverArtForm.js:132
 msgid "Tracks"
-msgstr "Zenék"
+msgstr "Számok"
 
 #: ../root/release/edit/tracklist.tt:492
 msgid ""
@@ -7421,7 +7422,7 @@ msgstr ""
 
 #: ../root/cdtoc/SelectArtistForCDToc.js:87
 msgid "Select"
-msgstr "kiválaszt"
+msgstr "Kiválasztás"
 
 #: ../root/cdtoc/SelectArtistForCDToc.js:106
 msgid ""
@@ -7990,7 +7991,7 @@ msgstr ""
 #: ../root/static/scripts/common/utility/formatEntityTypeName.js:14
 #: ../root/user/UserCollections.js:167
 msgid "Collections"
-msgstr "Gyüjtemény"
+msgstr "Gyüjtemények"
 
 #: ../root/components/UserAccountTabs.js:76
 msgid "Edit profile"
