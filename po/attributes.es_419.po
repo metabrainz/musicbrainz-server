@@ -1,10 +1,11 @@
 # danBLOO <danielplinplon@gmail.com>, 2024.
 # AligFu <aldosin1494@gmail.com>, 2026.
+# "Sago.1507" <sago.dominguez1507@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-08-10 01:12+0000\n"
-"Last-Translator: AligFu <aldosin1494@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 01:13+0000\n"
+"Last-Translator: \"Sago.1507\" <sago.dominguez1507@gmail.com>\n"
 "Language-Team: Spanish (Latin America) <https://translations.metabrainz.org/"
 "projects/musicbrainz/attributes/es_419/>\n"
 "Language: es_419\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. name:Motet
 #: DB:work_type/description:9
@@ -32,7 +33,7 @@ msgctxt "work_type"
 msgid ""
 "\"Sonata\" is a general term used to describe small scale (very often solo "
 "or solo + keyboard) instrumental works, initially in baroque music."
-msgstr ""
+msgstr "Sonata."
 
 #: DB:medium_format/name:205
 msgctxt "medium_format"
