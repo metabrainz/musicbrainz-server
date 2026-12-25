@@ -30,6 +30,12 @@ component _MediumTrackRow(
   const $c = React.useContext(SanitizedCatalystContext);
   const recordingAC = track.recording?.artistCredit;
   const recordingAlias = track.recording?.primaryAlias;
+  const recordingName = track.recording?.name;
+  const recordingComment = track.recording?.comment;
+  const showRecordingComment = (
+    nonEmpty(recordingComment) &&
+    track.name !== recordingName + ' (' + recordingComment + ')'
+  );
 
   return (
     <tr
@@ -44,6 +50,7 @@ component _MediumTrackRow(
         <EntityLink
           content={track.name}
           entity={track.recording}
+          showDisambiguation={showRecordingComment}
         />
 
         {/* Show recording primary alias only to logged in users to avoid
@@ -51,6 +58,7 @@ component _MediumTrackRow(
           */}
         {(
           $c.user &&
+          !showRecordingComment &&
           nonEmpty(recordingAlias) &&
           track.name !== recordingAlias
         ) ? (
