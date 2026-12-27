@@ -8,6 +8,11 @@
  */
 
 const timePattern = /^([01][0-9]|2[0-3]):[0-5][0-9]$/;
+const time12hPattern = /^(?:[0-9]|0[1-9]|1[0-2]):[0-5][0-9](?:\s*[ap]m)?$/i;
+
+export function is12hTime(time: string): boolean {
+  return !empty(time) && time12hPattern.test(time.trim());
+}
 
 export default function isValidTime(time: string): boolean {
   return empty(time) || timePattern.test(time.trim());

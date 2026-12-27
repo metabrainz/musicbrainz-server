@@ -34,6 +34,7 @@ use base 'Exporter';
         is_valid_isrc
         format_isrc
         is_valid_time
+        is_12h_time
         is_valid_setlist
         is_valid_iso_3166_1
         is_valid_iso_3166_2
@@ -274,6 +275,15 @@ sub is_valid_time
 {
     my $time = shift;
     return $time =~ /^([01][0-9]|2[0-3]):[0-5][0-9]$/;
+}
+
+# Converted to JavaScript at root/static/scripts/edit/utility/isValidTime.js
+sub is_12h_time
+{
+    my $time = shift;
+    return 0 unless defined $time;
+    $time =~ s/^\s+|\s+$//g;
+    return $time =~ /^(?:[0-9]|0[1-9]|1[0-2]):[0-5][0-9](?:\s*[ap]m)?$/i;
 }
 
 # Converted to JavaScript at root/static/scripts/edit/utility/isValidSetlist.js

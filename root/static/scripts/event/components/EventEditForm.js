@@ -40,7 +40,7 @@ import {
   withLoadedTypeInfoForRelationshipEditor,
 } from '../../edit/components/withLoadedTypeInfo.js';
 import isValidSetlist from '../../edit/utility/isValidSetlist.js';
-import isValidTime from '../../edit/utility/isValidTime.js';
+import isValidTime, {is12hTime} from '../../edit/utility/isValidTime.js';
 import {
   applyAllPendingErrors,
   hasSubfieldErrors,
@@ -208,7 +208,12 @@ function reducer(state: StateT, action: ActionT): StateT {
         } else {
           timeFieldCtx.set('has_errors', true);
           timeFieldCtx.set('errors', [
-            l('This is not a valid time.'),
+            is12hTime(time)
+              ? l(
+                'The time field should use the 24h format and two digits ' +
+                'for the hour (08:15 or 20:15 instead of 8:15).',
+              )
+              : l('This is not a valid time.'),
           ]);
         }
       });
