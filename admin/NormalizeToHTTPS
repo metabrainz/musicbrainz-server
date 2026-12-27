@@ -7,6 +7,7 @@ use FindBin;
 use lib "$FindBin::Bin/../lib";
 
 use MusicBrainz::Server::Context;
+use MusicBrainz::Server::Log qw( log_info );
 use MusicBrainz::Server::Validation qw( is_positive_integer );
 
 my $usage = qq("Usage: $0 number_of_rows domain.name [domain.name ...]");
@@ -31,8 +32,14 @@ my $regexp =
 
 my $c = MusicBrainz::Server::Context->create_script_context(database => 'READWRITE');
 
+log_info {
+    "Normalizing up to $number_of_rows " .
+    ($number_of_rows == 1 ? 'URL' : 'URLs') .
+    ' for: ' . (join ', ', @domain_names)
+};
+
 $c->sql->auto_commit;
-$c->sql->do(<<'EOF', $regexp, $number_of_rows);
+my $updated_rows = $c->sql->do(<<'EOF', $regexp, $number_of_rows) + 0;
 WITH updateable AS (
     SELECT A.id
       FROM url A
@@ -50,6 +57,10 @@ UPDATE url
    SET url = 'https' || substr(url, 5)
  WHERE id IN (SELECT id FROM updateable);
 EOF
+
+log_info {
+    "Updated $updated_rows " . ($updated_rows == 1 ? 'row.' : 'rows.')
+};
 
 =head1 COPYRIGHT AND LICENSE
 
