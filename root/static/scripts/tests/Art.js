@@ -174,3 +174,50 @@ test('upload queue', function (t) {
     'file in second position is now at the start',
   );
 });
+
+test('file_data_uri sets MIME type on created Blob', function (t) {
+  if (
+    typeof window.Blob !== 'function' ||
+    typeof window.URL?.createObjectURL !== 'function'
+  ) {
+    console.log(
+      '# Blob or URL.createObjectURL not available, skipping test: ' +
+      'file_data_uri MIME type',
+    );
+    t.end();
+    return;
+  }
+
+  t.plan(2);
+
+  const origCreateObjectURL = window.URL.createObjectURL;
+  const createdBlobs = [];
+  window.URL.createObjectURL = function (blob) {
+    createdBlobs.push(blob);
+    return 'blob:test-url';
+  };
+
+  const restore = () => {
+    window.URL.createObjectURL = origCreateObjectURL;
+  };
+
+  const input = base64ToBlob(testFiles['1x1.png']);
+  Art.file_data_uri(input, 'image/png')
+    .then(function () {
+      t.equal(
+        createdBlobs[0]?.type,
+        'image/png',
+        'explicit mimeType is passed to Blob constructor',
+      );
+      const typedInput = base64ToBlob(testFiles['1x1.gif'], 'image/gif');
+      return Art.file_data_uri(typedInput);
+    })
+    .then(function () {
+      t.equal(
+        createdBlobs[1]?.type,
+        'image/gif',
+        'falls back to file.type when mimeType is omitted',
+      );
+    })
+    .always(restore);
+});
