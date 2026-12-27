@@ -206,11 +206,13 @@ MB.Art.validate_file = function (file) {
   return deferred.promise();
 };
 
-MB.Art.file_data_uri = function (file) {
+MB.Art.file_data_uri = function (file, mimeType) {
   var deferred = $.Deferred();
   var reader = new window.FileReader();
   reader.addEventListener('loadend', function () {
-    deferred.resolve(URL.createObjectURL(new Blob([reader.result])));
+    const type = mimeType || file.type;
+    const options = type ? {type} : undefined;
+    deferred.resolve(URL.createObjectURL(new Blob([reader.result], options)));
   });
   reader.readAsArrayBuffer(file);
 
@@ -382,11 +384,6 @@ MB.Art.FileUpload = function (file) {
   });
 
 
-  MB.Art.file_data_uri(file)
-    .done(function (dataUri) {
-      self.dataUriData(dataUri);
-    });
-
   self.progress = ko.observable(0);
   self.status = ko.observable('validating');
   self.busy = ko.computed(function () {
@@ -406,6 +403,10 @@ MB.Art.FileUpload = function (file) {
     .done(function (mimeType) {
       self.mimeType(mimeType);
       self.status(statuses.waiting);
+      MB.Art.file_data_uri(file, mimeType)
+        .done(function (dataUri) {
+          self.dataUriData(dataUri);
+        });
     });
 
   self.doUpload = function (gid, position) {
