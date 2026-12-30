@@ -516,7 +516,7 @@ sub accept {
                 position => $position++,
                 medium_id => $self->entity_id,
                 number => $number eq $UNDEF_MARKER ? undef : $number,
-                length => $length eq $UNDEF_MARKER ? undef : $length,
+                length => ($length eq $UNDEF_MARKER || $length == 0) ? undef : $length,
                 recording_id => $recording_id,
                 artist_credit => $hashed_artist_credits{shift(@merged_artist_credits)},
                 is_data_track => $is_data_track,

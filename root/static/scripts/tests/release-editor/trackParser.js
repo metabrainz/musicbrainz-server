@@ -640,3 +640,28 @@ parserTest('keeps length and track number unchanged when useTrackLengths is off 
     }],
   );
 });
+
+parserTest((
+  'zero track lengths are normalized to null (MBS-14334)'
+), function (t) {
+  t.plan(2);
+
+  Object.assign(trackParser.options, {
+    hasTrackNumbers: true,
+    useTrackLengths: true,
+    useTrackNames: true,
+    useTrackNumbers: true,
+  });
+
+  const release = new fields.Release({mediums: [{tracks: []}]});
+  releaseEditor.rootField.release(release);
+
+  const medium = release.mediums()[0];
+  const parsedTracks = trackParser.parse(
+    '1. Mango Mirror (acoustic) (0:00)\n',
+    medium,
+  );
+
+  t.equal(parsedTracks[0].length(), null, 'parsed length is null, not 0');
+  t.equal(parsedTracks[0].formattedLength(), '', 'formattedLength is empty');
+});

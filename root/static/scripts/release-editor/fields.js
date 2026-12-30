@@ -119,8 +119,9 @@ class Track {
     // True after the name has been modified by the "guess case" button.
     this.nameModified = ko.observable(false);
 
-    this.length = ko.observable(data.length);
-    this.length.original = data.length;
+    const length = data.length === 0 ? null : data.length;
+    this.length = ko.observable(length);
+    this.length.original = length;
 
     var release = medium && medium.release;
 

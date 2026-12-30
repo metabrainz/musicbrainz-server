@@ -11,7 +11,7 @@ import test from 'tape';
 import utils from '../../release-editor/utils.js';
 
 test('unformatTrackLength', function (t) {
-  t.plan(7);
+  t.plan(12);
 
   const seconds = 1000;
   const minutes = 60 * seconds;
@@ -21,6 +21,29 @@ test('unformatTrackLength', function (t) {
     utils.unformatTrackLength('?:??'),
     null,
     'MBS-5086: unformatTrackLength(?:??) should be null',
+  );
+  t.equal(
+    utils.unformatTrackLength('0:00'),
+    null,
+    'MBS-14334: unformatTrackLength(0:00) should be null',
+  );
+  t.equal(
+    utils.unformatTrackLength('00:00:00'),
+    null,
+    'MBS-14334: unformatTrackLength(00:00:00) should be null',
+  );
+  t.equal(
+    utils.unformatTrackLength('0 ms'),
+    null,
+    'MBS-14334: unformatTrackLength(0 ms) should be null',
+  );
+  t.ok(
+    Number.isNaN(utils.unformatTrackLength('-1:00')),
+    'MBS-14334: unformatTrackLength(-1:00) should be NaN',
+  );
+  t.ok(
+    Number.isNaN(utils.unformatTrackLength('-5 ms')),
+    'MBS-14334: unformatTrackLength(-5 ms) should be NaN',
   );
   t.equal(utils.unformatTrackLength('23 ms'), 23, 'unformatTrackLength');
   t.equal(utils.unformatTrackLength('00:23'), 23 * seconds, 'unformatTrackLength');

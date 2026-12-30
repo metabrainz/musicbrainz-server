@@ -44,6 +44,9 @@ test 'Unformat Track Length' => sub {
     is(unformat_track_length('93.33333 ms'), 93, 'Sub-millisecond track lengths');
     is(unformat_track_length('20:30'), 1230000, 'Reasonable track lengths');
     is(unformat_track_length('?:??'), undef, 'Undefined track lengths');
+    is(unformat_track_length('0:00'), undef, 'Zero track length (0:00) is undef');
+    is(unformat_track_length('00:00:00'), undef, 'Zero track length (00:00:00) is undef');
+    is(unformat_track_length('0 ms'), undef, 'Zero track length (0 ms) is undef');
 };
 
 1;

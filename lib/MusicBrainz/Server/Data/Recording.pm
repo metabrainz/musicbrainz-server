@@ -334,6 +334,10 @@ sub _hash_to_row
         map { $_ => $_ } qw( artist_credit comment length name video ),
     });
 
+    if (exists $row->{length} && defined($row->{length})) {
+        $row->{length} = undef if $row->{length} == 0;
+    }
+
     return $row;
 }
 

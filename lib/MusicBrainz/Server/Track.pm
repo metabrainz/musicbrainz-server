@@ -51,15 +51,15 @@ sub UnformatTrackLength
 
     if ($length =~ /^\s*(\d{1,3}):(\d{1,2}):(\d{1,2})\s*$/ && $2 < 60 && $3 < 60)
     {
-        return ($1 * 3600 + $2 * 60 + $3) * 1000;
+        return (($1 * 3600 + $2 * 60 + $3) * 1000) || undef;
     }
     elsif ($length =~ /^\s*(\d+):(\d{1,2})\s*$/ && $2 < 60)
     {
-        return ($1 * 60 + $2) * 1000;
+        return (($1 * 60 + $2) * 1000) || undef;
     }
     elsif ($length =~ /^\s*(\d+(\.\d+)?)?\s+ms\s*$/)
     {
-        return int($1);
+        return int($1 // 0) || undef;
     }
     elsif ($length =~ /^\s*\?:\?\?\s*$/ || $length =~ /^\s*$/)
     {

@@ -57,7 +57,7 @@ sub tracks_to_hash
         recording_id => $_->recording_id,
         position => $_->position,
         number => $_->number,
-        length => $_->length,
+        length => $_->length || undef,
         is_data_track => $_->is_data_track,
     }, @$tracks ];
 
@@ -80,6 +80,8 @@ sub check_track_hash {
     die 'Track positions are non-contiguous (MBS-7846)'
         unless ($track_pos[0] == 0 || $track_pos[0] == 1)
             && scalar @track_pos == $track_pos[-1] - $track_pos[0] + 1;
+    die 'Track length cannot be negative (MBS-14334)'
+        if any { defined $_->{length} && $_->{length} < 0 } @$tracks;
     die 'Track name is overlong (MBS-13536)'
         if any {
             is_overlong_string($_->{name})
