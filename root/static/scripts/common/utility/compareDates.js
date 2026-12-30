@@ -51,13 +51,20 @@ export function compareDatePeriods(
   const endDateA = aOrEmpty.end_date ?? EMPTY_PARTIAL_DATE;
   const endDateB = bOrEmpty.end_date ?? EMPTY_PARTIAL_DATE;
 
-  return (
-    compareNullableNumbers(beginDateA.year, beginDateB.year) ||
+  // When neither begin year is known, sort by end year before begin month.
+  const dateCmp = (beginDateA.year == null && beginDateB.year == null) ? (
     compareNullableNumbers(endDateA.year, endDateB.year) ||
     compareNullableNumbers(beginDateA.month, beginDateB.month) ||
     compareNullableNumbers(endDateA.month, endDateB.month) ||
     compareNullableNumbers(beginDateA.day, beginDateB.day) ||
-    compareNullableNumbers(endDateA.day, endDateB.day) ||
+    compareNullableNumbers(endDateA.day, endDateB.day)
+  ) : (
+    compareDates(beginDateA, beginDateB) ||
+    compareDates(endDateA, endDateB)
+  );
+
+  return (
+    dateCmp ||
     // Sort ended dates before non-ended ones
     ((aOrEmpty.ended ? 0 : 1) - (bOrEmpty.ended ? 0 : 1))
   );
