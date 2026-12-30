@@ -55,20 +55,27 @@ utils.unformatTrackLength = function (duration) {
     return null;
   }
 
+  let length;
   if (duration.slice(-2) == 'ms') {
-    return parseInt(duration, 10);
+    length = parseInt(duration, 10);
+  } else {
+    var parts = duration.replace(/[:.]/, ':').split(':');
+    if (parts[0] == '?' || parts[0] == '??' || duration === '') {
+      return null;
+    }
+
+    var seconds = parseInt(parts.pop(), 10);
+    var minutes = parseInt(parts.pop() || 0, 10) * 60;
+    var hours = parseInt(parts.pop() || 0, 10) * 3600;
+
+    length = (hours + minutes + seconds) * 1000;
   }
 
-  var parts = duration.replace(/[:.]/, ':').split(':');
-  if (parts[0] == '?' || parts[0] == '??' || duration === '') {
+  if (length === 0) {
     return null;
   }
 
-  var seconds = parseInt(parts.pop(), 10);
-  var minutes = parseInt(parts.pop() || 0, 10) * 60;
-  var hours = parseInt(parts.pop() || 0, 10) * 3600;
-
-  return (hours + minutes + seconds) * 1000;
+  return length < 0 ? NaN : length;
 };
 
 // Webservice helpers

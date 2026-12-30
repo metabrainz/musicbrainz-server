@@ -810,6 +810,59 @@ test 'Fail edits using cached deleted recordings (MBS-8858)' => sub {
     is($edit->status, $STATUS_FAILEDDEP);
 };
 
+test 'Track length 0 is normalized to undef and creates recording cleanly (MBS-14334)' => sub {
+    my $test = shift;
+    my $c = $test->c;
+
+    MusicBrainz::Server::Test->prepare_test_database($c, '+edit_medium');
+
+    my $medium = $c->model('Medium')->get_by_id(1);
+    my $edit = create_edit($c, $medium, [
+        Track->new(
+            artist_credit => $c->model('ArtistCredit')->get_by_id(1),
+            is_data_track => 0,
+            length => 0,
+            name => 'Mango Mirror (acoustic)',
+            number => 1,
+            position => 1,
+        ),
+    ]);
+
+    is($edit->data->{new}{tracklist}[0]{length}, undef, 'Edit data normalizes length 0 to undef');
+    accept_edit($c, $edit);
+    is($edit->status, $STATUS_APPLIED, 'Edit applies without recording_length_check failure');
+
+    $medium = $c->model('Medium')->get_by_id(1);
+    $c->model('Track')->load_for_mediums($medium);
+    $c->model('Recording')->load($medium->all_tracks);
+    is($medium->tracks->[0]->length, undef, 'Created track has undef length');
+    is($medium->tracks->[0]->recording->length, undef, 'Created recording has undef length');
+};
+
+test 'Creating a medium edit with negative track length fails (MBS-14334)' => sub {
+    my $test = shift;
+    my $c = $test->c;
+
+    MusicBrainz::Server::Test->prepare_test_database($c, '+edit_medium');
+
+    my $medium = $c->model('Medium')->get_by_id(1);
+    like exception {
+        create_edit($c, $medium, [
+            Track->new(
+                artist_credit => $c->model('ArtistCredit')->get_by_id(1),
+                is_data_track => 0,
+                length => -1,
+                name => 'Track',
+                number => 1,
+                position => 1,
+                recording_id => 1,
+            ),
+        ]);
+    },
+    qr/Track length cannot be negative/,
+    'Negative track length is rejected';
+};
+
 sub create_edit {
     my ($c, $medium, $tracklist) = @_;
 

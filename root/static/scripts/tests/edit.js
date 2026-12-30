@@ -24,6 +24,23 @@ test((
 });
 
 test((
+  'zero track and recording lengths are normalized to null (MBS-14334)'
+), function (t) {
+  t.plan(2);
+
+  t.equal(
+    mbEdit.fields.track({length: 0}).length,
+    null,
+    'track length 0 is normalized to null',
+  );
+  t.equal(
+    mbEdit.fields.recording({length: 0}).length,
+    null,
+    'recording length 0 is normalized to null',
+  );
+});
+
+test((
   'loop binding keeps items in order when some are quickly removed and re-added (MBS-7751)'
 ), function (t) {
   t.plan(3);

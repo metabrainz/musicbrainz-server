@@ -139,7 +139,7 @@ var fields = edit.fields = {
       to_edit:        string(recording.gid),
       name:           string(recording.name),
       artist_credit:  fields.artistCredit(recording.artistCredit),
-      length:         number(recording.length),
+      length:         number(recording.length) || null,
       comment:        string(recording.comment),
       video:          Boolean(value(recording.video)),
     };
@@ -257,7 +257,7 @@ var fields = edit.fields = {
       recording_gid:  nullableString(recording.gid),
       position:       number(track.position),
       number:         string(track.number),
-      length:         number(track.length),
+      length:         number(track.length) || null,
       is_data_track:  Boolean(ko.unwrap(track.isDataTrack)),
     };
   },
