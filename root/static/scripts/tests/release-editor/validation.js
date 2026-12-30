@@ -6,9 +6,12 @@
  * later version: http://www.gnu.org/licenses/gpl-2.0.txt
  */
 
+import $ from 'jquery';
 import test from 'tape';
 
+import '../../../lib/jquery.ui/ui/jquery-ui.custom.js';
 import '../../release-editor/init.js';
+import '../../release-editor/validation.js';
 
 import {errorFields, errorsExist} from '../../edit/validation.js';
 import fields from '../../release-editor/fields.js';
@@ -171,4 +174,59 @@ validationTest((
   t.ok(field.validateCheckDigit('01501272866800084'.slice(0, -5)), 'GTIN-12 (UPC-A) with 5-digit add-on (UPC-5) has valid check digit');
   t.ok(field.validateCheckDigit('419091010790904'.slice(0, -2)), 'GTIN-13 (EAN-13) with 2-digit add-on (EAN-2) has valid check digit');
   t.ok(field.validateCheckDigit('842056520418700004'.slice(0, -5)), 'GTIN-13 (EAN-13) with 5-digit add-on (EAN-5) has valid check digit');
+});
+
+validationTest((
+  'Information tab is marked with error-tab when external links have errors (MBS-14121)'
+), function (t) {
+  t.plan(4);
+
+  const origUiTabs = releaseEditor.uiTabs;
+  const $fixture = $(
+    '<div id="release-editor">' +
+      '<ul>' +
+        '<li><a href="#information">Release information</a></li>' +
+        '<li><a href="#tracklist">Tracklist</a></li>' +
+      '</ul>' +
+      '<div id="information"></div>' +
+      '<div id="tracklist"></div>' +
+    '</div>',
+  ).appendTo('body').tabs();
+
+  releaseEditor.uiTabs = $fixture.data('ui-tabs');
+
+  const $infoTab = $fixture.find('a[href="#information"]').parent();
+
+  try {
+    releaseEditor.hasInvalidLinks(true);
+    t.ok(
+      $infoTab.hasClass('error-tab'),
+      'Information tab gets error-tab when hasInvalidLinks becomes true',
+    );
+
+    $fixture.tabs('option', 'active', 1);
+    t.ok(
+      $infoTab.hasClass('error-tab'),
+      'Information tab keeps error-tab after switching to another tab',
+    );
+
+    $fixture.tabs('option', 'active', 0);
+    releaseEditor.hasInvalidLinks(false);
+    t.ok(
+      !$infoTab.hasClass('error-tab'),
+      'Information tab loses error-tab when hasInvalidLinks becomes false',
+    );
+
+    releaseEditor.hasInvalidLinks(true);
+    $infoTab.removeClass('error-tab');
+    $fixture.tabs('option', 'active', 1);
+    t.ok(
+      $infoTab.hasClass('error-tab'),
+      'Switching away from Information tab marks error-tab when hasInvalidLinks is true',
+    );
+  } finally {
+    releaseEditor.hasInvalidLinks(false);
+    releaseEditor.uiTabs = origUiTabs;
+    $fixture.remove();
+  }
 });

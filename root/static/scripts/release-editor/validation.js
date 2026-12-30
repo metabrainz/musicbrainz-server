@@ -30,11 +30,18 @@ function markTabWithErrors($panel) {
    * Don't mark the edit note tab, because it's the last one and only
    * can have one error, so the user will always see it anyway.
    */
-  if ($panel.attr('id') === 'edit-note') {
+  if (!$panel.length || $panel.attr('id') === 'edit-note') {
     return;
   }
   // Mark the previous tab red if it has errors.
   var tabs = releaseEditor.uiTabs;
+  if (!tabs) {
+    return;
+  }
+  const panelIndex = tabs.panels.index($panel);
+  if (panelIndex === -1) {
+    return;
+  }
 
   let hasErrors = $('.field-error', $panel).filter(function () {
     return String($(this).data('visible')) === 'true' && $(this).text();
@@ -45,7 +52,11 @@ function markTabWithErrors($panel) {
     $panel.attr('id') === 'tracklist' &&
     releaseEditor.addingWithoutVisitingTracklist();
 
-  tabs.tabs.eq(tabs.panels.index($panel))
+  hasErrors ||=
+    $panel.attr('id') === 'information' &&
+    releaseEditor.hasInvalidLinks();
+
+  tabs.tabs.eq(panelIndex)
     .toggleClass('error-tab', hasErrors);
 }
 
@@ -103,29 +114,31 @@ ko.bindingHandlers.showErrorWhenTabIsSwitched = {
 };
 
 
-$(function () {
-  $('#release-editor').on('tabsbeforeactivate', function (event, ui) {
-    /*
-     * Show errors on and mark all tabs between the one we just
-     * clicked on, including the one we left.
-     */
-    var oldPanel = ui.oldPanel;
-    var newPanel = ui.newPanel;
+releaseEditor.hasInvalidLinks?.subscribe(function () {
+  markTabWithErrors($('#information'));
+});
 
-    var $panels = (oldPanel.index() < newPanel.index())
-      ? oldPanel.nextUntil(newPanel).andSelf()
-      : newPanel.nextUntil(oldPanel).andSelf();
+$(document).on('tabsbeforeactivate', '#release-editor', function (event, ui) {
+  /*
+   * Show errors on and mark all tabs between the one we just
+   * clicked on, including the one we left.
+   */
+  var oldPanel = ui.oldPanel;
+  var newPanel = ui.newPanel;
 
-    $panels.each(function () {
-      var $panel = $(this);
+  var $panels = (oldPanel.index() < newPanel.index())
+    ? oldPanel.nextUntil(newPanel).andSelf()
+    : newPanel.nextUntil(oldPanel).andSelf();
 
-      ($panel.data('hiddenErrors') || $())
-        .data('visible', true).show();
+  $panels.each(function () {
+    var $panel = $(this);
 
-      $panel.data('hiddenErrors', $());
+    ($panel.data('hiddenErrors') || $())
+      .data('visible', true).show();
 
-      markTabWithErrors($panel);
-    });
+    $panel.data('hiddenErrors', $());
+
+    markTabWithErrors($panel);
   });
 });
 
