@@ -70,9 +70,34 @@ test('compareDates', function (t) {
 });
 
 test('compareDatePeriods', function (t) {
-  t.plan(9);
+  t.plan(11);
 
   /* eslint-disable sort-keys */
+  const sortedPeriods: Array<DatePeriodRoleT> = [
+    {begin_date: {year: 2017, month: 4}, end_date: null, ended: false},
+    {begin_date: {year: 2017, month: 4}, end_date: {year: 2018}, ended: true},
+    {begin_date: {year: 2017, month: 6}, end_date: null, ended: false},
+    {begin_date: {year: 2017, month: 10}, end_date: null, ended: false},
+  ];
+  t.deepEqual(
+    sortedPeriods.slice().reverse().sort(compareDatePeriods),
+    sortedPeriods,
+    'MBS-14595: begin months take precedence over end years',
+  );
+
+  t.ok(compareDatePeriods(
+    {
+      begin_date: {year: 2017, month: 4, day: 1},
+      end_date: {year: 2018, month: 12},
+      ended: true,
+    },
+    {
+      begin_date: {year: 2017, month: 4, day: 2},
+      end_date: {year: 2018, month: 1},
+      ended: true,
+    },
+  ) < 0, 'begin days take precedence over end months');
+
   t.ok(compareDatePeriods(
     null,
     {begin_date: {year: 0}, end_date: {year: 0}, ended: true},
