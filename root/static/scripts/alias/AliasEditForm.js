@@ -13,9 +13,12 @@ import * as React from 'react';
 import type {
   AliasEditFormT,
 } from '../../../entity/alias/types.js';
+import useFormUnloadWarning from '../common/hooks/useFormUnloadWarning.js';
+import areDatesEqual from '../common/utility/areDatesEqual.js';
 import isBlank from '../common/utility/isBlank.js';
 import DateRangeFieldset, {
   type ActionT as DateRangeFieldsetActionT,
+  partialDateFromField,
   runReducer as runDateRangeFieldsetReducer,
 } from '../edit/components/DateRangeFieldset.js';
 import EnterEdit from '../edit/components/EnterEdit.js';
@@ -217,6 +220,22 @@ const AliasEditForm = ({
   const [state, dispatch] = React.useReducer(
     reducer,
     createInitialState(initialForm, searchHintType),
+  );
+
+  /*
+   * Keep rejected submissions protected. The copy and guess buttons can
+   * also update these fields without firing input or change events.
+   */
+  const fields = state.form.field;
+  const initialFields = initialForm.field;
+  useFormUnloadWarning(
+    initialForm.has_errors ||
+      fields.name.value !== initialFields.name.value ||
+      fields.sort_name.value !== initialFields.sort_name.value ||
+      !areDatesEqual(
+        partialDateFromField(fields.period.field.end_date),
+        partialDateFromField(initialFields.period.field.end_date),
+      ),
   );
 
   const nameDispatch = React.useCallback((action: NameActionT) => {
