@@ -7,12 +7,18 @@
  * later version: http://www.gnu.org/licenses/gpl-2.0.txt
  */
 
-import {useEffect} from 'react';
+import {useEffect, useRef} from 'react';
 
-export default function useFormUnloadWarning() {
+export default function useFormUnloadWarning(hasChanges: boolean = false) {
+  const inputsChanged = useRef(false);
+
+  // The caller can also report edits that did not fire a DOM event.
   useEffect(() => {
-    let inputsChanged = false;
-    let submittingForm = false;
+    inputsChanged.current ||= hasChanges;
+  }, [hasChanges]);
+
+  useEffect(() => {
+    let lastSubmit: Event | null = null;
 
     const form = document.querySelector('#page form');
 
@@ -21,20 +27,22 @@ export default function useFormUnloadWarning() {
     }
 
     function setInputsChanged() {
-      inputsChanged = true;
+      inputsChanged.current = true;
+      lastSubmit = null;
     }
 
-    function setSubmittingForm() {
-      submittingForm = true;
+    function rememberSubmit(event: Event) {
+      lastSubmit = event;
     }
 
     function addFormUnloadWarning(event: Event) {
-      if (submittingForm) {
+      // React may cancel submission after the native form listener runs.
+      if (lastSubmit && !lastSubmit.defaultPrevented) {
         return;
       }
 
       // Check if there are pending relationship or URL changes.
-      if (!inputsChanged && !form?.querySelector([
+      if (!inputsChanged.current && !form?.querySelector([
         '#relationship-editor .rel-add',
         '#relationship-editor .rel-edit',
         '#relationship-editor .rel-remove',
@@ -56,16 +64,16 @@ export default function useFormUnloadWarning() {
      * This is somewhat heavy-handed, in that it will still warn even if the
      * user changes an input back to its original value.
      */
+    form.addEventListener('input', setInputsChanged);
     form.addEventListener('change', setInputsChanged);
-
-    // Disarm the warning when the form is being submitted.
-    form.addEventListener('submit', setSubmittingForm);
+    form.addEventListener('submit', rememberSubmit);
 
     window.addEventListener('beforeunload', addFormUnloadWarning);
     // eslint-disable-next-line consistent-return
     return () => {
+      form.removeEventListener('input', setInputsChanged);
       form.removeEventListener('change', setInputsChanged);
-      form.removeEventListener('submit', setSubmittingForm);
+      form.removeEventListener('submit', rememberSubmit);
       window.removeEventListener('beforeunload', addFormUnloadWarning);
     };
   }, []);

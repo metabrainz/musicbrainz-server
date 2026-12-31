@@ -1,0 +1,174 @@
+{
+  title: 'MBS-14584: Warn before leaving an unsaved alias',
+  commands: [
+    // Focusing the name without editing it should not trigger a warning.
+    {
+      command: 'open',
+      target: '/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da/add-alias',
+      value: '',
+    },
+    {
+      command: 'focus',
+      target: 'id=id-edit-alias.name',
+      value: '',
+    },
+    {
+      command: 'open',
+      target: '/',
+      value: '',
+    },
+    {
+      command: 'assertEval',
+      target: 'sessionStorage.getItem("didShowBeforeUnloadAlert")',
+      value: 'false',
+    },
+    // The uncontrolled edit note relies on the input event alone. Leave
+    // without blurring it or dispatching a change event.
+    {
+      command: 'open',
+      target: '/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da/add-alias',
+      value: '',
+    },
+    {
+      command: 'focus',
+      target: 'id=edit-note-text',
+      value: '',
+    },
+    {
+      command: 'runScript',
+      target: 'window.MB.setInputValueForReact(document.getElementById("edit-note-text"), "Unfinished note")',
+      value: '',
+    },
+    {
+      command: 'assertValue',
+      target: 'id=edit-note-text',
+      value: 'Unfinished note',
+    },
+    {
+      command: 'open',
+      target: '/',
+      value: '',
+    },
+    {
+      command: 'assertBeforeUnloadAlertWasShown',
+      target: '',
+      value: '',
+    },
+    // Copy name updates the sort name without firing input or change.
+    {
+      command: 'open',
+      target: '/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da/add-alias',
+      value: '',
+    },
+    {
+      command: 'click',
+      target: 'css=form.edit-alias button.sortname-copy',
+      value: '',
+    },
+    {
+      command: 'assertValue',
+      target: 'id=id-edit-alias.sort_name',
+      value: 'Nine Inch Nails',
+    },
+    {
+      command: 'open',
+      target: '/',
+      value: '',
+    },
+    {
+      command: 'assertBeforeUnloadAlertWasShown',
+      target: '',
+      value: '',
+    },
+    // A space passes native required validation but the alias form rejects it.
+    // A canceled submit must leave the warning active.
+    {
+      command: 'open',
+      target: '/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da/add-alias',
+      value: '',
+    },
+    {
+      command: 'runScript',
+      target: 'window.MB.setInputValueForReact(document.getElementById("id-edit-alias.name"), " ")',
+      value: '',
+    },
+    {
+      command: 'assertEval',
+      target: 'document.querySelector("form.edit-alias").checkValidity()',
+      value: 'true',
+    },
+    {
+      command: 'runScript',
+      target: 'document.querySelector("form.edit-alias").requestSubmit()',
+      value: '',
+    },
+    {
+      command: 'assertLocationMatches',
+      target: '/add-alias$',
+      value: '',
+    },
+    {
+      command: 'open',
+      target: '/',
+      value: '',
+    },
+    {
+      command: 'assertBeforeUnloadAlertWasShown',
+      target: '',
+      value: '',
+    },
+    // Submitting an invalid month should leave the unsaved date protected,
+    // even when the server returns the form with validation errors.
+    {
+      command: 'open',
+      target: '/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da/add-alias',
+      value: '',
+    },
+    {
+      command: 'sendKeys',
+      target: 'id=id-edit-alias.period.begin_date.month',
+      value: '14${KEY_ENTER}',
+    },
+    {
+      command: 'assertElementPresent',
+      target: 'css=form.edit-alias ul.errors li',
+      value: '',
+    },
+    {
+      command: 'open',
+      target: '/',
+      value: '',
+    },
+    {
+      command: 'assertBeforeUnloadAlertWasShown',
+      target: '',
+      value: '',
+    },
+    // A valid submission should reach the aliases page without a warning.
+    {
+      command: 'open',
+      target: '/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da/add-alias',
+      value: '',
+    },
+    {
+      command: 'type',
+      target: 'id=id-edit-alias.name',
+      value: 'MBS 14584 regression alias',
+    },
+    {
+      command: 'clickAndWait',
+      target: 'css=form.edit-alias button[type=submit]',
+      value: '',
+    },
+    {
+      command: 'assertEval',
+      target: 'sessionStorage.getItem("didShowBeforeUnloadAlert")',
+      value: 'false',
+    },
+    {
+      command: 'assertLocationMatches',
+      target: '/aliases$',
+      value: '',
+    },
+  ],
+}
