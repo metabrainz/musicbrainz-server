@@ -30,6 +30,31 @@ BEGIN { use MusicBrainz::Server::Data::Editor; }
 
 with 't::Context';
 
+test 'Secondary counts respect the loaded profile preferences' => sub {
+    my $test = shift;
+    MusicBrainz::Server::Test->prepare_test_database($test->c, '+editor');
+    my $model = $test->c->model('Editor');
+    my $editor = $model->get_by_name('Alice');
+
+    is_deeply(
+        $model->secondary_counts($editor, 0),
+        {},
+        'Visitors cannot see private tag or rating counts',
+    );
+    is_deeply(
+        $model->secondary_counts($editor, 1),
+        { upvoted_tag_count => 0, downvoted_tag_count => 0, rating_count => 0 },
+        'The owner can see both counts',
+    );
+
+    $editor->preferences->public_ratings(1);
+    is_deeply(
+        $model->secondary_counts($editor, 0),
+        { rating_count => 0 },
+        'The loaded preferences determine which counts are public',
+    );
+};
+
 test 'Test summarize_ratings' => sub {
     my $test = shift;
     MusicBrainz::Server::Test->prepare_test_database($test->c, '+editor');
