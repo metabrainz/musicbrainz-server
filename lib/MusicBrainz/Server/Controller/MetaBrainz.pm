@@ -319,6 +319,19 @@ sub _user_deleted_handler {
 sub _user_updated_handler {
     my ($c, $payload) = @_;
 
+    # Both editor lookups must use the primary. A standby may not have
+    # the new editor yet, or may still return the previous email for SSO.
+    my $editor = $c->model('MB')->with_transaction(sub {
+        return _apply_user_update($c, $payload);
+    });
+
+    $c->forward('/discourse/sync_sso', [$editor]) if defined $editor;
+    return;
+}
+
+sub _apply_user_update {
+    my ($c, $payload) = @_;
+
     # Note that we use all of the `old` values in the payload to match a
     # record in our editor table, not just the user ID. This is so that
     # the handler remains idempotent. Webhooks guarantee "at least once"
@@ -392,52 +405,45 @@ sub _user_updated_handler {
         ' WHERE ' .
         (join q( AND ), @conditions);
 
-    my $model = $c->model('MB');
-    my $sql = $model->context->sql;
+    my $sql = $c->model('MB')->context->sql;
     my $is_new_data_applied = 0;
+    my $row_count = $sql->do($query, @params);
 
-    $model->with_transaction(sub {
-        my $row_count = $sql->do($query, @params);
+    if ($row_count == 0) {
+        # There were no rows matching this user ID + `old` data. Check
+        # if the user ID + `new` data matches an existing row before
+        # returning an error response.
+        @params = ();
+        @conditions = ();
+        push @params, $user_id;
+        push @conditions, 'id = $1';
 
-        if ($row_count == 0) {
-            # There were no rows matching this user ID + `old` data. Check
-            # if the user ID + `new` data matches an existing row before
-            # returning an error response.
-            @params = ();
-            @conditions = ();
-            push @params, $user_id;
-            push @conditions, 'id = $1';
+        if (exists $new->{email}) {
+            push @params, $new->{email};
+            push @conditions, 'email IS NOT DISTINCT FROM $' . scalar(@params);
 
-            if (exists $new->{email}) {
-                push @params, $new->{email};
-                push @conditions, 'email IS NOT DISTINCT FROM $' . scalar(@params);
-
-                push @params, $payload->{updated_at};
-                push @conditions, 'email_confirm_date = $' . scalar(@params);
-            }
-
-            if (exists $new->{name}) {
-                push @params, $new->{name};
-                push @conditions, 'name = $' . scalar(@params);
-            }
-
-            $query = 'SELECT 1 FROM editor WHERE ' .
-                (join q( AND ), @conditions);
-            $is_new_data_applied =
-                $sql->select_single_value($query, @params) // 0;
-        } else {
-            $is_new_data_applied = 1;
+            push @params, $payload->{updated_at};
+            push @conditions, 'email_confirm_date = $' . scalar(@params);
         }
-    });
+
+        if (exists $new->{name}) {
+            push @params, $new->{name};
+            push @conditions, 'name = $' . scalar(@params);
+        }
+
+        $query = 'SELECT 1 FROM editor WHERE ' .
+            (join q( AND ), @conditions);
+        $is_new_data_applied =
+            $sql->select_single_value($query, @params) // 0;
+    } else {
+        $is_new_data_applied = 1;
+    }
 
     die 'Neither the old nor new values in the payload match the current ' .
         'editor row data.'
         unless $is_new_data_applied;
 
-    $editor = $c->model('Editor')->get_by_id($user_id);
-    $c->forward('/discourse/sync_sso', [$editor]);
-
-    return;
+    return $c->model('Editor')->get_by_id($user_id);
 }
 
 Readonly our %webhook_handlers => (
