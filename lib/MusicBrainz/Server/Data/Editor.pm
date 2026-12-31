@@ -1008,10 +1008,8 @@ sub added_entities_counts {
 }
 
 sub secondary_counts {
-    my ($self, $editor_id, $viewing_own_profile) = @_;
-
-    my $editor = $self->get_by_id($editor_id);
-    $self->load_preferences($editor);
+    my ($self, $editor, $viewing_own_profile) = @_;
+    my $editor_id = $editor->id;
 
     my %result;
 

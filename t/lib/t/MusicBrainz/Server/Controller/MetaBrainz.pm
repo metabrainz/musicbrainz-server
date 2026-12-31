@@ -432,6 +432,50 @@ test 'The user.updated webhook rejects an invalid username' => sub {
     is($editor->name, 'new_editor', 'editor name is unchanged');
 };
 
+test 'Email updates do not depend on the read replica' => sub {
+    my $test = shift;
+    my $c = $test->c;
+    my $mech = $test->mech;
+
+    MusicBrainz::Server::Test->prepare_test_database($c, '+editor');
+
+    # The test harness already has an outer transaction. Simulate a
+    # standby missing this editor outside the handler's own transaction.
+    my $depth = $c->sql->transaction_depth;
+    my $get_by_id = $c->model('Editor')->can('get_by_id');
+    my $standby_reads = 0;
+    my $res;
+    {
+        no warnings 'redefine';
+        local *DBDefs::DISCOURSE_SERVER = sub { '' };
+        local *MusicBrainz::Server::Data::Editor::get_by_id = sub {
+            my ($self, $id) = @_;
+            if ($id == 1 && $self->sql->transaction_depth == $depth) {
+                ++$standby_reads;
+                return undef;
+            }
+            return $get_by_id->(@_);
+        };
+        $res = $mech->request(_make_webhook_request(
+            event => 'user.updated',
+            payload => {
+                user_id => 1,
+                old => { email => 'test@email.com' },
+                new => { email => 'updated@example.com' },
+                updated_at => '2001-02-03T04:05:06+00:00',
+            },
+        ));
+    }
+
+    is($res->code, HTTP_OK, 'The update succeeded');
+    is($standby_reads, 0, 'Neither lookup used the stale standby');
+    is(
+        $c->model('Editor')->get_by_id(1)->email,
+        'updated@example.com',
+        'The new email is stored on the primary',
+    );
+};
+
 test 'The user.updated webhook can update the email alone' => sub {
     my $test = shift;
     my $c = $test->c;
