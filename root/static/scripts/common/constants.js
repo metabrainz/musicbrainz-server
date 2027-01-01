@@ -111,6 +111,7 @@ export const FAVICON_CLASSES: {
   'ci.nii.ac.jp': 'cinii',
   'classicalarchives.com': 'classicalarchives',
   'concerts.livenation.com': 'livenation',
+  'cover.info': 'coverinfo',
   'cpdl.org': 'cpdl',
   'd-nb.info': 'dnb',
   'dailymotion.com': 'dailymotion',

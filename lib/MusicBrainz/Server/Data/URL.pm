@@ -59,6 +59,7 @@ my %URL_SPECIALIZATIONS = (
     'CiNii'               => qr{^https?://(?:www\.)?ci\.nii\.ac\.jp/}i,
     'ClassicalArchives'   => qr{^https?://(?:www\.)?classicalarchives\.com/}i,
     'Commons'             => qr{^https?://commons\.wikimedia\.org/wiki/File:}i,
+    'CoverInfo'           => qr{^https?://(?:www\.)?cover\.info/}i,
     'CPDL'                => qr{^https?://cpdl\.org/wiki/}i,
     'DAHR'                => qr{^https?://adp\.library\.ucsb\.edu/}i,
     'Dailymotion'         => qr{^https?://(?:www\.)?dailymotion\.com/}i,
