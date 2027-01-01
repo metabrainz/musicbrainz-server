@@ -2302,6 +2302,35 @@ export const CLEANUPS: CleanupEntries = {
       return {result: false, target: ERROR_TARGETS.URL};
     },
   },
+  'coverinfo': {
+    hostname: 'cover.info',
+    match: [/^(https?:\/\/)?(www\.)?cover\.info/i],
+    restrict: [LINK_TYPES.otherdatabases],
+    clean(url) {
+      url = url.replace(/^(?:https?:\/\/)?(?:www\.)?cover\.info(?:\/[a-z]{2})?\/(artist|song)\/([0-9]+)(?:[^0-9].*)?$/, 'https://cover.info/$1/$2');
+      return url;
+    },
+    validate(url, id) {
+      const m = /^https:\/\/cover\.info\/(artist|song)\/[0-9]+$/.exec(url);
+      if (m) {
+        const prefix = m[1];
+        switch (id) {
+          case LINK_TYPES.otherdatabases.artist:
+            return {
+              result: prefix === 'artist',
+              target: ERROR_TARGETS.ENTITY,
+            };
+          case LINK_TYPES.otherdatabases.work:
+            return {
+              result: prefix === 'song',
+              target: ERROR_TARGETS.ENTITY,
+            };
+        }
+        return {result: false, target: ERROR_TARGETS.RELATIONSHIP};
+      }
+      return {result: false, target: ERROR_TARGETS.URL};
+    },
+  },
   'cpdl': {
     hostname: 'cpdl.org',
     match: [/^(https?:\/\/)?(www[0-9]?\.)?cpdl\.org/i],

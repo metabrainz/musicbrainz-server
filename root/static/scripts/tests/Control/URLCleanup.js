@@ -2091,6 +2091,21 @@ limited_link_type_combinations: [
             expected_clean_url: 'https://www.classicalarchives.com/work/296312.html',
        only_valid_entity_types: ['work'],
   },
+  // COVER.INFO
+  {
+                     input_url: 'https://cover.info/en/artist/29737/The-Beatles',
+             input_entity_type: 'artist',
+    expected_relationship_type: 'otherdatabases',
+            expected_clean_url: 'https://cover.info/artist/29737',
+       only_valid_entity_types: ['artist'],
+  },
+  {
+                     input_url: 'https://cover.info/en/song/567167/Yesterday/The-Beatles',
+             input_entity_type: 'work',
+    expected_relationship_type: 'otherdatabases',
+            expected_clean_url: 'https://cover.info/song/567167',
+       only_valid_entity_types: ['work'],
+  },
   // CPDL (Choral Public Domain Library)
   {
                      input_url: 'http://www3.cpdl.org/wiki/index.php/Juan_de_Anchieta',
