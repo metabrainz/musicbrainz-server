@@ -15,11 +15,12 @@
 # Timo Martikainen <email address hidden>, 2012
 # Timo Martikainen <email address hidden>, 2012-2014
 # poromies00 <valtteri.malila@gmail.com>, 2025.
+# viilee-aa <ville.aakko@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2025-01-08 20:42+0000\n"
-"Last-Translator: poromies00 <valtteri.malila@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 23:13+0000\n"
+"Last-Translator: viilee-aa <ville.aakko@gmail.com>\n"
 "Language-Team: Finnish <https://translations.metabrainz.org/projects/"
 "musicbrainz/attributes/fi/>\n"
 "Language: fi\n"
@@ -27,7 +28,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. name:Motet
 #: DB:work_type/description:9
@@ -476,7 +477,7 @@ msgid ""
 msgstr ""
 "Vapaasti jaettava julkaisu, tai tulevan virallisen julkaisun markkinointiin "
 "tarkoitettu julkaisu (esim. esijulkaisuversiot, lehtien mukana tulevat "
-"julkaisut, radiosoittoa varten jaetut julkaisut)"
+"julkaisut, radiosoittoa varten jaetut julkaisut)."
 
 #. name:Group
 #: DB:artist_type/description:2
@@ -708,7 +709,7 @@ msgid ""
 "usually chosen for their sound and for the images and ideas they suggest."
 msgstr ""
 "Runo on kirjallinen teos, joka on yleensä lyhyt ja jakeessa. Runojen sanat "
-"sanat valitaan yleensä niiden ääntämisen tai niiden luomien mielikuvien "
+"valitaan yleensä niiden ääntämisen tai niiden luomien mielikuvien "
 "perusteella."
 
 #. name:Expunged
