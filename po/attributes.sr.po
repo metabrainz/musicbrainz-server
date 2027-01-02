@@ -1,19 +1,21 @@
 #
 # Translators:
 # Никола Крстевски <email address hidden>, 2015
+# eevan <ivan.pesic@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2012-05-24 18:52+0000\n"
-"Last-Translator: Никола Крстевски <nikola.krstevski@gmail.com>, 2015\n"
-"Language-Team: Serbian (http://app.transifex.com/musicbrainz/musicbrainz/"
-"language/sr/)\n"
+"PO-Revision-Date: 2026-12-24 15:13+0000\n"
+"Last-Translator: eevan <ivan.pesic@gmail.com>\n"
+"Language-Team: Serbian <https://translations.metabrainz.org/projects/"
+"musicbrainz/attributes/sr/>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. name:Motet
 #: DB:work_type/description:9
@@ -23,7 +25,7 @@ msgid ""
 "unaccompanied) choral works. What exactly is a motet depends quite a bit on "
 "the period."
 msgstr ""
-"\"Мотет\" је термин који се односи на различите типове хорске музике (обично "
+"„Мотет“ је термин који се односи на различите типове хорске музике (обично "
 "без музичке пратње). Тачна дефиниција термина зависи претежно од периода."
 
 #. name:Sonata
@@ -33,115 +35,109 @@ msgid ""
 "\"Sonata\" is a general term used to describe small scale (very often solo "
 "or solo + keyboard) instrumental works, initially in baroque music."
 msgstr ""
-"\"Соната\" је општи термин којим се описују мањи инструментални радови "
-"(често соло или соло са клавијатуром), првобитно у барокној музици."
+"„Соната“ је општи термин којим се описују мањи инструментални радови (често "
+"соло или соло са клавијатуром), првобитно у барокној музици."
 
 #: DB:medium_format/name:205
 msgctxt "medium_format"
 msgid "10\" Acetate"
-msgstr ""
+msgstr "10-инчни ацетат"
 
 #: DB:medium_format/name:54
 msgctxt "medium_format"
 msgid "10\" Shellac"
-msgstr "10\" Шелак"
+msgstr "10-инчни шелак"
 
 #: DB:medium_format/name:30
 msgctxt "medium_format"
 msgid "10\" Vinyl"
-msgstr "10\" Винил"
+msgstr "10-инчни винил"
 
 #: DB:medium_format/name:206
 msgctxt "medium_format"
 msgid "12\" Acetate"
-msgstr ""
+msgstr "12-инчни ацетат"
 
 #: DB:medium_format/name:72
 msgctxt "medium_format"
 msgid "12\" LaserDisc"
-msgstr ""
+msgstr "12-инчни LaserDisc"
 
 #: DB:medium_format/name:55
 msgctxt "medium_format"
 msgid "12\" Shellac"
-msgstr "12\" Шелак"
+msgstr "12-инчни шелак"
 
 #: DB:medium_format/name:31
 msgctxt "medium_format"
 msgid "12\" Vinyl"
-msgstr "12\" Винил"
+msgstr "12-инчни винил"
 
 #: DB:medium_format/name:207
-#, fuzzy
-#| msgctxt "medium_format"
-#| msgid "7\" Vinyl"
 msgctxt "medium_format"
 msgid "3\" Vinyl"
-msgstr "7\" Винил"
+msgstr "3-инчни винил"
 
 #: DB:medium_format/name:49
 msgctxt "medium_format"
 msgid "3.5\" Floppy Disk"
-msgstr "3.5\" Флопи диск"
+msgstr "3.5-инчни флопи диск"
 
 #: DB:medium_format/name:91
 msgctxt "medium_format"
 msgid "5.25\" Floppy Disk"
-msgstr ""
+msgstr "5,25-инчни флопи диск"
 
 #: DB:medium_format/name:204
 msgctxt "medium_format"
 msgid "7\" Acetate"
-msgstr ""
+msgstr "7-инчни ацетат"
 
 #: DB:medium_format/name:52
 msgctxt "medium_format"
 msgid "7\" Flexi-disc"
-msgstr "7\" Флекси-диск"
+msgstr "7-инчни флекси-диск"
 
 #: DB:medium_format/name:56
 msgctxt "medium_format"
 msgid "7\" Shellac"
-msgstr "7\" Шелак"
+msgstr "7-инчни шелак"
 
 #: DB:medium_format/name:29
 msgctxt "medium_format"
 msgid "7\" Vinyl"
-msgstr "7\" Винил"
+msgstr "7-инчни винил"
 
 #: DB:medium_format/name:71
 msgctxt "medium_format"
 msgid "8\" LaserDisc"
-msgstr ""
+msgstr "8-инчни LaserDisc"
 
 #: DB:medium_format/name:78
 msgctxt "medium_format"
 msgid "8-Track Cartridge"
-msgstr ""
+msgstr "8-трачни кертриџ"
 
 #: DB:medium_format/name:34
 msgctxt "medium_format"
 msgid "8cm CD"
-msgstr "8цм ЦД"
+msgstr "8cm CD"
 
 #: DB:medium_format/name:40
 msgctxt "medium_format"
 msgid "8cm CD+G"
-msgstr ""
+msgstr "8cm CD+G"
 
 #: DB:medium_format/name:210
-#, fuzzy
-#| msgctxt "medium_format"
-#| msgid "8cm CD"
 msgctxt "medium_format"
 msgid "8cm CD-R"
-msgstr "8цм ЦД"
+msgstr "8cm CD-R"
 
 #. name:MiniDVD
 #: DB:medium_format/description:166
 msgctxt "medium_format"
 msgid "8cm DVD, often used for video singles."
-msgstr ""
+msgstr "8cm DVD, често коришћен за видео синглове."
 
 #. name:Pathé disc
 #: DB:medium_format/description:58
@@ -150,6 +146,8 @@ msgid ""
 "90 rpm, vertical-cut shellac discs, produced by the Pathé label from 1906 to "
 "1932."
 msgstr ""
+"90 обртаја у минуту, вертикално резани шелак дискови, које је производила "
+"издавачка кућа Пате (Pathé) од 1906. до 1932. године."
 
 #. name:Compilation
 #: DB:release_group_secondary_type/description:1
@@ -183,6 +181,34 @@ msgid ""
 "for example, a various artists soundtrack using pre-released music should be "
 "marked as both a soundtrack and a compilation.</p>"
 msgstr ""
+"<p>Компилација, за потребе MusicBrainz базе података, обухвата следеће "
+"типове издања:</p>\n"
+"\n"
+"<ul>\n"
+"<li>колекцију снимак из раних старих извора (не обавезно објављених) "
+"комбиновану заједно. На пример, издање типа „best of“, ретроспективе или "
+"ретког материјала.</li>\n"
+"<li>колекцију песама разних уметника, основно базирану на заједничкој теми („"
+"Песме за љубавнике“), одређеном временском периоду („Хитови 1998“), или "
+"некој другој врсти груписања („Песме из филмова“, „Café del Mar“ серије, "
+"итд.).</li>\n"
+"</ul>\n"
+"\n"
+"<p>MusicBrainz пројекат у општем случају не сматра да су следећа издања "
+"компилације:</p>\n"
+"\n"
+"<ul>\n"
+"<li>поновно издање албума, чак и ако се у њему налазе бонус нумере.</li>\n"
+"<li>почасно издање које садржи обраде музике неког другог уметника.</li>\n"
+"<li>издање класичне музике које садржи нове снимке дела класичног уметника.</"
+"li>\n"
+"<li>подељено издање које садржи нову музику неколико уметника</li>\n"
+"</ul>\n"
+"\n"
+"<p>Компилација би требало да се користи уз остале, а не уместо осталих "
+"типова: на пример, филмска музика разних уметника која користи раније "
+"објављену музику би требало да се означи и као филмска музика и као "
+"компилација.</p>"
 
 #. name:Single
 #: DB:release_group_primary_type/description:2
@@ -221,6 +247,38 @@ msgid ""
 "songs by two different artists are released on the one disc, typically vinyl."
 "</p>"
 msgstr ""
+"<p>Сингл се различито дефинише у зависности од тржишта на које се пласира.</"
+"p>\n"
+"\n"
+"<ul>\n"
+"<li>На америчком тржишту, сингл типично има једну главну песму и може да "
+"садржи неколико додатних нумера или ремикса главне нумере; име сингла се "
+"обично даје према његовој главној песми; сингле се углавном објављује да би "
+"се вртео на радију и да промовише продају издања.</li>\n"
+"<li>Британско тржиште (као и аустралијско и европско) је слично америчком "
+"тржишту, међутим, синглови се често објављују као сет од два диска, при чему "
+"се сваки диск продаје посебно. Они понекад такође имају и дужу верзију "
+"сингла (често комбинујући нумере са верзије на два диска), што је врло "
+"слично са америчким стилом сингла, и назива се „макси-сингл“. (У неким "
+"случајевима, макси-сингл је чак и дужи од издања са кога долази сингл!)</li>"
+"\n"
+"<li>Јапанско тржиште је у већој мери посвећено сингловима. Углавном је "
+"дефинишући фактор дужина сингла и цена по којој се продаје. Све до 1995. "
+"године је било уобичајено да се ови синглови објављују на мини-cd формату, "
+"који је у суштини много мањи CD, обично пречника 8 cm. Приближно 1995. "
+"године, престаје употреба осмоцентиметарског сингла, и сада је уобичајенији "
+"стандардни 12 cm CD сингл; поновна издања синглова из периода пре 1995. "
+"године ће се издавати на дванаестцентиметарском формату, чак и ако су "
+"оригинално били издати на осмоцентиметарском формату. Јапански синглови "
+"често долазе са инструменталним верзијама песама и такође имају макси-"
+"синглове као британски са ремиксованим верзијама песама. Макси-сингл ће "
+"понекада имати више нумера од EP-ам али пошто су то све алтернативне верзије "
+"исте две-три песме, ипак се класификује као сингл.</li>\n"
+"</ul>\n"
+"\n"
+"<p>Постоје и остале варијације сингла које се називају „подељени сингл“ у "
+"којима се на једном диску објављују песме два различита уметника, типично су "
+"то винили.</p>"
 
 #. name:KiT Album
 #: DB:medium_format/description:95
@@ -230,6 +288,10 @@ msgid ""
 "connected to a phone via Bluetooth or headphone jack and unlocks the release "
 "for listening in a companion app for a limited period of time."
 msgstr ""
+"Уређај за „дигитално колекционирање“ који се највише користи за к-поп "
+"музику. Он се повезује са телефоном преко Bluetooth везе или утичнице за "
+"слушалице и откључава издање тако да се у ограниченом временском периоду "
+"може слушати посебном апликацијом."
 
 #. name:Park
 #: DB:place_type/description:9
@@ -238,6 +300,8 @@ msgid ""
 "A (usually green) space kept available for recreation in an otherwise built "
 "and populated area."
 msgstr ""
+"Простор (обично под зеленилом) који се одржава за рекреацију у иначе "
+"израђеној и насељеној области."
 
 #. name:CD-i
 #: DB:medium_format/description:209
@@ -247,6 +311,9 @@ msgid ""
 "in the 1990s including, in some cases, music releases with accompanying "
 "video content."
 msgstr ""
+"CD формат који комбинује податке/видео и аудио, коришћен за различите намене "
+"током деведесетих, укључујући, у неким случајевима, музичка издања са "
+"пратећим видео садржајем."
 
 #. name:Mixed Mode CD
 #: DB:medium_format/description:129
@@ -256,6 +323,9 @@ msgid ""
 "often in the first track, that will have to be skipped in many audio "
 "players. Relatively common in old video game CDs."
 msgstr ""
+"CD који у истој сесији садржи и аудио и податке. Подаци се често налазе у "
+"првој нумери, која ће морати да се прескочи у многим аудио плејерима. "
+"Релативно уобичајен формат CD-ова старих видео игара."
 
 #. name:Enhanced CD
 #: DB:medium_format/description:42
@@ -265,6 +335,9 @@ msgid ""
 "they are properly separated, audio players will not try to play the data "
 "session and it won't be part of the disc ID for the CD."
 msgstr ""
+"CD који има две сесије, једну са аудијем и једну са подацима. Пошто су "
+"прописно раздвојене, аудио плејери неће покушати да пусте сесију са подацима "
+"и она неће бити део диск ID-ја за CD."
 
 #. name:DJ-mix
 #: DB:release_group_secondary_type/description:8
@@ -276,31 +349,36 @@ msgid ""
 "manner, and the DJ who does this modification is usually (although not "
 "always) credited in a fairly prominent way."
 msgstr ""
+"A DJ-микс је низ неколико снимака који се пуштају један за другим, при чему "
+"је сваки од њих измењен на начин којим се стапају у један континуални ток "
+"музике. DJ-микс издање захтева да се снимци измене на неки начин, и DJ који "
+"врши ову измену је обично (мада не и увек) прилично видно истакнут у "
+"заслугама."
 
 #: DB:work_attribute_type_allowed_value/value:794
 msgctxt "work_attribute_type_allowed_value"
 msgid "A Dorian"
-msgstr ""
+msgstr "А дорски"
 
 #: DB:work_attribute_type_allowed_value/value:1070
 msgctxt "work_attribute_type_allowed_value"
 msgid "A Locrian"
-msgstr ""
+msgstr "А локријски"
 
 #: DB:work_attribute_type_allowed_value/value:1063
 msgctxt "work_attribute_type_allowed_value"
 msgid "A Lydian"
-msgstr ""
+msgstr "А лидијски"
 
 #: DB:work_attribute_type_allowed_value/value:806
 msgctxt "work_attribute_type_allowed_value"
 msgid "A Mixolydian"
-msgstr ""
+msgstr "А миксолидијски"
 
 #: DB:work_attribute_type_allowed_value/value:1056
 msgctxt "work_attribute_type_allowed_value"
 msgid "A Phrygian"
-msgstr ""
+msgstr "А фригијски"
 
 #. name:Ballet
 #: DB:work_type/description:2
@@ -309,7 +387,7 @@ msgid ""
 "A ballet is music composed to be used, together with a choreography, for a "
 "ballet dance production."
 msgstr ""
-"Балет је музика компонована за извођење, заједно са кореографијом, у "
+"Балет је музика компонована за употребу, заједно са кореографијом, у "
 "балетским плесним изведбама."
 
 #. name:Program
@@ -321,12 +399,16 @@ msgid ""
 "being played. Programs/programmes are most often made available for music "
 "festivals and for stage and classical performances."
 msgstr ""
+"Књижица која се даје и продаје посетиоцима догађаја и која садржи "
+"информације у вези са догађајем, као што су распоред, подаци о извођачу и "
+"детаљи у вези са музиком која се изводи. Програм/програми су најчешће "
+"доступни за музичке фестивале и за сценска и извођења озбиљне музике."
 
 #. name:Box
 #: DB:release_packaging/description:19
 msgctxt "release_packaging"
 msgid "A box usually containing multiple discs as part of a boxed set."
-msgstr ""
+msgstr "Кутија обично садржи више дискова као део пакета."
 
 #. name:Cantata
 #: DB:work_type/description:3
@@ -336,7 +418,7 @@ msgid ""
 "(usually orchestral) accompaniment, typically in several movements."
 msgstr ""
 "Кантата је вокална (често хорска) композиција са инструменталном (обично "
-"оркестралном) пратњом, најчешће из неколико делова."
+"оркестралном) пратњом, најчешће у неколико ставова."
 
 #. name:Download Card
 #: DB:medium_format/description:46
@@ -347,6 +429,9 @@ msgid ""
 "with physical releases but sometimes sold as a standalone item (especially "
 "in Asia)."
 msgstr ""
+"Картица (или сличан физички носач) која сама не садржи музику, већ кôд за "
+"дигитално преузимање. Често се испоручује заједно са физичким издањима, мада "
+"се понекад продаје и као самостални производ (посебно у Азији)."
 
 #. name:Manufacturer
 #: DB:label_type/description:10
@@ -355,6 +440,8 @@ msgid ""
 "A company that manufactures physical releases (such as pressing CDs or vinyl "
 "records)."
 msgstr ""
+"Компанија која израђује физичка издања (као што је пресовање CD-ова или "
+"винил плоча)."
 
 #. name:Concerto
 #: DB:work_type/description:4
@@ -371,6 +458,8 @@ msgid ""
 "orientated around music performances, but can include them as side "
 "activities."
 msgstr ""
+"Конвенција, експо или трговински сајам је догађај који типично није "
+"оријентисан на музичка извођења, али их може имати као споредне активности."
 
 #. name:Flyer
 #: DB:event_art_archive.art_type/description:6
@@ -382,6 +471,10 @@ msgid ""
 "just a scaled down version of the poster, both types can be added to the "
 "same image."
 msgstr ""
+"Документ који је углавном мањи од постера и који је обично намењен за "
+"штампање и јавно дељење или у циљу ране промоције догађаја, или за пружање "
+"додатних информација посетиоцима. Ако је флајер за догађај само умањена "
+"верзија постера, оба типа могу да се додају истој слици."
 
 #. name:Ticket
 #: DB:event_art_archive.art_type/description:2
@@ -390,6 +483,8 @@ msgid ""
 "A document generally used for admission to the event, whether physical or "
 "digital. Use this also for ticket stubs and passes."
 msgstr ""
+"Документ, било физички, било дигитални, који се углавном користи за добијање "
+"приступа на догађај. Користите ово и за одсечке улазнице и за пропуснице."
 
 #. name:Slipcase
 #: DB:release_packaging/description:122
@@ -398,6 +493,8 @@ msgid ""
 "A four- or five-sided box, usually made of cardboard or plastic, that "
 "surrounds a second inner package such as a jewel case."
 msgstr ""
+"Четворострана или петострана кутија, обично начињена од картона или пластике "
+"која окружује унутрашњи пакет, као што је кутија за диск."
 
 #. name:Promotion
 #: DB:release_status/description:2
@@ -407,6 +504,9 @@ msgid ""
 "release (e.g. pre-release versions, releases included with a magazine, "
 "versions supplied to radio DJs for air-play)."
 msgstr ""
+"Поклон издање или издање намењено промоцији долазећег званичног издања (нпр. "
+"верзије предиздања, издања која се прилажу уз магазин, верзије које се "
+"достављају радио DJ-евима за пуштање на радију)."
 
 #. name:Group
 #: DB:artist_type/description:2
@@ -415,6 +515,8 @@ msgid ""
 "A grouping of multiple musicians who perform together (in some cases, some "
 "or all of the members might differ in different performances or recordings)."
 msgstr ""
+"Састав више музичара који изводе заједно (у неким случајевима, неки или сви "
+"чланови могу да се буду различити у различитим извођењима или снимцима)."
 
 #. name:Family
 #: DB:instrument_type/description:7
@@ -423,12 +525,14 @@ msgid ""
 "A grouping of related but different instruments, like the different violin-"
 "like instruments"
 msgstr ""
+"Скуп сличних, али различитих инструмената, као што су различити инструменти "
+"из породице виолина"
 
 #. name:Bootleg Production
 #: DB:label_type/description:5
 msgctxt "label_type"
 msgid "A label that primarily puts out unsanctioned (bootleg) releases."
-msgstr ""
+msgstr "Издавачка кућа која првенствено издаје неодобрена (илегална) издања."
 
 #. name:Longbox
 #: DB:release_packaging/description:55
@@ -437,12 +541,17 @@ msgid ""
 "A large cardboard box often used until the mid-1990s to sell CDs in North "
 "America, so that they would fit existing vinyl racks in stores."
 msgstr ""
+"Велика картонска кутије често коришћена све до средине деведесетих година за "
+"продају CD-а у Северној Америци, тако да би могли да стану у постојеће "
+"полице за виниле у продавницама."
 
 #. name:Amphitheatre
 #: DB:place_type/description:43
 msgctxt "place_type"
 msgid "A large, permanent outdoor stage, typically with a fixed seating area."
 msgstr ""
+"Велика, стална позорница на отвореном, типично са фиксним простором за "
+"седење."
 
 #. name:Setlist
 #: DB:event_art_archive.art_type/description:3
@@ -451,6 +560,8 @@ msgid ""
 "A list of songs to be played in the event, often printed or handwritten for "
 "use by the artist."
 msgstr ""
+"Листа песама која ће се извести на догађају, често одштампана или написана "
+"руком, намењена уметницима."
 
 #. name:Logo
 #: DB:event_art_archive.art_type/description:12
@@ -460,11 +571,14 @@ msgid ""
 "than being the logo for a series (such as a festival logo reused over "
 "multiple years)."
 msgstr ""
+"Лого специфичан за одређени догађај и који се користи само за њега, а не као "
+"лого за серије (као што је фестивалски лого који се изнова користи више "
+"година)."
 
 #: DB:work_attribute_type_allowed_value/value:28
 msgctxt "work_attribute_type_allowed_value"
 msgid "A major"
-msgstr ""
+msgstr "А-дур"
 
 #. name:Mass
 #: DB:work_type/description:8
@@ -474,6 +588,9 @@ msgid ""
 "Christian Eucharistic liturgy (Kyrie - Gloria - Credo - Sanctus - Benedictus "
 "- Agnus Dei, with other portions sometimes added) to music."
 msgstr ""
+"Миса је хорска композиција која музички излаже непроменљиве делове "
+"хришћанске еухаристијске литургије (Кирије - Глорија - Кредо - Санктус - "
+"Бенедиктус - Агнус Деи, уз које се понекад додају остали делови)."
 
 #. name:Masterclass/Clinic
 #: DB:event_type/description:5
@@ -483,6 +600,9 @@ msgid ""
 "medium-sized audience and instructs them individually and/or takes questions "
 "intended to improve the audience members' playing skills."
 msgstr ""
+"Мастерклас или клиника је догађај у којем се уметник среће са малом до "
+"средње великом публиком и индивидуално их подучава и/или прима питања "
+"намењена за унапређење вештине свирања чланова публике."
 
 #. name:Clamshell Case
 #: DB:release_packaging/description:56
@@ -491,11 +611,13 @@ msgid ""
 "A minimalistic plastic case where the back and front are kept together by a "
 "small hinge. Most commonly used for cheap promotion / DIY releases."
 msgstr ""
+"Минималистичка пластична кутија код које се предњи и задњи део држе заједно "
+"малом шарком. Најчешће се користи за јефтина промотивна / уради-сам издања."
 
 #: DB:work_attribute_type_allowed_value/value:29
 msgctxt "work_attribute_type_allowed_value"
 msgid "A minor"
-msgstr ""
+msgstr "a-мол"
 
 #. name:Partita
 #: DB:work_type/description:13
@@ -504,6 +626,8 @@ msgid ""
 "A partita is an instrumental piece composed of a series of variations, and "
 "it's by its current definition very similar to a suite."
 msgstr ""
+"Партита је инструментални комад компонован као низ варијација, која је, по "
+"својој тренутној дефиницији, врло слична свити."
 
 #. name:Launch event
 #: DB:event_type/description:3
@@ -512,12 +636,14 @@ msgid ""
 "A party, reception or other event held specifically for the launch of a "
 "release."
 msgstr ""
+"Забава, пријем или неки други догађај који се приређује посебно за прилику "
+"објављивања издања."
 
 #. name:Digibook
 #: DB:release_packaging/description:17
 msgctxt "release_packaging"
 msgid "A perfect bound book with a sleeve at the end to hold a CD"
-msgstr ""
+msgstr "Савршено повезана књига са џепом на крају који служи за држање CD-а"
 
 #. name:Stage performance
 #: DB:event_type/description:6
@@ -528,12 +654,16 @@ msgid ""
 "href=\"https://en.wikipedia.org/wiki/Concert_performance\">concert "
 "performance</a> without staging)."
 msgstr ""
+"Извођење једне или више представа, мјузикла, опера, балета или осталих "
+"сличних сценских дела за у њиховом сценском облику (за разлику од <a "
+"href=\"https://en.wikipedia.org/wiki/Concert_performance\">концертног "
+"извођења</a> без сцене)."
 
 #. name:Pressing plant
 #: DB:place_type/description:8
 msgctxt "place_type"
 msgid "A place (generally a factory) at which physical media are manufactured."
-msgstr ""
+msgstr "Место (углавном фабрика) на којем се израђују физички медијуми."
 
 #. name:Indoor arena
 #: DB:place_type/description:5
@@ -543,6 +673,9 @@ msgid ""
 "surrounded by tiered seating for spectators, which can be used for indoor "
 "sports, concerts and other entertainment events."
 msgstr ""
+"Место које се састоји од великог ограђеног простора са централним простором "
+"за догађај око којег се налази простор за седење посматрача у више нивоа. "
+"Може да се користи за дворанске спортове, концерте и остале забавне догађаје."
 
 #. name:Studio
 #: DB:place_type/description:1
@@ -551,6 +684,8 @@ msgid ""
 "A place designed for non-live production of music, typically a recording "
 "studio."
 msgstr ""
+"Место дизајнирано за продукцију музике која се не изводи уживо, типично "
+"студио за снимање."
 
 #. name:Venue
 #: DB:place_type/description:2
@@ -559,6 +694,8 @@ msgid ""
 "A place that has live artistic performances as one of its primary functions, "
 "such as a concert hall."
 msgstr ""
+"Место чија једна од примарних функција одржавање уметничких извођења уживо, "
+"као што је концертна дворана."
 
 #. name:Religious building
 #: DB:place_type/description:6
@@ -568,6 +705,9 @@ msgid ""
 "Religious buildings often host concerts and serve as recording locations, "
 "especially for classical music."
 msgstr ""
+"Место чија је првенствена функција богослужење или религиозне студије. "
+"Религиозне зграде су често места одржавања концерата и служе као места за "
+"снимање, посебно озбиљне музике."
 
 #. name:Stadium
 #: DB:place_type/description:4
@@ -577,6 +717,9 @@ msgid ""
 "consisting of a pitch surrounded by a structure for spectators with no roof, "
 "or a roof which can be retracted."
 msgstr ""
+"Место чија је првенствена намена одржавање спортских догађаја на отвореном, "
+"које се типично састоји од терена око којег се налази структура за гледаоце "
+"без крова, или са кровом који може да се помера."
 
 #. name:Cancelled
 #: DB:release_status/description:6
@@ -586,6 +729,9 @@ msgid ""
 "which enough info is known to still confidently list it (e.g. it was "
 "available for preorder)."
 msgstr ""
+"Планирано званично издање које је отказано пре него што је издато, али за "
+"које је познато довољно информација тако да се може поуздано навести (нпр. "
+"постојала је могућност да се унапред наручи)."
 
 #. name:Play
 #: DB:work_type/description:28
@@ -595,6 +741,9 @@ msgid ""
 "between characters, and intended for theatrical performance rather than just "
 "reading."
 msgstr ""
+"Драма је литерарни облик који се обично састоји из дијалога између ликова "
+"написаног као сценарио и који је намењен за сценско извођење у позоришту, а "
+"не само за читање."
 
 #. name:Poem
 #: DB:work_type/description:21
@@ -603,6 +752,8 @@ msgid ""
 "A poem is a literary piece, generally short and in verse, where words are "
 "usually chosen for their sound and for the images and ideas they suggest."
 msgstr ""
+"Песма је литерарни рад, углавном кратак и у стиху, у којем се речи обично "
+"бирају према свом звучању и према сликама и идејама које наговештавају."
 
 #. name:Expunged
 #: DB:release_status/description:38
@@ -614,6 +765,11 @@ msgid ""
 "to disown the release and no longer consider it part of their discography. "
 "If it is unclear, use Withdrawn."
 msgstr ""
+"Претходно званично издање које је активно избрисано из дискографије уметника "
+"или музичке компаније. Ово не би требало да се користи у случајевима у "
+"којима је издање било само повучено, већ мора постојати позната намера "
+"уметника или издавачке куће да се одрекне издања и да га више не сматра као "
+"део своје дискографије. У случају да то није јасно, употребите Повучено."
 
 #. name:Demo
 #: DB:release_group_secondary_type/description:10
@@ -623,6 +779,9 @@ msgid ""
 "demonstrate the sound of an artist to record labels, publishers and other "
 "artists."
 msgstr ""
+"Промотивно издање које углавном намењено за ограничену циркулацију и да се "
+"издавачким кућама, издавачима и осталим уметницима прикаже начин на који "
+"звучи уметник."
 
 #. name:Liner
 #: DB:cover_art_archive.art_type/description:12
@@ -632,13 +791,16 @@ msgid ""
 "(usually a vinyl record, but sometimes a CD), often printed with notes or "
 "images."
 msgstr ""
+"Заштитна кошуљица (обично ‘унутрашња кошуљица’) која окружује медијум "
+"(обично винил плочу, али понекада и CD), често са одштампаним напоменама и "
+"сликама."
 
 #. name:Quartet
 #: DB:work_type/description:14
 msgctxt "work_type"
 msgid ""
 "A quartet is a musical composition scored for four voices or instruments."
-msgstr ""
+msgstr "Квартет је музичка композиција писана за четири гласа или инструмента."
 
 #. name:ROM cartridge
 #: DB:medium_format/description:208
@@ -647,12 +809,14 @@ msgid ""
 "A read only memory cartridge or card, such as the ones used by early home "
 "computers and some video game systems."
 msgstr ""
+"Кертриџ или картица меморије која може само да се чита, као они које су "
+"користили рани кућни компјутери и неки системи видео игара."
 
 #. name:Festival
 #: DB:series_type/description:8
 msgctxt "series_type"
 msgid "A recurring festival, usually happening annually in the same location."
-msgstr ""
+msgstr "Фестивал који се понавља, обично једном годишње на истој локацији."
 
 #. name:Field recording
 #: DB:release_group_secondary_type/description:12
@@ -661,12 +825,14 @@ msgid ""
 "A release mostly consisting of field recordings (such as nature sounds or "
 "city/industrial noise)."
 msgstr ""
+"Издање које се углавном састоји од теренских снимака (као што су звуци "
+"природе или градска/индустријска бука)."
 
 #. name:Remix
 #: DB:release_group_secondary_type/description:7
 msgctxt "release_group_secondary_type"
 msgid "A release that primarily contains remixed material."
-msgstr ""
+msgstr "Издање које примарно садржи ремиксовани материјал."
 
 #. name:Live
 #: DB:release_group_secondary_type/description:6
@@ -675,6 +841,8 @@ msgid ""
 "A release that was recorded live. Generally this means \"with an audience\", "
 "be it in person, through the radio or in another similar way."
 msgstr ""
+"Издање које је снимљено уживо. Ово обично значи „са публиком“, било лично, "
+"преко радија или на неки сличан начин."
 
 #. name:Educational institution
 #: DB:place_type/description:7
@@ -683,85 +851,87 @@ msgid ""
 "A school, university or other similar educational institution (especially, "
 "but not only, one where music is taught)"
 msgstr ""
+"Школа, универзитет или нека слична образовна установа (посебно, мада не "
+"само, она у којој се подучава музика)"
 
 #. name:Artist award
 #: DB:series_type/description:14
 msgctxt "series_type"
 msgid "A series of artists honoured by the same award."
-msgstr ""
+msgstr "Низ уметника којима је додељена иста награда."
 
 #. name:Artist series
 #: DB:series_type/description:13
 msgctxt "series_type"
 msgid "A series of artists."
-msgstr ""
+msgstr "Низ уметника."
 
 #. name:Award ceremony
 #: DB:series_type/description:15
 msgctxt "series_type"
 msgid "A series of award ceremonies, usually one per year."
-msgstr ""
+msgstr "Низ церемонија доделе признања, обично једном годишње."
 
 #. name:Event series
 #: DB:series_type/description:6
 msgctxt "series_type"
 msgid "A series of events."
-msgstr ""
+msgstr "Низ догађаја."
 
 #. name:Run
 #: DB:series_type/description:9
 msgctxt "series_type"
 msgid "A series of performances of the same show at the same venue."
-msgstr ""
+msgstr "Низ извођења исте представе на истом месту одржавања."
 
 #. name:Recording award
 #: DB:series_type/description:48
 msgctxt "series_type"
 msgid "A series of recordings honoured by the same award."
-msgstr ""
+msgstr "Низ снимака којима је додељена иста награда."
 
 #. name:Recording series
 #: DB:series_type/description:3
 msgctxt "series_type"
 msgid "A series of recordings."
-msgstr ""
+msgstr "Низ снимака."
 
 #. name:Tour
 #: DB:series_type/description:7
 msgctxt "series_type"
 msgid "A series of related concerts by an artist in different locations."
-msgstr ""
+msgstr "Низ повезаних концерата уметника одржаних на различитим локацијама."
 
 #. name:Residency
 #: DB:series_type/description:12
 msgctxt "series_type"
 msgid "A series of related concerts by an artist in the same location."
-msgstr ""
+msgstr "Низ повезаних концерата уметника на истој локацији."
 
 #. name:Podcast
 #: DB:series_type/description:80
 msgctxt "series_type"
 msgid ""
 "A series of release groups containing episodes of the same podcast series."
-msgstr ""
+msgstr "Низ или групе издања које садрже епизоде исте серије подкаста."
 
 #. name:Release group award
 #: DB:series_type/description:47
 msgctxt "series_type"
 msgid "A series of release groups honoured by the same award."
-msgstr ""
+msgstr "Низ групе издања којима је додељена иста награда."
 
 #. name:Release group series
 #: DB:series_type/description:1
 msgctxt "series_type"
 msgid "A series of release groups."
-msgstr ""
+msgstr "Низ група издања."
 
 #. name:Release series
 #: DB:series_type/description:2
 msgctxt "series_type"
 msgid "A series of releases."
-msgstr ""
+msgstr "Низ издања."
 
 #. name:Series award
 #: DB:series_type/description:17
@@ -770,30 +940,32 @@ msgid ""
 "A series of series (such as podcasts or festivals) honoured by the same "
 "award."
 msgstr ""
+"Низ издања (као што су подкасти или фестивали) којима је додељена иста "
+"награда."
 
 #. name:Series series
 #: DB:series_type/description:16
 msgctxt "series_type"
 msgid "A series of series."
-msgstr ""
+msgstr "Низ серија."
 
 #. name:Work award
 #: DB:series_type/description:46
 msgctxt "series_type"
 msgid "A series of works honoured by the same award."
-msgstr ""
+msgstr "Низ дела којима је додељена иста награда."
 
 #. name:Catalogue
 #: DB:series_type/description:5
 msgctxt "series_type"
 msgid "A series of works which form a catalogue of classical compositions."
-msgstr ""
+msgstr "Низ дела који форимира каталог композиција класичне музике."
 
 #. name:Work series
 #: DB:series_type/description:4
 msgctxt "series_type"
 msgid "A series of works."
-msgstr ""
+msgstr "Низ дела."
 
 #. name:Club
 #: DB:place_type/description:42
@@ -802,6 +974,9 @@ msgid ""
 "A small venue (such as a jazz club, nightclub or pub) that hosts concerts "
 "and social events. May or may not have a dedicated stage or seating."
 msgstr ""
+"Мало место (као што је џез клуб, ноћни клуб или паб) у којем се одржавају "
+"концерти и друштвени догађаји. Може, али и не мора, да има наменску "
+"позорницу или места за седење."
 
 #. name:Song-cycle
 #: DB:work_type/description:15
@@ -811,6 +986,9 @@ msgid ""
 "single entity. In most cases, all of the songs are by the same composer, and "
 "often use words from the same poet or lyricist."
 msgstr ""
+"Циклус песам је група песама намењена за извођење редом, као јединствени "
+"ентитет. У већини случајева, све песме је компоновао исти композитор, и "
+"често користе стихове истог песника или текстописца."
 
 #. name:Song
 #: DB:work_type/description:17
@@ -821,6 +999,10 @@ msgid ""
 "form by far in folk and popular music, but also fairly common in a classical "
 "context (\"art songs\")."
 msgstr ""
+"Песма је, по свом пореклу (и у већини случајева), вокална композиција, са "
+"или без инструмената, која се изводи певањем. То је убедљиво најчешћи облик "
+"у фолк и популарној музици, али је такође прилично чест и у класичном "
+"контексту („уметничке песме“)."
 
 #. name:Soundtrack
 #: DB:work_type/description:22
@@ -829,6 +1011,8 @@ msgid ""
 "A soundtrack is the music that accompanies a film, TV program, videogame, or "
 "even book."
 msgstr ""
+"Музичка подлога је музика која прати филм,ТВ програм, видео игру, па чак и "
+"књигу."
 
 #. name:Soundtrack
 #: DB:release_group_secondary_type/description:2
@@ -839,6 +1023,10 @@ msgid ""
 "as soundtracks because the musical properties of the CDs are more "
 "interesting to MusicBrainz than their data properties."
 msgstr ""
+"Музичка подлога је музичка партитура која прати филм, ТВ серију, сценски "
+"шоу, видео игру, или неки други медијум. CD-и видео игре са аудио нумерама "
+"би требало да се класификују као музичка подлога јер су музичке особине CD-"
+"ова много интересантније за MusicBrainz од њихових особина података."
 
 #. name:Ensemble
 #: DB:instrument_type/description:6
@@ -847,6 +1035,8 @@ msgid ""
 "A standard grouping of instruments often played together, like a string "
 "quartet"
 msgstr ""
+"Стандардно груписање инструмената који се често свирају заједно, као што је "
+"гудачки квартет"
 
 #. name:Minimax CD
 #: DB:medium_format/description:165
@@ -855,6 +1045,9 @@ msgid ""
 "A standard size CD with the playing/data area of a 8cm CD; the remaining "
 "area is empty clear/translucent plastic, sometimes printed."
 msgstr ""
+"CD стандардне величине са површином под музиком/подацима као код 8-"
+"центиметарског CD-а; остатак површине је празна чиста/провидна пластика "
+"понекад одштампана."
 
 #. name:Minimax DVD
 #: DB:medium_format/description:167
@@ -863,6 +1056,9 @@ msgid ""
 "A standard size DVD with the playing/data area of a 8cm MiniDVD; the "
 "remaining area is empty clear/translucent plastic, sometimes printed."
 msgstr ""
+"DVD стандардне величине са корисном површином/подацима као код 8-"
+"центиметарског MiniDVD-а; остатак површине је празна чиста/провидна пластика "
+"понекад одштампана."
 
 #. name:Suite
 #: DB:work_type/description:6
@@ -872,6 +1068,9 @@ msgid ""
 "performed in a concert setting. They may be extracts from a ballet or opera, "
 "or entirely original movements."
 msgstr ""
+"Свита је уређени скуп инструменталних или оркестарских комада који се обично "
+"изводе у концертној поставци. Могу бити исечци из балета или опере, или у "
+"потпуности оригинални ставови."
 
 #. name:Symphonic poem
 #: DB:work_type/description:18
@@ -881,6 +1080,9 @@ msgid ""
 "single movement, that evokes a painting, a landscape, the content of a poem, "
 "a story or novel, or other non-musical source."
 msgstr ""
+"Симфонијска поема је комад програмске оркестарске музике, обично у једном "
+"ставу, која евоцира слику, предео, садежај поеме, причу или роман, или неки "
+"други немузички извор."
 
 #. name:Symphony
 #: DB:work_type/description:16
@@ -889,6 +1091,8 @@ msgid ""
 "A symphony is an extended composition, almost always scored for orchestra "
 "without soloists."
 msgstr ""
+"Симфонија је проширена композиција, скоро увек написана за оркестар без "
+"солиста."
 
 #. name:Festival stage
 #: DB:place_type/description:45
@@ -897,12 +1101,14 @@ msgid ""
 "A temporary outdoor stage erected for a music festival or other similar "
 "event."
 msgstr ""
+"Привремена бина на отвореном, подигнута за потребе музичког фестивала или "
+"неког сличног догађаја."
 
 #. name:Slim Jewel Case
 #: DB:release_packaging/description:2
 msgctxt "release_packaging"
 msgid "A thinner jewel case, commonly used for CD singles."
-msgstr ""
+msgstr "Танка пластична кутија која се обично користи за CD синглове."
 
 #. name:DataPlay
 #: DB:medium_format/description:128
@@ -912,6 +1118,9 @@ msgid ""
 "portable listening. It did not find commercial success, but a few albums "
 "were released in the format in the early 00s."
 msgstr ""
+"Веома мали оптички диск у заштитној кутији који је предвиђен за слушање у "
+"покрету. Није постигао комерцијални успех, мада је у раним двехиљадитим "
+"неколико албума објављено на формату."
 
 #. name:Betacam SP
 #: DB:medium_format/description:131
@@ -920,6 +1129,8 @@ msgid ""
 "A video format used in the 1980s and 90s for professional work, including "
 "television and video archival."
 msgstr ""
+"Видео формат коришћен у осамдесетим и деведесетим за професионална дела, "
+"укључујући телевизију и видео архивирање."
 
 #. name:Zarzuela
 #: DB:work_type/description:19
@@ -929,101 +1140,104 @@ msgid ""
 "and sung scenes, the latter incorporating operatic and popular song, as well "
 "as dance."
 msgstr ""
+"Зарзуела је шпанско лирско-драмско дело које има наизменичне говорне и "
+"певане сцене, при чему ове последње укључују оперске и популарне песме, као "
+"и игру."
 
 #: DB:work_attribute_type_allowed_value/value:26
 msgctxt "work_attribute_type_allowed_value"
 msgid "A-flat major"
-msgstr ""
+msgstr "As-дур"
 
 #: DB:work_attribute_type_allowed_value/value:27
 msgctxt "work_attribute_type_allowed_value"
 msgid "A-flat minor"
-msgstr ""
+msgstr "as-мол"
 
 #: DB:work_attribute_type_allowed_value/value:817
 msgctxt "work_attribute_type_allowed_value"
 msgid "A-sharp major"
-msgstr ""
+msgstr "Ais-дур"
 
 #: DB:work_attribute_type_allowed_value/value:30
 msgctxt "work_attribute_type_allowed_value"
 msgid "A-sharp minor"
-msgstr ""
+msgstr "ais-мол"
 
 #: DB:work_attribute_type/name:57
 msgctxt "work_attribute_type"
 msgid "AACIMH ID"
-msgstr ""
+msgstr "AACIMH ИД"
 
 #: DB:work_attribute_type/name:44
 msgctxt "work_attribute_type"
 msgid "ACAM ID"
-msgstr ""
+msgstr "ACAM ИД"
 
 #: DB:work_attribute_type/name:47
 msgctxt "work_attribute_type"
 msgid "ACDAM ID"
-msgstr ""
+msgstr "ACDAM ИД"
 
 #: DB:work_attribute_type/name:206
 msgctxt "work_attribute_type"
 msgid "ACUM ID"
-msgstr ""
+msgstr "ACUM ИД"
 
 #: DB:work_attribute_type/name:58
 msgctxt "work_attribute_type"
 msgid "AEI ID"
-msgstr ""
+msgstr "AEI ИД"
 
 #: DB:work_attribute_type/name:43
 msgctxt "work_attribute_type"
 msgid "AGADU ID"
-msgstr ""
+msgstr "AGADU ИД"
 
 #: DB:work_attribute_type/name:63
 msgctxt "work_attribute_type"
 msgid "AKKA/LAA ID"
-msgstr ""
+msgstr "AKKA/LAA ИД"
 
 #: DB:work_attribute_type/name:23
 msgctxt "work_attribute_type"
 msgid "AKM ID"
-msgstr ""
+msgstr "AKM ИД"
 
 #: DB:work_attribute_type/name:38
 msgctxt "work_attribute_type"
 msgid "AMRA ID"
-msgstr ""
+msgstr "AMRA ИД"
 
 #: DB:work_attribute_type/name:46
 msgctxt "work_attribute_type"
 msgid "APA ID"
-msgstr ""
+msgstr "APA ИД"
 
 #: DB:work_attribute_type/name:41
 msgctxt "work_attribute_type"
 msgid "APDAYC ID"
-msgstr ""
+msgstr "APDAYC ИД"
 
 #: DB:work_attribute_type/name:13
 msgctxt "work_attribute_type"
 msgid "APRA ID"
-msgstr ""
+msgstr "APRA ИД"
 
 #: DB:work_attribute_type/name:48
 msgctxt "work_attribute_type"
 msgid "ARTISJUS ID"
-msgstr ""
+msgstr "ARTISJUS ИД"
 
 #: DB:work_attribute_type/name:6
 msgctxt "work_attribute_type"
 msgid "ASCAP ID"
-msgstr ""
+msgstr "ASCAP ИД"
 
 #: DB:work_attribute_type/name:211
 msgctxt "work_attribute_type"
 msgid "AUTODIA ID"
-msgstr ""
+msgstr "AUTODIA ИД"
 
 #: DB:work_attribute_type_allowed_value/value:299
 msgctxt "work_attribute_type_allowed_value"
@@ -1073,7 +1287,7 @@ msgstr ""
 #: DB:medium_format/name:203
 msgctxt "medium_format"
 msgid "Acetate"
-msgstr ""
+msgstr "Ацетат"
 
 #: DB:work_attribute_type_allowed_value/value:848
 msgctxt "work_attribute_type_allowed_value"
@@ -1133,18 +1347,18 @@ msgstr ""
 #: DB:release_group_primary_type/name:1
 msgctxt "release_group_primary_type"
 msgid "Album"
-msgstr ""
+msgstr "Албум"
 
 #: DB:work_attribute_type/name:216
 msgctxt "work_attribute_type"
 msgid "AllTrack ID"
-msgstr ""
+msgstr "AllTrack ИД"
 
 #. name:Manual
 #: DB:series_ordering_type/description:2
 msgctxt "series_ordering_type"
 msgid "Allows for manually setting the position of each item in the series."
-msgstr ""
+msgstr "Омогућава ручно постављање позиције сваке ставке у серији."
 
 #: DB:work_attribute_type_allowed_value/value:854
 msgctxt "work_attribute_type_allowed_value"
@@ -1154,7 +1368,7 @@ msgstr ""
 #: DB:place_type/name:43
 msgctxt "place_type"
 msgid "Amphitheatre"
-msgstr ""
+msgstr "Амфитеатар"
 
 #: DB:work_attribute_type_allowed_value/value:855
 msgctxt "work_attribute_type_allowed_value"
@@ -1182,6 +1396,12 @@ msgid ""
 "EP is fairly difficult to define; usually it should only be assumed that a "
 "release is an EP if the artist defines it as such."
 msgstr ""
+"EP је такозвано „Extended Play“ (продужено трајање) издање које често у "
+"наслову садржи слова EP. У општем случају, EP ће бити краће ид издања пуне "
+"дужине (LP или „Long Play“ - дуго трајање) и нумере обично постоје само на "
+"EP, то јест, нумере не долазе са неког раније објављеног издања. EP је "
+"прилично тешко дефинисати; обично се може само претпоставити да је издање EP "
+"ако га уметник не дефинише на као такво."
 
 #. name:Album
 #: DB:release_group_primary_type/description:1
@@ -1191,6 +1411,10 @@ msgid ""
 "consists of previously unreleased material (unless this type is combined "
 "with secondary types which change that, such as \"Compilation\")."
 msgstr ""
+"Албум, вероватно боље дефинисан као „Long Play“ (LP) издање, се у општем "
+"случају састоји од материјала који раније није објављиван (осим у случају "
+"када се овај тип комбинује са секундарним типовима који то мењају, као што "
+"је „Компилација“)."
 
 #. name:Pseudo-Release
 #: DB:release_status/description:4
@@ -1200,6 +1424,9 @@ msgid ""
 "don't correspond to any real release and should be linked to the original "
 "release using the transl(iter)ation relationship."
 msgstr ""
+"Алтернативна верзија издања у којем су наслови измењени. Они не одговарају "
+"ниједном реалном издању, и требало би да се повежу са оригиналним издањем "
+"употребом релације трансл(итер)ације."
 
 #. name:Aria
 #: DB:work_type/description:1
@@ -1209,6 +1436,9 @@ msgid ""
 "accompaniment. They are most common inside operas, but also appear in "
 "cantatas, oratorios and even on their own (concert arias)."
 msgstr ""
+"Арија је самостални комад за један глас, обично са оркестарском пратњом. Оне "
+"су најчешће у операма, али се такође јављају и у кантатама, ораторијумима, "
+"па чак и самостално (концертне арије)."
 
 #. name:Audio drama
 #: DB:work_type/description:25
@@ -1217,6 +1447,8 @@ msgid ""
 "An audio drama is a dramatized, purely acoustic performance, broadcast on "
 "radio or published on an audio medium (tape, CD, etc.)."
 msgstr ""
+"Радио драма је драматизовано, чисто акустично извођење, које се емитује на "
+"радију или се објављује на аудио медијуму (трака, CD итд.)."
 
 #. name:Audio drama
 #: DB:release_group_secondary_type/description:11
@@ -1226,12 +1458,15 @@ msgid ""
 "always, meant for radio). Unlike audiobooks, it usually has multiple "
 "performers rather than a main narrator."
 msgstr ""
+"Аудио драма је чисто звучно извођење представе (често, мада не и увек, "
+"намењена радију). За разлику од аудио књига, уместо главног наратора, обично "
+"има више извођача."
 
 #. name:Audiobook
 #: DB:release_group_secondary_type/description:5
 msgctxt "release_group_secondary_type"
 msgid "An audiobook is a book read by a narrator without music."
-msgstr ""
+msgstr "Аудио књига је књига коју наратор чита без пратеће музике."
 
 #. name:Award ceremony
 #: DB:event_type/description:7
@@ -1241,6 +1476,9 @@ msgid ""
 "but often includes musical performances in between the awarding of said "
 "prizes, especially for musical awards."
 msgstr ""
+"Церемонија доделе награде је догађај који се фокусира на доделу награда, али "
+"често садржи и музичка извођења у паузама између додељивања тих награда, "
+"посебно у случају музичких награда."
 
 #. name:Broadcast
 #: DB:release_group_primary_type/description:12
@@ -1249,6 +1487,8 @@ msgid ""
 "An episodic release that was originally broadcast via radio, television, or "
 "the Internet, including podcasts."
 msgstr ""
+"Епизодно издање које оригинално емитовано на радију, телевизији или "
+"интернету, укључујући и подкасте."
 
 #. name:Competition
 #: DB:event_type/description:40
@@ -1258,6 +1498,9 @@ msgid ""
 "(as opposed to an award ceremony where awards are presented for previously "
 "released or performed music)."
 msgstr ""
+"Догађај у којем учесници изводе уживо, па се затим бира победник (за разлику "
+"од церемоније доделе награда, у којима се награде додељују за претходно "
+"објављену или извођену музику)."
 
 #. name:Festival
 #: DB:event_type/description:2
@@ -1266,6 +1509,8 @@ msgid ""
 "An event where a number of different acts perform across the course of the "
 "day. Larger festivals may be spread across multiple days."
 msgstr ""
+"Догађај у којем већи број различитих извођача изводи током дана. Већи "
+"фестивали могу да трају и неколико дана."
 
 #. name:Merchandise
 #: DB:event_art_archive.art_type/description:7
@@ -1276,6 +1521,10 @@ msgid ""
 "more than one art type applies (for example, if a poster is sold as "
 "merchandise) use “merchandise” alongside any other appropriate types."
 msgstr ""
+"Слика било какве робе везане за догађај која се продаје (или дели бесплатно) "
+"у циљу промоције догађаја, или током његовог трајања, као што су маје, "
+"качкети, налепнице итд. Ако постоји више од једне врсте (на пример, ако се "
+"као роба продаје постер), употребите „роба“ уз било које пригодне типове."
 
 #. name:Schedule
 #: DB:event_art_archive.art_type/description:5
@@ -1285,6 +1534,9 @@ msgid ""
 "event. Can be a standalone image, but also a poster, a banner or a page from "
 "a program (in which case all applicable types should be set)."
 msgstr ""
+"Слика која обично приказује редослед и време за извођења на догађају. Може "
+"да буде самостална слика, али такође и постер, банер, или страница из "
+"програма (у ком случају би требало да се поставе сви примењиви типови)."
 
 #. name:Concert
 #: DB:event_type/description:1
@@ -1293,6 +1545,8 @@ msgid ""
 "An individual concert by a single artist or collaboration, often with "
 "supporting artists who perform before the main act."
 msgstr ""
+"Појединачни концерт једног уметника или сарадње, често са подржавајућим "
+"уметницима који изводе пре главног догађаја."
 
 #. name:Concert hall / Theatre
 #: DB:place_type/description:44
@@ -1301,6 +1555,8 @@ msgid ""
 "An indoor performance facility with fixed seating, whether for music "
 "(usually, but not always, classical music) or theatre."
 msgstr ""
+"Затворени простор за извођење са фиксним местима за седење, било музике "
+"(обично, мада не и увек, класичне музике) или позоришних представа."
 
 #. name:Map
 #: DB:event_art_archive.art_type/description:8
@@ -1310,12 +1566,15 @@ msgid ""
 "created for the event, for example showing the recommended ways to access "
 "the venue, or the location of specific stages and stands inside of it."
 msgstr ""
+"Интерни план места догађаја, или спољна мапа приступа који се креирају "
+"посебно за догађај, на пример, за приказивање препоручених путева за приступ "
+"месту одржавања, или локације одређених бина и трибина у њој."
 
 #. name:Interview
 #: DB:release_group_secondary_type/description:4
 msgctxt "release_group_secondary_type"
 msgid "An interview release contains an interview, generally with an artist."
-msgstr ""
+msgstr "Издање интервјуа садржи интервју, у општем случају са уметником."
 
 #. name:Withdrawn
 #: DB:release_status/description:5
@@ -1327,12 +1586,16 @@ msgid ""
 "releases that have reached the end of their “natural” life cycle, such as "
 "being sold out and out of print."
 msgstr ""
+"Званично издање које је уметник и/или његова издавачка кућа активно повукао "
+"из промета након издавања, или да би га заменио новом верзијом, или да га у "
+"потпуности угаси. Ово не укључује издања која су достигла крај свој „"
+"природног“ животног циклуса, када су распродата и више се не штампају."
 
 #. name:Metal Tin
 #: DB:release_packaging/description:54
 msgctxt "release_packaging"
 msgid "An often decorated metal tin containing one or more CDs."
-msgstr ""
+msgstr "Метална, често украшена кутија која садржи један или више CD-ова."
 
 #. name:Opera
 #: DB:work_type/description:10
@@ -1342,6 +1605,9 @@ msgid ""
 "orchestra/ensemble. In true operas all dialog is sung, through arias and "
 "recitatives, but some styles of opera include spoken dialogue."
 msgstr ""
+"Опера је драматуршко дело (текст + музичка партитура) за певаче и оркестар/"
+"ансамбл. У правим операма се сви дијалози певају, у аријама и речитативима, "
+"мада неке врсте опера имају и изговаране дијалоге."
 
 #. name:Oratorio
 #: DB:work_type/description:11
@@ -1352,6 +1618,9 @@ msgid ""
 "usually not performed theatrically (it lacks costumes, props and strong "
 "character interaction)."
 msgstr ""
+"Ораторијум је велика (обично сакрална) музичка композиција која укључује "
+"оркестар, хор, и солисте. Мада има ликове и заплет, обично се не изводи "
+"сценски (недостају јој костими, реквизити и јака интеракција међу ликовима)."
 
 #. name:Broadcaster
 #: DB:label_type/description:12
@@ -1360,6 +1629,8 @@ msgid ""
 "An organization that mostly concentrates on broadcasting audio or video "
 "content, be it on television, radio or the internet."
 msgstr ""
+"Организација која се углавном фокусира на емитовање аудио или видео "
+"садржаја, било на телевизији, радију или на интернету."
 
 #. name:Creative Agency
 #: DB:label_type/description:11
@@ -1368,12 +1639,14 @@ msgid ""
 "An organization that provides creative direction for visual elements of "
 "releases (such as illustrations, design and other artwork)."
 msgstr ""
+"Организација која обезбеђује креативну режију визуелних елемената издања "
+"(као што су илустрације, дизајн и остала уметничка дела)."
 
 #. name:Rights Society
 #: DB:label_type/description:8
 msgctxt "label_type"
 msgid "An organization which collects royalties on behalf of artists."
-msgstr ""
+msgstr "Организација која у име уметника приикупља накнаде за ауторска права."
 
 #. name:Overture
 #: DB:work_type/description:12
@@ -1383,6 +1656,9 @@ msgid ""
 "Independent (\"concert\") overtures also exist, which are generally "
 "programmatic works shorter than a symphonic poem."
 msgstr ""
+"Увертира је, у општем случају, инструментални увод у оперу. Такође постоје и "
+"независне („концертне“) увертире, које су обично програмска дела краћа од "
+"симфонијске поеме."
 
 #. name:Bootleg
 #: DB:release_status/description:3
@@ -1392,6 +1668,8 @@ msgid ""
 "or the record company. This includes unofficial live recordings and pirated "
 "releases."
 msgstr ""
+"Незванично/андерграунд издање које уметник и/или издавачка кућа нису "
+"одобрили. Ово укључује и незаничне снимке уживо, као и пиратизована издања."
 
 #. name:Étude
 #: DB:work_type/description:20
@@ -1401,6 +1679,9 @@ msgid ""
 "considerable difficulty, usually designed to provide practice material for "
 "perfecting a particular technical skill."
 msgstr ""
+"Етида је инструментална музичка композиција, најчешће прилично компликована, "
+"обично направљена као материјал за вежбање којим се усавршава одређена "
+"техничка способност."
 
 #: DB:work_attribute_type_allowed_value/value:310
 msgctxt "work_attribute_type_allowed_value"
@@ -1414,6 +1695,8 @@ msgid ""
 "Any release officially sanctioned by the artist and/or their record company. "
 "Most releases will fit into this category."
 msgstr ""
+"Било које издање које је уметник и/или издавачка кућа званично одобила. "
+"Већина издања ће бити у овој категорији."
 
 #. name:Other
 #: DB:release_group_primary_type/description:11
@@ -1422,6 +1705,8 @@ msgid ""
 "Any release that does not fit or can't decisively be placed in any of the "
 "other categories."
 msgstr ""
+"Било које издање које не одговара или не може са сигурнушћу да се стави у "
+"било коју од осталих категорија."
 
 #: DB:work_attribute_type_allowed_value/value:311
 msgctxt "work_attribute_type_allowed_value"
@@ -1476,37 +1761,37 @@ msgstr ""
 #: DB:editor_collection_type/name:7
 msgctxt "collection_type"
 msgid "Area collection"
-msgstr ""
+msgstr "Колекција области"
 
 #: DB:area_alias_type/name:1
 msgctxt "alias_type"
 msgid "Area name"
-msgstr ""
+msgstr "Назив области"
 
 #: DB:work_type/name:1
 msgctxt "work_type"
 msgid "Aria"
-msgstr ""
+msgstr "Арија"
 
 #: DB:series_type/name:14
 msgctxt "series_type"
 msgid "Artist award"
-msgstr ""
+msgstr "Награда за уметника"
 
 #: DB:editor_collection_type/name:8
 msgctxt "collection_type"
 msgid "Artist collection"
-msgstr ""
+msgstr "Колекција уметника"
 
 #: DB:artist_alias_type/name:1
 msgctxt "alias_type"
 msgid "Artist name"
-msgstr ""
+msgstr "Име уметника"
 
 #: DB:series_type/name:13
 msgctxt "series_type"
 msgid "Artist series"
-msgstr ""
+msgstr "Серија уметника"
 
 #: DB:work_attribute_type_allowed_value/value:693
 msgctxt "work_attribute_type_allowed_value"
@@ -1526,37 +1811,37 @@ msgstr ""
 #: DB:editor_collection_type/name:5
 msgctxt "collection_type"
 msgid "Attending"
-msgstr ""
+msgstr "Присуствовање"
 
 #: DB:release_group_secondary_type/name:11
 msgctxt "release_group_secondary_type"
 msgid "Audio drama"
-msgstr ""
+msgstr "Аудио драма"
 
 #: DB:work_type/name:25
 msgctxt "work_type"
 msgid "Audio drama"
-msgstr ""
+msgstr "Аудио драма"
 
 #: DB:release_group_secondary_type/name:5
 msgctxt "release_group_secondary_type"
 msgid "Audiobook"
-msgstr ""
+msgstr "Аудио књига"
 
 #: DB:series_ordering_type/name:1
 msgctxt "series_ordering_type"
 msgid "Automatic"
-msgstr ""
+msgstr "Аутоматски"
 
 #: DB:event_type/name:7
 msgctxt "event_type"
 msgid "Award ceremony"
-msgstr ""
+msgstr "Церемонија доделе признања"
 
 #: DB:series_type/name:15
 msgctxt "series_type"
 msgid "Award ceremony"
-msgstr ""
+msgstr "Церемонија доделе признања"
 
 #: DB:work_attribute_type_allowed_value/value:694
 msgctxt "work_attribute_type_allowed_value"
@@ -1656,72 +1941,72 @@ msgstr ""
 #: DB:work_attribute_type_allowed_value/value:795
 msgctxt "work_attribute_type_allowed_value"
 msgid "B Dorian"
-msgstr ""
+msgstr "H-дорски"
 
 #: DB:work_attribute_type_allowed_value/value:1071
 msgctxt "work_attribute_type_allowed_value"
 msgid "B Locrian"
-msgstr ""
+msgstr "H-локријски"
 
 #: DB:work_attribute_type_allowed_value/value:1064
 msgctxt "work_attribute_type_allowed_value"
 msgid "B Lydian"
-msgstr ""
+msgstr "H-лидијски"
 
 #: DB:work_attribute_type_allowed_value/value:807
 msgctxt "work_attribute_type_allowed_value"
 msgid "B Mixolydian"
-msgstr ""
+msgstr "H-миксолидијски"
 
 #: DB:work_attribute_type_allowed_value/value:1057
 msgctxt "work_attribute_type_allowed_value"
 msgid "B Phrygian"
-msgstr ""
+msgstr "H-фригијски"
 
 #: DB:work_attribute_type_allowed_value/value:33
 msgctxt "work_attribute_type_allowed_value"
 msgid "B major"
-msgstr ""
+msgstr "H-дур"
 
 #: DB:work_attribute_type_allowed_value/value:34
 msgctxt "work_attribute_type_allowed_value"
 msgid "B minor"
-msgstr ""
+msgstr "h-мол"
 
 #: DB:work_attribute_type_allowed_value/value:31
 msgctxt "work_attribute_type_allowed_value"
 msgid "B-flat major"
-msgstr ""
+msgstr "B-дур"
 
 #: DB:work_attribute_type_allowed_value/value:32
 msgctxt "work_attribute_type_allowed_value"
 msgid "B-flat minor"
-msgstr ""
+msgstr "b-мол"
 
 #: DB:work_attribute_type_allowed_value/value:818
 msgctxt "work_attribute_type_allowed_value"
 msgid "B-sharp major"
-msgstr ""
+msgstr "His-дур"
 
 #: DB:work_attribute_type_allowed_value/value:819
 msgctxt "work_attribute_type_allowed_value"
 msgid "B-sharp minor"
-msgstr ""
+msgstr "his-мол"
 
 #: DB:work_attribute_type/name:7
 msgctxt "work_attribute_type"
 msgid "BMI ID"
-msgstr ""
+msgstr "BMI ИД"
 
 #: DB:work_attribute_type/name:26
 msgctxt "work_attribute_type"
 msgid "BUMA/STEMRA ID"
-msgstr ""
+msgstr "BUMA/STEMRA ИД"
 
 #: DB:cover_art_archive.art_type/name:2
 msgctxt "cover_art_type"
 msgid "Back"
-msgstr ""
+msgstr "Задњи"
 
 #: DB:work_attribute_type_allowed_value/value:323
 msgctxt "work_attribute_type_allowed_value"
@@ -1756,12 +2041,12 @@ msgstr ""
 #: DB:work_type/name:2
 msgctxt "work_type"
 msgid "Ballet"
-msgstr ""
+msgstr "Балет"
 
 #: DB:event_art_archive.art_type/name:4
 msgctxt "event_art_type"
 msgid "Banner"
-msgstr ""
+msgstr "Натпис"
 
 #: DB:work_attribute_type_allowed_value/value:866
 msgctxt "work_attribute_type_allowed_value"
@@ -1796,7 +2081,7 @@ msgstr ""
 #: DB:work_type/name:26
 msgctxt "work_type"
 msgid "Beijing opera"
-msgstr ""
+msgstr "Пекиншка опера"
 
 #. name:Beijing opera
 #: DB:work_type/description:26
@@ -1805,6 +2090,8 @@ msgid ""
 "Beijing opera is a form of traditional Chinese theatre which combines music, "
 "vocal performance, mime, dance, and acrobatics."
 msgstr ""
+"Пекиншка опера је форма традиционалног кинеског позоришта која комбинује "
+"музику, вокално извођење, пантомиму, игру и акробатику."
 
 #: DB:work_attribute_type_allowed_value/value:697
 msgctxt "work_attribute_type_allowed_value"
@@ -1869,12 +2156,12 @@ msgstr ""
 #: DB:medium_format/name:131
 msgctxt "medium_format"
 msgid "Betacam SP"
-msgstr ""
+msgstr "Betacam SP"
 
 #: DB:medium_format/name:24
 msgctxt "medium_format"
 msgid "Betamax"
-msgstr ""
+msgstr "Betamax"
 
 #: DB:work_attribute_type_allowed_value/value:329
 msgctxt "work_attribute_type_allowed_value"
@@ -2020,47 +2307,47 @@ msgstr ""
 #: DB:medium_format/name:20
 msgctxt "medium_format"
 msgid "Blu-ray"
-msgstr ""
+msgstr "Blu-ray"
 
 #: DB:medium_format/name:79
 msgctxt "medium_format"
 msgid "Blu-ray-R"
-msgstr ""
+msgstr "Blu-ray-R"
 
 #: DB:medium_format/name:35
 msgctxt "medium_format"
 msgid "Blu-spec CD"
-msgstr ""
+msgstr "Blu-spec CD"
 
 #: DB:release_packaging/name:9
 msgctxt "release_packaging"
 msgid "Book"
-msgstr ""
+msgstr "Књига"
 
 #: DB:cover_art_archive.art_type/name:3
 msgctxt "cover_art_type"
 msgid "Booklet"
-msgstr ""
+msgstr "Књижица"
 
 #: DB:release_status/name:3
 msgctxt "release_status"
 msgid "Bootleg"
-msgstr ""
+msgstr "Пиратско"
 
 #: DB:label_type/name:5
 msgctxt "label_type"
 msgid "Bootleg Production"
-msgstr ""
+msgstr "Пиратска продукција"
 
 #: DB:cover_art_archive.art_type/name:49
 msgctxt "cover_art_type"
 msgid "Bottom"
-msgstr ""
+msgstr "Доњи"
 
 #: DB:release_packaging/name:19
 msgctxt "release_packaging"
 msgid "Box"
-msgstr ""
+msgstr "Кутија"
 
 #: DB:work_attribute_type_allowed_value/value:607
 msgctxt "work_attribute_type_allowed_value"
@@ -2070,17 +2357,17 @@ msgstr ""
 #: DB:instrument_alias_type/name:3
 msgctxt "alias_type"
 msgid "Brand name"
-msgstr ""
+msgstr "Име бренда"
 
 #: DB:release_group_primary_type/name:12
 msgctxt "release_group_primary_type"
 msgid "Broadcast"
-msgstr ""
+msgstr "Емитовање"
 
 #: DB:label_type/name:12
 msgctxt "label_type"
 msgid "Broadcaster"
-msgstr ""
+msgstr "Емитер"
 
 #: DB:work_attribute_type_allowed_value/value:885
 msgctxt "work_attribute_type_allowed_value"
@@ -2146,112 +2433,112 @@ msgstr ""
 #: DB:work_attribute_type_allowed_value/value:789
 msgctxt "work_attribute_type_allowed_value"
 msgid "C Dorian"
-msgstr ""
+msgstr "C-дорски"
 
 #: DB:work_attribute_type_allowed_value/value:1065
 msgctxt "work_attribute_type_allowed_value"
 msgid "C Locrian"
-msgstr ""
+msgstr "C-локријски"
 
 #: DB:work_attribute_type_allowed_value/value:1058
 msgctxt "work_attribute_type_allowed_value"
 msgid "C Lydian"
-msgstr ""
+msgstr "C-лидијски"
 
 #: DB:work_attribute_type_allowed_value/value:801
 msgctxt "work_attribute_type_allowed_value"
 msgid "C Mixolydian"
-msgstr ""
+msgstr "C-миксолидијски"
 
 #: DB:work_attribute_type_allowed_value/value:1051
 msgctxt "work_attribute_type_allowed_value"
 msgid "C Phrygian"
-msgstr ""
+msgstr "C-фригијски"
 
 #: DB:work_attribute_type_allowed_value/value:2
 msgctxt "work_attribute_type_allowed_value"
 msgid "C major"
-msgstr ""
+msgstr "C-дур"
 
 #: DB:work_attribute_type_allowed_value/value:3
 msgctxt "work_attribute_type_allowed_value"
 msgid "C minor"
-msgstr ""
+msgstr "c-мол"
 
 #: DB:work_attribute_type_allowed_value/value:1
 msgctxt "work_attribute_type_allowed_value"
 msgid "C-flat major"
-msgstr ""
+msgstr "Ces-дур"
 
 #: DB:work_attribute_type_allowed_value/value:812
 msgctxt "work_attribute_type_allowed_value"
 msgid "C-flat minor"
-msgstr ""
+msgstr "ces-мол"
 
 #: DB:work_attribute_type_allowed_value/value:4
 msgctxt "work_attribute_type_allowed_value"
 msgid "C-sharp major"
-msgstr ""
+msgstr "Cis-дур"
 
 #: DB:work_attribute_type_allowed_value/value:5
 msgctxt "work_attribute_type_allowed_value"
 msgid "C-sharp minor"
-msgstr ""
+msgstr "cis-мол"
 
 #: DB:work_attribute_type/name:19
 msgctxt "work_attribute_type"
 msgid "CASH ID"
-msgstr ""
+msgstr "CASH ИД"
 
 #: DB:work_attribute_type/name:22
 msgctxt "work_attribute_type"
 msgid "CCLI ID"
-msgstr ""
+msgstr "CCLI ИД"
 
 #: DB:medium_format/name:1
 msgctxt "medium_format"
 msgid "CD"
-msgstr ""
+msgstr "CD"
 
 #: DB:medium_format/name:39
 msgctxt "medium_format"
 msgid "CD+G"
-msgstr ""
+msgstr "CD+G"
 
 #: DB:medium_format/name:33
 msgctxt "medium_format"
 msgid "CD-R"
-msgstr ""
+msgstr "CD-R"
 
 #: DB:medium_format/name:209
 msgctxt "medium_format"
 msgid "CD-i"
-msgstr ""
+msgstr "CD-i"
 
 #: DB:medium_format/name:41
 msgctxt "medium_format"
 msgid "CDV"
-msgstr ""
+msgstr "CDV"
 
 #: DB:medium_format/name:60
 msgctxt "medium_format"
 msgid "CED"
-msgstr ""
+msgstr "CED"
 
 #: DB:work_attribute_type/name:45
 msgctxt "work_attribute_type"
 msgid "COMPASS ID"
-msgstr ""
+msgstr "COMPASS ИД"
 
 #: DB:work_attribute_type/name:73
 msgctxt "work_attribute_type"
 msgid "COSCAP ID"
-msgstr ""
+msgstr "COSCAP ИД"
 
 #: DB:work_attribute_type/name:65
 msgctxt "work_attribute_type"
 msgid "COTT ID"
-msgstr ""
+msgstr "COTT ИД"
 
 #: DB:work_attribute_type_allowed_value/value:63
 msgctxt "work_attribute_type_allowed_value"
@@ -2271,7 +2558,7 @@ msgstr ""
 #: DB:release_status/name:6
 msgctxt "release_status"
 msgid "Cancelled"
-msgstr ""
+msgstr "Отказано"
 
 #: DB:work_attribute_type_allowed_value/value:64
 msgctxt "work_attribute_type_allowed_value"
@@ -2297,17 +2584,17 @@ msgstr ""
 #: DB:work_type/name:3
 msgctxt "work_type"
 msgid "Cantata"
-msgstr ""
+msgstr "Кантата"
 
 #: DB:release_packaging/name:4
 msgctxt "release_packaging"
 msgid "Cardboard/Paper Sleeve"
-msgstr ""
+msgstr "Картонски/папирни омотач"
 
 #: DB:medium_format/name:9
 msgctxt "medium_format"
 msgid "Cartridge"
-msgstr ""
+msgstr "Кертриџ"
 
 #: DB:work_attribute_type_allowed_value/value:66
 msgctxt "work_attribute_type_allowed_value"
@@ -2317,17 +2604,17 @@ msgstr ""
 #: DB:medium_format/name:8
 msgctxt "medium_format"
 msgid "Cassette"
-msgstr ""
+msgstr "Касета"
 
 #: DB:release_packaging/name:8
 msgctxt "release_packaging"
 msgid "Cassette Case"
-msgstr ""
+msgstr "Кутија касете"
 
 #: DB:series_type/name:5
 msgctxt "series_type"
 msgid "Catalogue"
-msgstr ""
+msgstr "Каталог"
 
 #: DB:work_attribute_type_allowed_value/value:291
 msgctxt "work_attribute_type_allowed_value"
@@ -2352,12 +2639,12 @@ msgstr ""
 #: DB:artist_type/name:4
 msgctxt "artist_type"
 msgid "Character"
-msgstr ""
+msgstr "Лик"
 
 #: DB:artist_type/name:6
 msgctxt "artist_type"
 msgid "Choir"
-msgstr ""
+msgstr "Хор"
 
 #: DB:work_attribute_type_allowed_value/value:892
 msgctxt "work_attribute_type_allowed_value"
@@ -2382,58 +2669,59 @@ msgstr ""
 #: DB:area_type/name:3
 msgctxt "area_type"
 msgid "City"
-msgstr ""
+msgstr "Град"
 
 #. name:City
 #: DB:area_type/description:3
 msgctxt "area_type"
 msgid "City is used for settlements of any size, including towns and villages."
 msgstr ""
+"Град се користи за насеља било које величине, укључујући градове и села."
 
 #: DB:release_packaging/name:56
 msgctxt "release_packaging"
 msgid "Clamshell Case"
-msgstr ""
+msgstr "Преклопна пластична кутија"
 
 #: DB:place_type/name:42
 msgctxt "place_type"
 msgid "Club"
-msgstr ""
+msgstr "Клуб"
 
 #: DB:event_type/name:40
 msgctxt "event_type"
 msgid "Competition"
-msgstr ""
+msgstr "Такмичење"
 
 #: DB:release_group_secondary_type/name:1
 msgctxt "release_group_secondary_type"
 msgid "Compilation"
-msgstr ""
+msgstr "Компилација"
 
 #: DB:event_type/name:1
 msgctxt "event_type"
 msgid "Concert"
-msgstr ""
+msgstr "Концерт"
 
 #: DB:place_type/name:44
 msgctxt "place_type"
 msgid "Concert hall / Theatre"
-msgstr ""
+msgstr "Концертна дворана / Позориште"
 
 #: DB:work_type/name:4
 msgctxt "work_type"
 msgid "Concerto"
-msgstr ""
+msgstr "Кончерто"
 
 #: DB:event_type/name:4
 msgctxt "event_type"
 msgid "Convention/Expo"
-msgstr ""
+msgstr "Конвенција/Изложба"
 
 #: DB:medium_format/name:61
 msgctxt "medium_format"
 msgid "Copy Control CD"
-msgstr ""
+msgstr "Copy Control CD"
 
 #. name:Copy Control CD
 #: DB:medium_format/description:61
@@ -2444,6 +2732,11 @@ msgid ""
 "ripped. There are a number of software variants: the most well-known are "
 "Macrovision's Cactus Data Shield (CDS) and SunnComm's MediaMax."
 msgstr ""
+"Copy Control CD (CCCD) је кровни термин за CD-ове објављене оквирно између "
+"2001-2006 који садрже софтвер који је containing software that is тобоже "
+"дизајниран да спречи риповање CD-а. Постоји већи број варијанти: "
+"најпознатије су Cactus Data Shield (CDS) компаније Macrovision и MediaMax "
+"компаније SunnComm."
 
 #: DB:area_type/name:1
 msgctxt "area_type"
@@ -2457,11 +2750,13 @@ msgid ""
 "Country is used for areas included (or previously included) in ISO 3166-1, "
 "e.g. United States."
 msgstr ""
+"Земља се користи за области које се налазе (или су се раније налазиле) у ISO "
+"3166-1 стандарду, нпр. Србија."
 
 #: DB:area_type/name:7
 msgctxt "area_type"
 msgid "County"
-msgstr ""
+msgstr "Округ"
 
 #. name:County
 #: DB:area_type/description:7
@@ -2472,6 +2767,9 @@ msgid ""
 "counties in the USA. These are not considered when displaying the parent "
 "areas for a given area."
 msgstr ""
+"Округ се користи за мање административне поделе земље које нису главне "
+"границе, али нису ни општине, нпр. окрузи у САД. Оне се не узимају у обзир "
+"када се приказују родитељске области неке дате области."
 
 #: DB:label_type/name:11
 msgctxt "label_type"
@@ -2547,32 +2845,32 @@ msgstr ""
 #: DB:work_attribute_type_allowed_value/value:8
 msgctxt "work_attribute_type_allowed_value"
 msgid "D major"
-msgstr ""
+msgstr "D-дур"
 
 #: DB:work_attribute_type_allowed_value/value:9
 msgctxt "work_attribute_type_allowed_value"
 msgid "D minor"
-msgstr ""
+msgstr "d-мол"
 
 #: DB:work_attribute_type_allowed_value/value:6
 msgctxt "work_attribute_type_allowed_value"
 msgid "D-flat major"
-msgstr ""
+msgstr "Des-дур"
 
 #: DB:work_attribute_type_allowed_value/value:7
 msgctxt "work_attribute_type_allowed_value"
 msgid "D-flat minor"
-msgstr ""
+msgstr "des-мол"
 
 #: DB:work_attribute_type_allowed_value/value:813
 msgctxt "work_attribute_type_allowed_value"
 msgid "D-sharp major"
-msgstr ""
+msgstr "Dis-дур"
 
 #: DB:work_attribute_type_allowed_value/value:10
 msgctxt "work_attribute_type_allowed_value"
 msgid "D-sharp minor"
-msgstr ""
+msgstr "dis-мол"
 
 #: DB:medium_format/name:11
 msgctxt "medium_format"
@@ -2813,22 +3111,22 @@ msgstr ""
 #: DB:release_packaging/name:17
 msgctxt "release_packaging"
 msgid "Digibook"
-msgstr ""
+msgstr "Дигибук"
 
 #: DB:release_packaging/name:89
 msgctxt "release_packaging"
 msgid "Digifile"
-msgstr ""
+msgstr "Дигифајл"
 
 #: DB:release_packaging/name:3
 msgctxt "release_packaging"
 msgid "Digipak"
-msgstr ""
+msgstr "Дигипак"
 
 #: DB:medium_format/name:12
 msgctxt "medium_format"
 msgid "Digital Media"
-msgstr ""
+msgstr "Дигитални медијум"
 
 #: DB:work_attribute_type_allowed_value/value:345
 msgctxt "work_attribute_type_allowed_value"
@@ -2878,23 +3176,23 @@ msgstr ""
 #: DB:release_packaging/name:13
 msgctxt "release_packaging"
 msgid "Discbox Slider"
-msgstr ""
+msgstr "Картонска кутија на извлачење"
 
 #: DB:label_type/name:1
 msgctxt "label_type"
 msgid "Distributor"
-msgstr ""
+msgstr "Дистрибутер"
 
 #: DB:area_type/name:5
 msgctxt "area_type"
 msgid "District"
-msgstr ""
+msgstr "Дистрикт"
 
 #. name:District
 #: DB:area_type/description:5
 msgctxt "area_type"
 msgid "District is used for a division of a large city, e.g. Queens."
-msgstr ""
+msgstr "Дистрикт се користи за поделу великог града, нпр. Квинс."
 
 #: DB:work_attribute_type_allowed_value/value:611
 msgctxt "work_attribute_type_allowed_value"
@@ -2909,32 +3207,32 @@ msgstr ""
 #: DB:medium_format/name:46
 msgctxt "medium_format"
 msgid "Download Card"
-msgstr ""
+msgstr "Картица за преузимање"
 
 #: DB:medium_format/name:4
 msgctxt "medium_format"
 msgid "DualDisc"
-msgstr ""
+msgstr "DualDisc"
 
 #: DB:medium_format/name:67
 msgctxt "medium_format"
 msgid "DualDisc (CD side)"
-msgstr ""
+msgstr "DualDisc (CD страна)"
 
 #: DB:medium_format/name:130
 msgctxt "medium_format"
 msgid "DualDisc (DVD side)"
-msgstr ""
+msgstr "DualDisc (DVD страна)"
 
 #: DB:medium_format/name:65
 msgctxt "medium_format"
 msgid "DualDisc (DVD-Audio side)"
-msgstr ""
+msgstr "DualDisc (DVD-Audio страна)"
 
 #: DB:medium_format/name:66
 msgctxt "medium_format"
 msgid "DualDisc (DVD-Video side)"
-msgstr ""
+msgstr "DualDisc (DVD-Video страна)"
 
 #: DB:work_attribute_type_allowed_value/value:612
 msgctxt "work_attribute_type_allowed_value"
@@ -3065,92 +3363,92 @@ msgstr ""
 #: DB:work_attribute_type_allowed_value/value:791
 msgctxt "work_attribute_type_allowed_value"
 msgid "E Dorian"
-msgstr ""
+msgstr "E-дорски"
 
 #: DB:work_attribute_type_allowed_value/value:1067
 msgctxt "work_attribute_type_allowed_value"
 msgid "E Locrian"
-msgstr ""
+msgstr "E-локријски"
 
 #: DB:work_attribute_type_allowed_value/value:1060
 msgctxt "work_attribute_type_allowed_value"
 msgid "E Lydian"
-msgstr ""
+msgstr "E-лидијски"
 
 #: DB:work_attribute_type_allowed_value/value:803
 msgctxt "work_attribute_type_allowed_value"
 msgid "E Mixolydian"
-msgstr ""
+msgstr "E-миксолидијски"
 
 #: DB:work_attribute_type_allowed_value/value:1053
 msgctxt "work_attribute_type_allowed_value"
 msgid "E Phrygian"
-msgstr ""
+msgstr "E-фригијски"
 
 #: DB:work_attribute_type_allowed_value/value:13
 msgctxt "work_attribute_type_allowed_value"
 msgid "E major"
-msgstr ""
+msgstr "E-дур"
 
 #: DB:work_attribute_type_allowed_value/value:14
 msgctxt "work_attribute_type_allowed_value"
 msgid "E minor"
-msgstr ""
+msgstr "e-мол"
 
 #: DB:work_attribute_type_allowed_value/value:11
 msgctxt "work_attribute_type_allowed_value"
 msgid "E-flat major"
-msgstr ""
+msgstr "Es-дур"
 
 #: DB:work_attribute_type_allowed_value/value:12
 msgctxt "work_attribute_type_allowed_value"
 msgid "E-flat minor"
-msgstr ""
+msgstr "es-мол"
 
 #: DB:work_attribute_type_allowed_value/value:814
 msgctxt "work_attribute_type_allowed_value"
 msgid "E-sharp major"
-msgstr ""
+msgstr "Eis-дур"
 
 #: DB:work_attribute_type_allowed_value/value:15
 msgctxt "work_attribute_type_allowed_value"
 msgid "E-sharp minor"
-msgstr ""
+msgstr "eis-мол"
 
 #: DB:work_attribute_type/name:215
 msgctxt "work_attribute_type"
 msgid "EAÜ ID"
-msgstr ""
+msgstr "EAÜ ИД"
 
 #: DB:work_attribute_type/name:37
 msgctxt "work_attribute_type"
 msgid "ECAD ID"
-msgstr ""
+msgstr "ECAD ИД"
 
 #: DB:release_group_primary_type/name:3
 msgctxt "release_group_primary_type"
 msgid "EP"
-msgstr ""
+msgstr "EP"
 
 #: DB:medium_format/name:50
 msgctxt "medium_format"
 msgid "Edison Diamond Disc"
-msgstr ""
+msgstr "Едисонова дијамантска плоча"
 
 #: DB:place_type/name:7
 msgctxt "place_type"
 msgid "Educational institution"
-msgstr ""
+msgstr "Образовна институција"
 
 #: DB:instrument_type/name:4
 msgctxt "instrument_type"
 msgid "Electronic instrument"
-msgstr ""
+msgstr "Електронски инструмент"
 
 #: DB:medium_format/name:42
 msgctxt "medium_format"
 msgid "Enhanced CD"
-msgstr ""
+msgstr "Enhanced CD"
 
 #. name:Ultra HD Blu-ray
 #: DB:medium_format/description:211
@@ -3159,11 +3457,13 @@ msgid ""
 "Enhanced version of Blu-ray supporting 4K Ultra HD video which is not "
 "compatible with all Blu-ray players."
 msgstr ""
+"Побољшана верзија Blu-ray-а која подржава 4K Ultra HD видео и која није "
+"компатибилна са свима Blu-ray плејерима."
 
 #: DB:instrument_type/name:6
 msgctxt "instrument_type"
 msgid "Ensemble"
-msgstr ""
+msgstr "Ансамбл"
 
 #: DB:work_attribute_type_allowed_value/value:356
 msgctxt "work_attribute_type_allowed_value"
@@ -3183,17 +3483,17 @@ msgstr ""
 #: DB:editor_collection_type/name:4
 msgctxt "collection_type"
 msgid "Event collection"
-msgstr ""
+msgstr "Колекција догађаја"
 
 #: DB:event_alias_type/name:1
 msgctxt "alias_type"
 msgid "Event name"
-msgstr ""
+msgstr "Назив догађаја"
 
 #: DB:series_type/name:6
 msgctxt "series_type"
 msgid "Event series"
-msgstr ""
+msgstr "Серија догађаја"
 
 #: DB:work_attribute_type_allowed_value/value:729
 msgctxt "work_attribute_type_allowed_value"
@@ -3253,7 +3553,7 @@ msgstr ""
 #: DB:release_status/name:38
 msgctxt "release_status"
 msgid "Expunged"
-msgstr ""
+msgstr "Избрисано"
 
 #: DB:work_attribute_type_allowed_value/value:614
 msgctxt "work_attribute_type_allowed_value"
@@ -3263,57 +3563,57 @@ msgstr ""
 #: DB:work_attribute_type_allowed_value/value:792
 msgctxt "work_attribute_type_allowed_value"
 msgid "F Dorian"
-msgstr ""
+msgstr "F-дорски"
 
 #: DB:work_attribute_type_allowed_value/value:1068
 msgctxt "work_attribute_type_allowed_value"
 msgid "F Locrian"
-msgstr ""
+msgstr "F-локријски"
 
 #: DB:work_attribute_type_allowed_value/value:1061
 msgctxt "work_attribute_type_allowed_value"
 msgid "F Lydian"
-msgstr ""
+msgstr "F-лидијски"
 
 #: DB:work_attribute_type_allowed_value/value:804
 msgctxt "work_attribute_type_allowed_value"
 msgid "F Mixolydian"
-msgstr ""
+msgstr "F-миксолидијски"
 
 #: DB:work_attribute_type_allowed_value/value:1054
 msgctxt "work_attribute_type_allowed_value"
 msgid "F Phrygian"
-msgstr ""
+msgstr "F-фригијски"
 
 #: DB:work_attribute_type_allowed_value/value:17
 msgctxt "work_attribute_type_allowed_value"
 msgid "F major"
-msgstr ""
+msgstr "F-дур"
 
 #: DB:work_attribute_type_allowed_value/value:18
 msgctxt "work_attribute_type_allowed_value"
 msgid "F minor"
-msgstr ""
+msgstr "f-мол"
 
 #: DB:work_attribute_type_allowed_value/value:16
 msgctxt "work_attribute_type_allowed_value"
 msgid "F-flat major"
-msgstr ""
+msgstr "Fes-дур"
 
 #: DB:work_attribute_type_allowed_value/value:815
 msgctxt "work_attribute_type_allowed_value"
 msgid "F-flat minor"
-msgstr ""
+msgstr "fes-мол"
 
 #: DB:work_attribute_type_allowed_value/value:19
 msgctxt "work_attribute_type_allowed_value"
 msgid "F-sharp major"
-msgstr ""
+msgstr "Fis-дур"
 
 #: DB:work_attribute_type_allowed_value/value:20
 msgctxt "work_attribute_type_allowed_value"
 msgid "F-sharp minor"
-msgstr ""
+msgstr "fis-мол"
 
 #: DB:work_attribute_type_allowed_value/value:731
 msgctxt "work_attribute_type_allowed_value"
@@ -3323,7 +3623,7 @@ msgstr ""
 #: DB:instrument_type/name:7
 msgctxt "instrument_type"
 msgid "Family"
-msgstr ""
+msgstr "Породица"
 
 #: DB:work_attribute_type_allowed_value/value:615
 msgctxt "work_attribute_type_allowed_value"
@@ -3333,12 +3633,12 @@ msgstr ""
 #: DB:release_packaging/name:10
 msgctxt "release_packaging"
 msgid "Fatbox"
-msgstr ""
+msgstr "Дебела пластична кутија"
 
 #: DB:gender/name:2
 msgctxt "gender"
 msgid "Female"
-msgstr ""
+msgstr "Женски"
 
 #: DB:work_attribute_type_allowed_value/value:732
 msgctxt "work_attribute_type_allowed_value"
@@ -3378,17 +3678,17 @@ msgstr ""
 #: DB:event_type/name:2
 msgctxt "event_type"
 msgid "Festival"
-msgstr ""
+msgstr "Фестивал"
 
 #: DB:series_type/name:8
 msgctxt "series_type"
 msgid "Festival"
-msgstr ""
+msgstr "Фестивал"
 
 #: DB:place_type/name:45
 msgctxt "place_type"
 msgid "Festival stage"
-msgstr ""
+msgstr "Фестивалска бина"
 
 #: DB:work_attribute_type_allowed_value/value:372
 msgctxt "work_attribute_type_allowed_value"
@@ -3413,7 +3713,7 @@ msgstr ""
 #: DB:release_group_secondary_type/name:12
 msgctxt "release_group_secondary_type"
 msgid "Field recording"
-msgstr ""
+msgstr "Теренски снимак"
 
 #: DB:work_attribute_type_allowed_value/value:734
 msgctxt "work_attribute_type_allowed_value"
@@ -3427,11 +3727,13 @@ msgid ""
 "Flat discs with grooves used in phonographs/gramophones. For shellac and "
 "vinyl records, use that specifically."
 msgstr ""
+"Равне плоче са браздама које се користе у фонографима/грамофонима. За шелак "
+"и винилне плоче користите њих посебно."
 
 #: DB:medium_format/name:51
 msgctxt "medium_format"
 msgid "Flexi-disc"
-msgstr ""
+msgstr "Флекси-диск"
 
 #. name:Flexi-disc
 #: DB:medium_format/description:51
@@ -3440,16 +3742,18 @@ msgid ""
 "Flexi-discs are phonograph records made of a thin, flexible vinyl sheet with "
 "a molded-in groove, designed to be playable on a normal phonograph turntable."
 msgstr ""
+"Флески-дискови су грамофонске плоче направљене од танког, савитљивог листа "
+"винила са изливеном браздом, дизајнирани да се пуштају на обичном грамофону."
 
 #: DB:medium_format/name:76
 msgctxt "medium_format"
 msgid "Floppy Disk"
-msgstr ""
+msgstr "Флопи диск"
 
 #: DB:event_art_archive.art_type/name:6
 msgctxt "event_art_type"
 msgid "Flyer"
-msgstr ""
+msgstr "Флајер"
 
 #. name:Not applicable
 #: DB:gender/description:4
@@ -3458,16 +3762,18 @@ msgid ""
 "For cases where gender just doesn't apply at all (like companies entered as "
 "artists)."
 msgstr ""
+"За случајеве у којима се пол просто не примењује (као компаније које су "
+"унете као уметници)."
 
 #: DB:work_attribute_type/name:16
 msgctxt "work_attribute_type"
 msgid "Form (Ottoman, Turkish)"
-msgstr ""
+msgstr "Форма (турски, отомански)"
 
 #: DB:area_alias_type/name:2
 msgctxt "alias_type"
 msgid "Formal name"
-msgstr ""
+msgstr "Формално име"
 
 #: DB:work_attribute_type_allowed_value/value:735
 msgctxt "work_attribute_type_allowed_value"
@@ -3477,72 +3783,72 @@ msgstr ""
 #: DB:cover_art_archive.art_type/name:1
 msgctxt "cover_art_type"
 msgid "Front"
-msgstr ""
+msgstr "Предњи"
 
 #: DB:work_attribute_type_allowed_value/value:793
 msgctxt "work_attribute_type_allowed_value"
 msgid "G Dorian"
-msgstr ""
+msgstr "G-дорски"
 
 #: DB:work_attribute_type_allowed_value/value:1069
 msgctxt "work_attribute_type_allowed_value"
 msgid "G Locrian"
-msgstr ""
+msgstr "G-локријски"
 
 #: DB:work_attribute_type_allowed_value/value:1062
 msgctxt "work_attribute_type_allowed_value"
 msgid "G Lydian"
-msgstr ""
+msgstr "G-лидијски"
 
 #: DB:work_attribute_type_allowed_value/value:805
 msgctxt "work_attribute_type_allowed_value"
 msgid "G Mixolydian"
-msgstr ""
+msgstr "G-миксолидијски"
 
 #: DB:work_attribute_type_allowed_value/value:1055
 msgctxt "work_attribute_type_allowed_value"
 msgid "G Phrygian"
-msgstr ""
+msgstr "G-фригијски"
 
 #: DB:work_attribute_type_allowed_value/value:22
 msgctxt "work_attribute_type_allowed_value"
 msgid "G major"
-msgstr ""
+msgstr "G-дур"
 
 #: DB:work_attribute_type_allowed_value/value:23
 msgctxt "work_attribute_type_allowed_value"
 msgid "G minor"
-msgstr ""
+msgstr "g-мол"
 
 #: DB:work_attribute_type_allowed_value/value:21
 msgctxt "work_attribute_type_allowed_value"
 msgid "G-flat major"
-msgstr ""
+msgstr "Ges-дур"
 
 #: DB:work_attribute_type_allowed_value/value:816
 msgctxt "work_attribute_type_allowed_value"
 msgid "G-flat minor"
-msgstr ""
+msgstr "ges-мол"
 
 #: DB:work_attribute_type_allowed_value/value:24
 msgctxt "work_attribute_type_allowed_value"
 msgid "G-sharp major"
-msgstr ""
+msgstr "Gis-дур"
 
 #: DB:work_attribute_type_allowed_value/value:25
 msgctxt "work_attribute_type_allowed_value"
 msgid "G-sharp minor"
-msgstr ""
+msgstr "gis-мол"
 
 #: DB:work_attribute_type/name:9
 msgctxt "work_attribute_type"
 msgid "GEMA ID"
-msgstr ""
+msgstr "GEMA ИД"
 
 #: DB:work_attribute_type/name:106
 msgctxt "work_attribute_type"
 msgid "GMR ID"
-msgstr ""
+msgstr "GMR ИД"
 
 #: DB:work_attribute_type_allowed_value/value:88
 msgctxt "work_attribute_type_allowed_value"
@@ -3562,7 +3868,7 @@ msgstr ""
 #: DB:release_packaging/name:12
 msgctxt "release_packaging"
 msgid "Gatefold Cover"
-msgstr ""
+msgstr "Преклопни омот"
 
 #: DB:work_attribute_type_allowed_value/value:911
 msgctxt "work_attribute_type_allowed_value"
@@ -3627,7 +3933,7 @@ msgstr ""
 #: DB:editor_collection_type/name:16
 msgctxt "collection_type"
 msgid "Genre collection"
-msgstr ""
+msgstr "Колекција жанра"
 
 #: DB:work_attribute_type_allowed_value/value:376
 msgctxt "work_attribute_type_allowed_value"
@@ -3650,6 +3956,8 @@ msgctxt "medium_format"
 msgid ""
 "German tape cartridge format, using grooved tape rather than magnetic tape."
 msgstr ""
+"Немачки формат траке у кертриџу који уместо магнетске траке користи траку са "
+"браздом."
 
 #: DB:work_attribute_type_allowed_value/value:380
 msgctxt "work_attribute_type_allowed_value"
@@ -3674,7 +3982,7 @@ msgstr ""
 #: DB:artist_type/name:2
 msgctxt "artist_type"
 msgid "Group"
-msgstr ""
+msgstr "Група"
 
 #: DB:work_attribute_type_allowed_value/value:916
 msgctxt "work_attribute_type_allowed_value"
@@ -3764,27 +4072,27 @@ msgstr ""
 #: DB:medium_format/name:17
 msgctxt "medium_format"
 msgid "HD-DVD"
-msgstr ""
+msgstr "HD-DVD"
 
 #: DB:medium_format/name:25
 msgctxt "medium_format"
 msgid "HDCD"
-msgstr ""
+msgstr "HDCD"
 
 #: DB:work_attribute_type/name:214
 msgctxt "work_attribute_type"
 msgid "HDS-ZAMP ID"
-msgstr ""
+msgstr "HDS-ZAMP ИД"
 
 #: DB:work_attribute_type/name:64
 msgctxt "work_attribute_type"
 msgid "HFA ID"
-msgstr ""
+msgstr "HFA ИД"
 
 #: DB:medium_format/name:37
 msgctxt "medium_format"
 msgid "HQCD"
-msgstr ""
+msgstr "HQCD"
 
 #: DB:work_attribute_type_allowed_value/value:736
 msgctxt "work_attribute_type_allowed_value"
@@ -3864,7 +4172,7 @@ msgstr ""
 #: DB:medium_format/name:75
 msgctxt "medium_format"
 msgid "HiPac"
-msgstr ""
+msgstr "HiPac"
 
 #: DB:work_attribute_type_allowed_value/value:391
 msgctxt "work_attribute_type_allowed_value"
@@ -4009,7 +4317,7 @@ msgstr ""
 #: DB:label_type/name:2
 msgctxt "label_type"
 msgid "Holding"
-msgstr ""
+msgstr "Холдинг"
 
 #: DB:work_attribute_type_allowed_value/value:414
 msgctxt "work_attribute_type_allowed_value"
@@ -4049,27 +4357,27 @@ msgstr ""
 #: DB:medium_format/name:38
 msgctxt "medium_format"
 msgid "Hybrid SACD"
-msgstr ""
+msgstr "Хибридни SACD"
 
 #: DB:medium_format/name:63
 msgctxt "medium_format"
 msgid "Hybrid SACD (CD layer)"
-msgstr ""
+msgstr "Хибридни SACD (CD слој)"
 
 #: DB:medium_format/name:64
 msgctxt "medium_format"
 msgid "Hybrid SACD (SACD layer)"
-msgstr ""
+msgstr "Хибридни SACD (SACD слој)"
 
 #: DB:medium_format/name:87
 msgctxt "medium_format"
 msgid "Hybrid SACD (SACD layer, 2 channels)"
-msgstr ""
+msgstr "Хибридни SACD (SACD слој, 2 канала)"
 
 #: DB:medium_format/name:86
 msgctxt "medium_format"
 msgid "Hybrid SACD (SACD layer, multichannel)"
-msgstr ""
+msgstr "Хибридни SACD (SACD слој, вишеканално)"
 
 #: DB:work_attribute_type_allowed_value/value:418
 msgctxt "work_attribute_type_allowed_value"
@@ -4144,445 +4452,445 @@ msgstr ""
 #: DB:work_attribute_type/name:29
 msgctxt "work_attribute_type"
 msgid "ICE ID"
-msgstr ""
+msgstr "ICE ИД"
 
 #. name:SADAIC ID
 #: DB:work_attribute_type/description:24
 msgctxt "work_attribute_type"
 msgid "ID for the Argentinean rights society SADAIC"
-msgstr ""
+msgstr "ИД за аргентинско друштво ауторских права SADAIC"
 
 #. name:APRA ID
 #: DB:work_attribute_type/description:13
 msgctxt "work_attribute_type"
 msgid "ID for the Australasian rights society APRA"
-msgstr ""
+msgstr "ИД за аустралазијско друштво ауторских права APRA"
 
 #. name:AKM ID
 #: DB:work_attribute_type/description:23
 msgctxt "work_attribute_type"
 msgid "ID for the Austrian rights society AKM"
-msgstr ""
+msgstr "ИД за аустријско друштво ауторских права AKM"
 
 #. name:COSCAP ID
 #: DB:work_attribute_type/description:73
 msgctxt "work_attribute_type"
 msgid "ID for the Barbadian rights society COSCAP"
-msgstr ""
+msgstr "ИД за барбадијско друштво ауторских права COSCAP"
 
 #. name:SABAM ID
 #: DB:work_attribute_type/description:28
 msgctxt "work_attribute_type"
 msgid "ID for the Belgian rights society SABAM"
-msgstr ""
+msgstr "ИД за белгијско друштво ауторских права SABAM"
 
 #. name:SOBODAYCOM ID
 #: DB:work_attribute_type/description:61
 msgctxt "work_attribute_type"
 msgid "ID for the Bolivian rights society SOBODAYCOM"
-msgstr ""
+msgstr "ИД за боливијско друштво ауторских права SOBODAYCOM"
 
 #. name:ECAD ID
 #: DB:work_attribute_type/description:37
 msgctxt "work_attribute_type"
 msgid "ID for the Brazilian rights society ECAD"
-msgstr ""
+msgstr "ИД за бразилско друштво ауторских права ECAD"
 
 #. name:PRS tune code
 #: DB:work_attribute_type/description:34
 msgctxt "work_attribute_type"
 msgid "ID for the British rights society PRS for Music"
-msgstr ""
+msgstr "ИД за британско друштво ауторских права PRS за музику"
 
 #. name:MUSICAUTOR ID
 #: DB:work_attribute_type/description:212
 msgctxt "work_attribute_type"
 msgid "ID for the Bulgarian rights society MUSICAUTOR"
-msgstr ""
+msgstr "ИД за бугарско друштво ауторских права MUSICAUTOR"
 
 #. name:SOCAN ID
 #: DB:work_attribute_type/description:10
 msgctxt "work_attribute_type"
 msgid "ID for the Canadian rights society SOCAN"
-msgstr ""
+msgstr "ИД за канадско друштво ауторских права SOCAN"
 
 #. name:SODRAC ID
 #: DB:work_attribute_type/description:53
 msgctxt "work_attribute_type"
 msgid "ID for the Canadian rights society SODRAC"
-msgstr ""
+msgstr "ИД за канадско друштво ауторских права SODRAC"
 
 #. name:SCD ID
 #: DB:work_attribute_type/description:173
 msgctxt "work_attribute_type"
 msgid "ID for the Chilean rights society SCD"
-msgstr ""
+msgstr "ИД за чилеанско друштво ауторских права SCD"
 
 #. name:MCSC ID
 #: DB:work_attribute_type/description:71
 msgctxt "work_attribute_type"
 msgid "ID for the Chinese rights society MCSC"
-msgstr ""
+msgstr "ИД за кинеско друштво ауторских права MCSC"
 
 #. name:SAYCO ID
 #: DB:work_attribute_type/description:39
 msgctxt "work_attribute_type"
 msgid "ID for the Colombian rights society SAYCO"
-msgstr ""
+msgstr "ИД за колумбијско друштво ауторских права SAYCO"
 
 #. name:ACAM ID
 #: DB:work_attribute_type/description:44
 msgctxt "work_attribute_type"
 msgid "ID for the Costa Rican rights society ACAM"
-msgstr ""
+msgstr "ИД за костариканско друштво ауторских права ACAM"
 
 #. name:HDS-ZAMP ID
 #: DB:work_attribute_type/description:214
 msgctxt "work_attribute_type"
 msgid "ID for the Croatian rights society HDS-ZAMP"
-msgstr ""
+msgstr "ИД за хрватско друштво ауторских права HDS-ZAMP"
 
 #. name:ACDAM ID
 #: DB:work_attribute_type/description:47
 msgctxt "work_attribute_type"
 msgid "ID for the Cuban rights society ACDAM"
-msgstr ""
+msgstr "ИД за кубанско друштво ауторских права ACDAM"
 
 #. name:OSA ID
 #: DB:work_attribute_type/description:25
 msgctxt "work_attribute_type"
 msgid "ID for the Czech rights society OSA"
-msgstr ""
+msgstr "ИД за чешко друштво ауторских права OSA"
 
 #. name:KODA ID
 #: DB:work_attribute_type/description:51
 msgctxt "work_attribute_type"
 msgid "ID for the Danish rights society KODA"
-msgstr ""
+msgstr "ИД за данско друштво ауторских права KODA"
 
 #. name:SGACEDOM ID
 #: DB:work_attribute_type/description:60
 msgctxt "work_attribute_type"
 msgid "ID for the Dominican rights society SGACEDOM"
-msgstr ""
+msgstr "ИД за доминиканско друштво ауторских права SGACEDOM"
 
 #. name:BUMA/STEMRA ID
 #: DB:work_attribute_type/description:26
 msgctxt "work_attribute_type"
 msgid "ID for the Dutch rights society BUMA/STEMRA"
-msgstr ""
+msgstr "ИД за холандско друштво ауторских права BUMA/STEMRA"
 
 #. name:SAYCE ID
 #: DB:work_attribute_type/description:40
 msgctxt "work_attribute_type"
 msgid "ID for the Ecuadorian rights society SAYCE"
-msgstr ""
+msgstr "ИД за еквадорско друштво ауторских права SAYCE"
 
 #. name:EAÜ ID
 #: DB:work_attribute_type/description:215
 msgctxt "work_attribute_type"
 msgid "ID for the Estonian rights society EAÜ"
-msgstr ""
+msgstr "ИД за естонско друштво ауторских права EAÜ"
 
 #. name:TEOSTO ID
 #: DB:work_attribute_type/description:66
 msgctxt "work_attribute_type"
 msgid "ID for the Finnish rights society TEOSTO"
-msgstr ""
+msgstr "ИД за финско друштво ауторских права TEOSTO"
 
 #. name:SACEM ID
 #: DB:work_attribute_type/description:21
 msgctxt "work_attribute_type"
 msgid "ID for the French rights society Sacem"
-msgstr ""
+msgstr "ИД за француско друштво ауторских права Sacem"
 
 #. name:GEMA ID
 #: DB:work_attribute_type/description:9
 msgctxt "work_attribute_type"
 msgid "ID for the German rights society GEMA"
-msgstr ""
+msgstr "ИД за немачко друштво ауторских права GEMA"
 
 #. name:AUTODIA ID
 #: DB:work_attribute_type/description:211
 msgctxt "work_attribute_type"
 msgid "ID for the Greek rights society AUTODIA"
-msgstr ""
+msgstr "ИД за грчко друштво ауторских права AUTODIA"
 
 #. name:AEI ID
 #: DB:work_attribute_type/description:58
 msgctxt "work_attribute_type"
 msgid "ID for the Guatemalan rights society AEI"
-msgstr ""
+msgstr "ИД за гватемалско друштво ауторских права AEI"
 
 #. name:AACIMH ID
 #: DB:work_attribute_type/description:57
 msgctxt "work_attribute_type"
 msgid "ID for the Honduran rights society AACIMH"
-msgstr ""
+msgstr "ИД за хондурашко друштво ауторских права AACIMH"
 
 #. name:CASH ID
 #: DB:work_attribute_type/description:19
 msgctxt "work_attribute_type"
 msgid "ID for the Hong Kong rights society CASH"
-msgstr ""
+msgstr "ИД за хонконшко друштво ауторских права CASH"
 
 #. name:ARTISJUS ID
 #: DB:work_attribute_type/description:48
 msgctxt "work_attribute_type"
 msgid "ID for the Hungarian rights society ARTISJUS"
-msgstr ""
+msgstr "ИД за мађарско друштво ауторских права ARTISJUS"
 
 #. name:STEF ID
 #: DB:work_attribute_type/description:54
 msgctxt "work_attribute_type"
 msgid "ID for the Icelandic rights society STEF"
-msgstr ""
+msgstr "ИД за исландско друштво ауторских права STEF"
 
 #. name:IPRS ID
 #: DB:work_attribute_type/description:70
 msgctxt "work_attribute_type"
 msgid "ID for the Indian rights society IPRS"
-msgstr ""
+msgstr "ИД за индијско друштво ауторских права IPRS"
 
 #. name:WAMI ID
 #: DB:work_attribute_type/description:210
 msgctxt "work_attribute_type"
 msgid "ID for the Indonesian rights society WAMI"
-msgstr ""
+msgstr "ИД за индонежанско друштво ауторских права WAMI"
 
 #. name:ICE ID
 #: DB:work_attribute_type/description:29
 msgctxt "work_attribute_type"
 msgid "ID for the International Copyright Enterprise"
-msgstr ""
+msgstr "ИД за International Copyright Enterprise"
 
 #. name:IMRO ID
 #: DB:work_attribute_type/description:52
 msgctxt "work_attribute_type"
 msgid "ID for the Irish rights society IMRO"
-msgstr ""
+msgstr "ИД за ирско друштво ауторских права IMRO"
 
 #. name:ACUM ID
 #: DB:work_attribute_type/description:206
 msgctxt "work_attribute_type"
 msgid "ID for the Israeli rights society ACUM"
-msgstr ""
+msgstr "ИД за израелско друштво ауторских права ACUM"
 
 #. name:SIAE ID
 #: DB:work_attribute_type/description:36
 msgctxt "work_attribute_type"
 msgid "ID for the Italian rights society SIAE"
-msgstr ""
+msgstr "ИД за италијанско друштво ауторских права SIAE"
 
 #. name:JACAP ID
 #: DB:work_attribute_type/description:69
 msgctxt "work_attribute_type"
 msgid "ID for the Jamaican rights society JACAP"
-msgstr ""
+msgstr "ИД за јамајчанско друштво ауторских права JACAP"
 
 #. name:JASRAC ID
 #: DB:work_attribute_type/description:3
 msgctxt "work_attribute_type"
 msgid "ID for the Japanese rights society JASRAC"
-msgstr ""
+msgstr "ИД за јапанско друштво ауторских права JASRAC"
 
 #. name:NexTone ID
 #: DB:work_attribute_type/description:33
 msgctxt "work_attribute_type"
 msgid "ID for the Japanese rights society NexTone"
-msgstr ""
+msgstr "ИД за јапанско друштво ауторских права NexTone"
 
 #. name:KOMCA ID
 #: DB:work_attribute_type/description:11
 msgctxt "work_attribute_type"
 msgid "ID for the Korean rights society KOMCA"
-msgstr ""
+msgstr "ИД за корејско друштво ауторских права KOMCA"
 
 #. name:AKKA/LAA ID
 #: DB:work_attribute_type/description:63
 msgctxt "work_attribute_type"
 msgid "ID for the Latvian rights society AKKA/LAA"
-msgstr ""
+msgstr "ИД за летонско друштво ауторских права AKKA/LAA"
 
 #. name:LATGA ID
 #: DB:work_attribute_type/description:207
 msgctxt "work_attribute_type"
 msgid "ID for the Lithuanian rights society LATGA"
-msgstr ""
+msgstr "ИД за литванско друштво ауторских права LATGA"
 
 #. name:MACP ID
 #: DB:work_attribute_type/description:49
 msgctxt "work_attribute_type"
 msgid "ID for the Malaysian rights society MACP"
-msgstr ""
+msgstr "ИД за малезијско друштво ауторских права MACP"
 
 #. name:SACM ID
 #: DB:work_attribute_type/description:27
 msgctxt "work_attribute_type"
 msgid "ID for the Mexican rights society SACM"
-msgstr ""
+msgstr "ИД за мексичко друштво ауторских права SACM"
 
 #. name:NICAUTOR ID
 #: DB:work_attribute_type/description:59
 msgctxt "work_attribute_type"
 msgid "ID for the Nicaraguan rights society NICAUTOR"
-msgstr ""
+msgstr "ИД за никарагванско друштво ауторских права NICAUTOR"
 
 #. name:TONO ID
 #: DB:work_attribute_type/description:67
 msgctxt "work_attribute_type"
 msgid "ID for the Norwegian rights society TONO"
-msgstr ""
+msgstr "ИД за норвешко друштво ауторских права TONO"
 
 #. name:SPAC ID
 #: DB:work_attribute_type/description:62
 msgctxt "work_attribute_type"
 msgid "ID for the Panamanian rights society SPAC"
-msgstr ""
+msgstr "ИД за панамско друштво ауторских права SPAC"
 
 #. name:APA ID
 #: DB:work_attribute_type/description:46
 msgctxt "work_attribute_type"
 msgid "ID for the Paraguayan rights society APA"
-msgstr ""
+msgstr "ИД за парагвајско друштво ауторских права APA"
 
 #. name:APDAYC ID
 #: DB:work_attribute_type/description:41
 msgctxt "work_attribute_type"
 msgid "ID for the Peruvian rights society APDAYC"
-msgstr ""
+msgstr "ИД за перуанско друштво ауторских права APDAYC"
 
 #. name:ZAiKS ID
 #: DB:work_attribute_type/description:30
 msgctxt "work_attribute_type"
 msgid "ID for the Polish rights society ZAiKS"
-msgstr ""
+msgstr "ИД за пољско друштво ауторских права ZAiKS"
 
 #. name:SPA ID
 #: DB:work_attribute_type/description:35
 msgctxt "work_attribute_type"
 msgid "ID for the Portuguese rights society SPA"
-msgstr ""
+msgstr "ИД за португалско друштво ауторских права SPA"
 
 #. name:SACIM ID
 #: DB:work_attribute_type/description:56
 msgctxt "work_attribute_type"
 msgid "ID for the Salvadoran rights society SACIM"
-msgstr ""
+msgstr "ИД за салвадорско друштво ауторских права SACIM"
 
 #. name:SOKOJ ID
 #: DB:work_attribute_type/description:213
 msgctxt "work_attribute_type"
 msgid "ID for the Serbian rights society SOKOJ"
-msgstr ""
+msgstr "ИД за српско друштво ауторских права SOKOJ"
 
 #. name:COMPASS ID
 #: DB:work_attribute_type/description:45
 msgctxt "work_attribute_type"
 msgid "ID for the Singaporean rights society COMPASS"
-msgstr ""
+msgstr "ИД за сингапурско друштво ауторских права COMPASS"
 
 #. name:SAZAS ID
 #: DB:work_attribute_type/description:140
 msgctxt "work_attribute_type"
 msgid "ID for the Slovenian rights society SAZAS"
-msgstr ""
+msgstr "ИД за словеначко друштво ауторских права SAZAS"
 
 #. name:SAMRO ID
 #: DB:work_attribute_type/description:68
 msgctxt "work_attribute_type"
 msgid "ID for the South African rights society SAMRO"
-msgstr ""
+msgstr "ИД за јужноафричко друштво ауторских права SAMRO"
 
 #. name:SGAE ID
 #: DB:work_attribute_type/description:20
 msgctxt "work_attribute_type"
 msgid "ID for the Spanish rights society SGAE"
-msgstr ""
+msgstr "ИД за шпанско друштво ауторских права SGAE"
 
 #. name:STIM ID
 #: DB:work_attribute_type/description:50
 msgctxt "work_attribute_type"
 msgid "ID for the Swedish rights society STIM"
-msgstr ""
+msgstr "ИД за шведско друштво ауторских права STIM"
 
 #. name:SUISA ID
 #: DB:work_attribute_type/description:18
 msgctxt "work_attribute_type"
 msgid "ID for the Swiss rights society SUISA"
-msgstr ""
+msgstr "ИД за швајцарско друштво ауторских права SUISA"
 
 #. name:MÜST ID
 #: DB:work_attribute_type/description:12
 msgctxt "work_attribute_type"
 msgid "ID for the Taiwanese rights society MÜST"
-msgstr ""
+msgstr "ИД за тајванско друштво ауторских права MÜST"
 
 #. name:MCT ID
 #: DB:work_attribute_type/description:72
 msgctxt "work_attribute_type"
 msgid "ID for the Thai rights society MCT"
-msgstr ""
+msgstr "ИД за тајландско друштво ауторских права MCT"
 
 #. name:COTT ID
 #: DB:work_attribute_type/description:65
 msgctxt "work_attribute_type"
 msgid "ID for the Trinidadian and Tobagonian rights society COTT"
-msgstr ""
+msgstr "ИД за друштво за заштиту ауторских права Тринидада и Тобага COTT"
 
 #. name:ASCAP ID
 #: DB:work_attribute_type/description:6
 msgctxt "work_attribute_type"
 msgid "ID for the US rights society ASCAP"
-msgstr ""
+msgstr "ИД за америчко друштво ауторских права ASCAP"
 
 #. name:AllTrack ID
 #: DB:work_attribute_type/description:216
 msgctxt "work_attribute_type"
 msgid "ID for the US rights society AllTrack"
-msgstr ""
+msgstr "ИД за америчко друштво ауторских права AllTrack"
 
 #. name:BMI ID
 #: DB:work_attribute_type/description:7
 msgctxt "work_attribute_type"
 msgid "ID for the US rights society BMI"
-msgstr ""
+msgstr "ИД за америчко друштво ауторских права BMI"
 
 #. name:GMR ID
 #: DB:work_attribute_type/description:106
 msgctxt "work_attribute_type"
 msgid "ID for the US rights society GMR"
-msgstr ""
+msgstr "ИД за америчко друштво ауторских права GMR"
 
 #. name:SESAC ID
 #: DB:work_attribute_type/description:8
 msgctxt "work_attribute_type"
 msgid "ID for the US rights society SESAC"
-msgstr ""
+msgstr "ИД за америчко друштво ауторских права SESAC"
 
 #. name:UACRR ID
 #: DB:work_attribute_type/description:209
 msgctxt "work_attribute_type"
 msgid "ID for the Ukrainian rights society UACRR"
-msgstr ""
+msgstr "ИД за украјиснко друштво ауторских права UACRR"
 
 #. name:AGADU ID
 #: DB:work_attribute_type/description:43
 msgctxt "work_attribute_type"
 msgid "ID for the Uruguayan rights society AGADU"
-msgstr ""
+msgstr "ИД за уругвајско друштво ауторских права AGADU"
 
 #. name:SACVEN ID
 #: DB:work_attribute_type/description:42
 msgctxt "work_attribute_type"
 msgid "ID for the Venezuelan rights society SACVEN"
-msgstr ""
+msgstr "ИД за венецуеланско друштво ауторских права SACVEN"
 
 #. name:VCPMC ID
 #: DB:work_attribute_type/description:107
 msgctxt "work_attribute_type"
 msgid "ID for the Vietnamese rights society VCPMC"
-msgstr ""
+msgstr "ИД за вијетнамско друштво ауторских права VCPMC"
 
 #. name:Soundreef ID
 #: DB:work_attribute_type/description:208
@@ -4590,45 +4898,47 @@ msgctxt "work_attribute_type"
 msgid ""
 "ID for the international (but primarily Italian) rights society Soundreef"
 msgstr ""
+"ID за међународно (али првенствено италијанско) друштво ауторских права "
+"Soundreef"
 
 #. name:AMRA ID
 #: DB:work_attribute_type/description:38
 msgctxt "work_attribute_type"
 msgid "ID for the international (formerly US) rights society AMRA"
-msgstr ""
+msgstr "ID међународно (раније америчко) друштво ауторских права AMRA"
 
 #. name:LatinNet ID
 #: DB:work_attribute_type/description:55
 msgctxt "work_attribute_type"
 msgid "ID for the international rights society consortium LatinNet"
-msgstr ""
+msgstr "ID конзорцијум друштава међународних ауторских права LatinNet"
 
 #. name:CCLI ID
 #: DB:work_attribute_type/description:22
 msgctxt "work_attribute_type"
 msgid "ID for the private licensing company CCLI"
-msgstr ""
+msgstr "ИД за приватну компанију за издавање лиценци CCLI"
 
 #. name:HFA ID
 #: DB:work_attribute_type/description:64
 msgctxt "work_attribute_type"
 msgid "ID for the private licensing company HFA (Harry Fox Agency)"
-msgstr ""
+msgstr "ID за приватну компанију за издавање лиценци HFA (Harry Fox Agency)"
 
 #: DB:work_attribute_type/name:52
 msgctxt "work_attribute_type"
 msgid "IMRO ID"
-msgstr ""
+msgstr "IMRO ИД"
 
 #: DB:work_attribute_type/name:70
 msgctxt "work_attribute_type"
 msgid "IPRS ID"
-msgstr ""
+msgstr "IPRS ИД"
 
 #: DB:work_attribute_type/name:14
 msgctxt "work_attribute_type"
 msgid "Identifiers"
-msgstr ""
+msgstr "Идентификатори"
 
 #: DB:work_attribute_type_allowed_value/value:832
 msgctxt "work_attribute_type_allowed_value"
@@ -4638,12 +4948,12 @@ msgstr ""
 #: DB:label_type/name:9
 msgctxt "label_type"
 msgid "Imprint"
-msgstr ""
+msgstr "Импринт"
 
 #: DB:work_type/name:30
 msgctxt "work_type"
 msgid "Incidental music"
-msgstr ""
+msgstr "Сценска музика"
 
 #. name:Incidental music
 #: DB:work_type/description:30
@@ -4651,11 +4961,13 @@ msgctxt "work_type"
 msgid ""
 "Incidental music is music written as background for (usually) a theatre play."
 msgstr ""
+"Сценска музика је музика написана као подлога (обично) за позоришну "
+"представу."
 
 #: DB:area_type/name:9
 msgctxt "area_type"
 msgid "Indigenous territory / reserve"
-msgstr ""
+msgstr "Староседелачка територија / резерват"
 
 #. name:Indigenous territory / reserve
 #: DB:area_type/description:9
@@ -4665,26 +4977,29 @@ msgid ""
 "governed by indigenous peoples, such as Indian reserves/reservations in "
 "North America and indigenous territories in Central and South America."
 msgstr ""
+"Староседелачка територија / резерват се користи за полуаутономне територије "
+"којима управљају староседелачки народи, као што су индијански резервати у "
+"Северној Америци и староседелачке територије у Централној и Јужној Америци."
 
 #: DB:place_type/name:5
 msgctxt "place_type"
 msgid "Indoor arena"
-msgstr ""
+msgstr "Затворена арена"
 
 #: DB:editor_collection_type/name:9
 msgctxt "collection_type"
 msgid "Instrument collection"
-msgstr ""
+msgstr "Колекција инструмента"
 
 #: DB:instrument_alias_type/name:1
 msgctxt "alias_type"
 msgid "Instrument name"
-msgstr ""
+msgstr "Назив инструмента"
 
 #: DB:release_group_secondary_type/name:4
 msgctxt "release_group_secondary_type"
 msgid "Interview"
-msgstr ""
+msgstr "Интервју"
 
 #: DB:work_attribute_type_allowed_value/value:427
 msgctxt "work_attribute_type_allowed_value"
@@ -4739,7 +5054,7 @@ msgstr ""
 #: DB:area_type/name:6
 msgctxt "area_type"
 msgid "Island"
-msgstr ""
+msgstr "Острво"
 
 #. name:Island
 #: DB:area_type/description:6
@@ -4749,16 +5064,19 @@ msgid ""
 "own, e.g. Skye. These are not considered when displaying the parent areas "
 "for a given area."
 msgstr ""
+"Острво се користи за острва и атоле који сами по себи не формирају "
+"потподеле, нпр. Скај. Она се не узимају у обзир приликом приказивања "
+"родитељских области неке дате области."
 
 #: DB:work_attribute_type/name:69
 msgctxt "work_attribute_type"
 msgid "JACAP ID"
-msgstr ""
+msgstr "JACAP ИД"
 
 #: DB:work_attribute_type/name:3
 msgctxt "work_attribute_type"
 msgid "JASRAC ID"
-msgstr ""
+msgstr "JASRAC ИД"
 
 #: DB:work_attribute_type_allowed_value/value:114
 msgctxt "work_attribute_type_allowed_value"
@@ -4787,6 +5105,8 @@ msgid ""
 "Japanese case that holds an 8cm CD. It is rectangular but can be snapped to "
 "make it more compact (hence the name)."
 msgstr ""
+"Јапанска кутија која садржи 8cm CD. Правоугаоног је облика, али може да се "
+"преломи, тако да постане компактнија (због тога је и добила такво име)."
 
 #: DB:work_attribute_type_allowed_value/value:929
 msgctxt "work_attribute_type_allowed_value"
@@ -4821,7 +5141,7 @@ msgstr ""
 #: DB:release_packaging/name:1
 msgctxt "release_packaging"
 msgid "Jewel Case"
-msgstr ""
+msgstr "Пластична кутија"
 
 #: DB:work_attribute_type_allowed_value/value:119
 msgctxt "work_attribute_type_allowed_value"
@@ -4892,12 +5212,12 @@ msgstr ""
 #: DB:work_attribute_type/name:51
 msgctxt "work_attribute_type"
 msgid "KODA ID"
-msgstr ""
+msgstr "KODA ИД"
 
 #: DB:work_attribute_type/name:11
 msgctxt "work_attribute_type"
 msgid "KOMCA ID"
-msgstr ""
+msgstr "KOMCA ИД"
 
 #: DB:work_attribute_type_allowed_value/value:621
 msgctxt "work_attribute_type_allowed_value"
@@ -5079,12 +5399,12 @@ msgstr ""
 #: DB:release_packaging/name:6
 msgctxt "release_packaging"
 msgid "Keep Case"
-msgstr ""
+msgstr "Стандардна DVD кутија"
 
 #: DB:work_attribute_type/name:1
 msgctxt "work_attribute_type"
 msgid "Key"
-msgstr ""
+msgstr "Кључ"
 
 #: DB:work_attribute_type_allowed_value/value:950
 msgctxt "work_attribute_type_allowed_value"
@@ -5134,7 +5454,7 @@ msgstr ""
 #: DB:medium_format/name:95
 msgctxt "medium_format"
 msgid "KiT Album"
-msgstr ""
+msgstr "KiT албум"
 
 #: DB:work_attribute_type_allowed_value/value:630
 msgctxt "work_attribute_type_allowed_value"
@@ -5310,17 +5630,17 @@ msgstr ""
 #: DB:work_attribute_type/name:207
 msgctxt "work_attribute_type"
 msgid "LATGA ID"
-msgstr ""
+msgstr "LATGA ИД"
 
 #: DB:editor_collection_type/name:10
 msgctxt "collection_type"
 msgid "Label collection"
-msgstr ""
+msgstr "Колекција издавачке куће"
 
 #: DB:label_alias_type/name:1
 msgctxt "alias_type"
 msgid "Label name"
-msgstr ""
+msgstr "Назив издавачке куће"
 
 #: DB:work_attribute_type_allowed_value/value:956
 msgctxt "work_attribute_type_allowed_value"
@@ -5370,12 +5690,12 @@ msgstr ""
 #: DB:medium_format/name:5
 msgctxt "medium_format"
 msgid "LaserDisc"
-msgstr ""
+msgstr "LaserDisc"
 
 #: DB:work_attribute_type/name:55
 msgctxt "work_attribute_type"
 msgid "LatinNet ID"
-msgstr ""
+msgstr "LatinNet ИД"
 
 #: DB:work_attribute_type_allowed_value/value:159
 msgctxt "work_attribute_type_allowed_value"
@@ -5385,7 +5705,7 @@ msgstr ""
 #: DB:event_type/name:3
 msgctxt "event_type"
 msgid "Launch event"
-msgstr ""
+msgstr "Промотивни догађај"
 
 #: DB:work_attribute_type_allowed_value/value:160
 msgctxt "work_attribute_type_allowed_value"
@@ -5400,7 +5720,7 @@ msgstr ""
 #: DB:artist_alias_type/name:2
 msgctxt "alias_type"
 msgid "Legal name"
-msgstr ""
+msgstr "Законско име"
 
 #: DB:work_attribute_type_allowed_value/value:744
 msgctxt "work_attribute_type_allowed_value"
@@ -5410,17 +5730,17 @@ msgstr ""
 #: DB:cover_art_archive.art_type/name:12
 msgctxt "cover_art_type"
 msgid "Liner"
-msgstr ""
+msgstr "Унутрашњи омот"
 
 #: DB:release_group_secondary_type/name:6
 msgctxt "release_group_secondary_type"
 msgid "Live"
-msgstr ""
+msgstr "Уживо"
 
 #: DB:event_art_archive.art_type/name:12
 msgctxt "event_art_type"
 msgid "Logo"
-msgstr ""
+msgstr "Лого"
 
 #: DB:work_attribute_type_allowed_value/value:636
 msgctxt "work_attribute_type_allowed_value"
@@ -5430,27 +5750,27 @@ msgstr ""
 #: DB:release_packaging/name:55
 msgctxt "release_packaging"
 msgid "Longbox"
-msgstr ""
+msgstr "Дугачка картонска кутија"
 
 #: DB:work_attribute_type/name:49
 msgctxt "work_attribute_type"
 msgid "MACP ID"
-msgstr ""
+msgstr "MACP ИД"
 
 #: DB:work_attribute_type/name:71
 msgctxt "work_attribute_type"
 msgid "MCSC ID"
-msgstr ""
+msgstr "MCSC ИД"
 
 #: DB:work_attribute_type/name:72
 msgctxt "work_attribute_type"
 msgid "MCT ID"
-msgstr ""
+msgstr "MCT ИД"
 
 #: DB:work_attribute_type/name:212
 msgctxt "work_attribute_type"
 msgid "MUSICAUTOR ID"
-msgstr ""
+msgstr "MUSICAUTOR ИД"
 
 #: DB:work_attribute_type_allowed_value/value:963
 msgctxt "work_attribute_type_allowed_value"
@@ -5485,7 +5805,7 @@ msgstr ""
 #: DB:work_type/name:7
 msgctxt "work_type"
 msgid "Madrigal"
-msgstr ""
+msgstr "Мадригал"
 
 #: DB:work_attribute_type_allowed_value/value:163
 msgctxt "work_attribute_type_allowed_value"
@@ -5535,7 +5855,7 @@ msgstr ""
 #: DB:gender/name:1
 msgctxt "gender"
 msgid "Male"
-msgstr ""
+msgstr "Мушки"
 
 #: DB:work_attribute_type_allowed_value/value:638
 msgctxt "work_attribute_type_allowed_value"
@@ -5550,12 +5870,12 @@ msgstr ""
 #: DB:series_ordering_type/name:2
 msgctxt "series_ordering_type"
 msgid "Manual"
-msgstr ""
+msgstr "Ручно"
 
 #: DB:label_type/name:10
 msgctxt "label_type"
 msgid "Manufacturer"
-msgstr ""
+msgstr "Произвођач"
 
 #: DB:work_attribute_type_allowed_value/value:172
 msgctxt "work_attribute_type_allowed_value"
@@ -5565,7 +5885,7 @@ msgstr ""
 #: DB:event_art_archive.art_type/name:8
 msgctxt "event_art_type"
 msgid "Map"
-msgstr ""
+msgstr "Мапа"
 
 #: DB:work_attribute_type_allowed_value/value:639
 msgctxt "work_attribute_type_allowed_value"
@@ -5575,17 +5895,17 @@ msgstr ""
 #: DB:work_type/name:8
 msgctxt "work_type"
 msgid "Mass"
-msgstr ""
+msgstr "Миса"
 
 #: DB:event_type/name:5
 msgctxt "event_type"
 msgid "Masterclass/Clinic"
-msgstr ""
+msgstr "Мастерклас/клиника"
 
 #: DB:cover_art_archive.art_type/name:15
 msgctxt "cover_art_type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "Матрица/урез"
 
 #: DB:work_attribute_type_allowed_value/value:449
 msgctxt "work_attribute_type_allowed_value"
@@ -5605,7 +5925,7 @@ msgstr ""
 #: DB:editor_collection_type/name:6
 msgctxt "collection_type"
 msgid "Maybe attending"
-msgstr ""
+msgstr "Можда присуствујем"
 
 #: DB:work_attribute_type_allowed_value/value:452
 msgctxt "work_attribute_type_allowed_value"
@@ -5650,7 +5970,7 @@ msgstr ""
 #: DB:cover_art_archive.art_type/name:4
 msgctxt "cover_art_type"
 msgid "Medium"
-msgstr ""
+msgstr "Носач звука"
 
 #: DB:work_attribute_type_allowed_value/value:176
 msgctxt "work_attribute_type_allowed_value"
@@ -5665,7 +5985,7 @@ msgstr ""
 #: DB:event_art_archive.art_type/name:7
 msgctxt "event_art_type"
 msgid "Merchandise"
-msgstr ""
+msgstr "Промотивна роба"
 
 #: DB:work_attribute_type_allowed_value/value:642
 msgctxt "work_attribute_type_allowed_value"
@@ -5675,7 +5995,7 @@ msgstr ""
 #: DB:release_packaging/name:54
 msgctxt "release_packaging"
 msgid "Metal Tin"
-msgstr ""
+msgstr "Метална кутија"
 
 #: DB:work_attribute_type_allowed_value/value:745
 msgctxt "work_attribute_type_allowed_value"
@@ -5690,12 +6010,12 @@ msgstr ""
 #: DB:medium_format/name:83
 msgctxt "medium_format"
 msgid "Microcassette"
-msgstr ""
+msgstr "Микрокасета"
 
 #: DB:area_type/name:8
 msgctxt "area_type"
 msgid "Military base"
-msgstr ""
+msgstr "Војна база"
 
 #. name:Military base
 #: DB:area_type/description:8
@@ -5704,46 +6024,48 @@ msgid ""
 "Military base is used only for any military bases that are large enough to "
 "be considered an area, not just a place."
 msgstr ""
+"Војна база се користи само за војне базе које су довољно велике да се "
+"сматрају за област, а не само за место."
 
 #: DB:medium_format/name:166
 msgctxt "medium_format"
 msgid "MiniDVD"
-msgstr ""
+msgstr "MiniDVD"
 
 #: DB:medium_format/name:168
 msgctxt "medium_format"
 msgid "MiniDVD-Audio"
-msgstr ""
+msgstr "MiniDVD-Audio"
 
 #: DB:medium_format/name:169
 msgctxt "medium_format"
 msgid "MiniDVD-Video"
-msgstr ""
+msgstr "MiniDVD-Video"
 
 #: DB:medium_format/name:6
 msgctxt "medium_format"
 msgid "MiniDisc"
-msgstr ""
+msgstr "MiniDisc"
 
 #: DB:medium_format/name:165
 msgctxt "medium_format"
 msgid "Minimax CD"
-msgstr ""
+msgstr "Minimax CD"
 
 #: DB:medium_format/name:167
 msgctxt "medium_format"
 msgid "Minimax DVD"
-msgstr ""
+msgstr "Minimax DVD"
 
 #: DB:medium_format/name:170
 msgctxt "medium_format"
 msgid "Minimax DVD-Audio"
-msgstr ""
+msgstr "Minimax DVD-Audio"
 
 #: DB:medium_format/name:171
 msgctxt "medium_format"
 msgid "Minimax DVD-Video"
-msgstr ""
+msgstr "Minimax DVD-Video"
 
 #: DB:work_attribute_type_allowed_value/value:644
 msgctxt "work_attribute_type_allowed_value"
@@ -5753,12 +6075,12 @@ msgstr ""
 #: DB:medium_format/name:129
 msgctxt "medium_format"
 msgid "Mixed Mode CD"
-msgstr ""
+msgstr "Mixed Mode CD"
 
 #: DB:release_group_secondary_type/name:9
 msgctxt "release_group_secondary_type"
 msgid "Mixtape/Street"
-msgstr ""
+msgstr "Микстејп/улично издање"
 
 #: DB:work_attribute_type_allowed_value/value:981
 msgctxt "work_attribute_type_allowed_value"
@@ -5828,7 +6150,7 @@ msgstr ""
 #: DB:work_type/name:9
 msgctxt "work_type"
 msgid "Motet"
-msgstr ""
+msgstr "Мотет"
 
 #: DB:work_attribute_type_allowed_value/value:746
 msgctxt "work_attribute_type_allowed_value"
@@ -5898,7 +6220,7 @@ msgstr ""
 #: DB:area_type/name:4
 msgctxt "area_type"
 msgid "Municipality"
-msgstr ""
+msgstr "Општина"
 
 #. name:Municipality
 #: DB:area_type/description:4
@@ -5908,6 +6230,9 @@ msgid ""
 "municipalities, often contain a single city and a few surrounding villages. "
 "Rural municipalities typically group several villages together."
 msgstr ""
+"Општина се користи за мале административне поделе које, у случају градских "
+"општина, често садрже један град и неколико околних села. Руралне општине "
+"обично групишу неколико села."
 
 #: DB:work_attribute_type_allowed_value/value:645
 msgctxt "work_attribute_type_allowed_value"
@@ -5922,7 +6247,7 @@ msgstr ""
 #: DB:work_type/name:29
 msgctxt "work_type"
 msgid "Musical"
-msgstr ""
+msgstr "Мјузикл"
 
 #. name:Musical
 #: DB:work_type/description:29
@@ -5931,6 +6256,8 @@ msgid ""
 "Musical theatre is a form of theatrical performance that combines songs, "
 "spoken dialogue, acting, and dance."
 msgstr ""
+"Мјузика је облик сценског извођења које комбинује песме, говорне дијалоге, "
+"глуму и плес."
 
 #: DB:work_attribute_type_allowed_value/value:748
 msgctxt "work_attribute_type_allowed_value"
@@ -5940,7 +6267,7 @@ msgstr ""
 #: DB:work_attribute_type/name:12
 msgctxt "work_attribute_type"
 msgid "MÜST ID"
-msgstr ""
+msgstr "MÜST ИД"
 
 #: DB:work_attribute_type_allowed_value/value:463
 msgctxt "work_attribute_type_allowed_value"
@@ -6090,7 +6417,7 @@ msgstr ""
 #: DB:work_attribute_type/name:59
 msgctxt "work_attribute_type"
 msgid "NICAUTOR ID"
-msgstr ""
+msgstr "NICAUTOR ИД"
 
 #: DB:work_attribute_type_allowed_value/value:647
 msgctxt "work_attribute_type_allowed_value"
@@ -6270,7 +6597,7 @@ msgstr ""
 #: DB:work_attribute_type/name:33
 msgctxt "work_attribute_type"
 msgid "NexTone ID"
-msgstr ""
+msgstr "NexTone ИД"
 
 #: DB:work_attribute_type_allowed_value/value:471
 msgctxt "work_attribute_type_allowed_value"
@@ -6365,23 +6692,23 @@ msgstr ""
 #: DB:gender/name:5
 msgctxt "gender"
 msgid "Non-binary"
-msgstr ""
+msgstr "Небинарни"
 
 #. name:Spokenword
 #: DB:release_group_secondary_type/description:3
 msgctxt "release_group_secondary_type"
 msgid "Non-music spoken word releases."
-msgstr ""
+msgstr "Говорна издања без музике."
 
 #: DB:release_packaging/name:7
 msgctxt "release_packaging"
 msgid "None"
-msgstr ""
+msgstr "Ништа"
 
 #: DB:gender/name:4
 msgctxt "gender"
 msgid "Not applicable"
-msgstr ""
+msgstr "Није примењив"
 
 #: DB:work_attribute_type_allowed_value/value:491
 msgctxt "work_attribute_type_allowed_value"
@@ -6456,17 +6783,17 @@ msgstr ""
 #: DB:work_attribute_type/name:25
 msgctxt "work_attribute_type"
 msgid "OSA ID"
-msgstr ""
+msgstr "OSA ИД"
 
 #: DB:cover_art_archive.art_type/name:5
 msgctxt "cover_art_type"
 msgid "Obi"
-msgstr ""
+msgstr "Оби"
 
 #: DB:release_status/name:1
 msgctxt "release_status"
 msgid "Official"
-msgstr ""
+msgstr "Званично"
 
 #. name:3" Vinyl
 #: DB:medium_format/description:207
@@ -6476,86 +6803,89 @@ msgid ""
 "originally developed in Japan and now mostly found as a Record Store Day "
 "curiosity."
 msgstr ""
+"Једностране 3-инчне винил плоче које се пуштају посебним грамофонима; "
+"оригинално је развијен у Јапану и сада се углавном налази као занимљивост за "
+"Дан продавница плоча."
 
 #: DB:work_type/name:10
 msgctxt "work_type"
 msgid "Opera"
-msgstr ""
+msgstr "Опера"
 
 #: DB:work_type/name:24
 msgctxt "work_type"
 msgid "Operetta"
-msgstr ""
+msgstr "Оперета"
 
 #: DB:work_type/name:11
 msgctxt "work_type"
 msgid "Oratorio"
-msgstr ""
+msgstr "Ораторијум"
 
 #: DB:artist_type/name:5
 msgctxt "artist_type"
 msgid "Orchestra"
-msgstr ""
+msgstr "Оркестар"
 
 #: DB:label_type/name:4
 msgctxt "label_type"
 msgid "Original Production"
-msgstr ""
+msgstr "Оригинална продукција"
 
 #: DB:artist_type/name:3
 msgctxt "artist_type"
 msgid "Other"
-msgstr ""
+msgstr "Остало"
 
 #: DB:cover_art_archive.art_type/name:8
 msgctxt "cover_art_type"
 msgid "Other"
-msgstr ""
+msgstr "Остало"
 
 #: DB:gender/name:3
 msgctxt "gender"
 msgid "Other"
-msgstr ""
+msgstr "Остало"
 
 #: DB:medium_format/name:13
 msgctxt "medium_format"
 msgid "Other"
-msgstr ""
+msgstr "Остало"
 
 #: DB:place_type/name:3
 msgctxt "place_type"
 msgid "Other"
-msgstr ""
+msgstr "Остало"
 
 #: DB:release_group_primary_type/name:11
 msgctxt "release_group_primary_type"
 msgid "Other"
-msgstr ""
+msgstr "Остало"
 
 #: DB:release_packaging/name:5
 msgctxt "release_packaging"
 msgid "Other"
-msgstr ""
+msgstr "Остало"
 
 #: DB:instrument_type/name:5
 msgctxt "instrument_type"
 msgid "Other instrument"
-msgstr ""
+msgstr "Други инструмент"
 
 #: DB:work_type/name:12
 msgctxt "work_type"
 msgid "Overture"
-msgstr ""
+msgstr "Увертира"
 
 #: DB:editor_collection_type/name:2
 msgctxt "collection_type"
 msgid "Owned music"
-msgstr ""
+msgstr "Mузика у власништву"
 
 #: DB:editor_collection_type/name:17
 msgctxt "collection_type"
 msgid "Owned recordings"
-msgstr ""
+msgstr "Снимци у власништву"
 
 #: DB:work_attribute_type_allowed_value/value:762
 msgctxt "work_attribute_type_allowed_value"
@@ -6570,7 +6900,7 @@ msgstr ""
 #: DB:work_attribute_type/name:34
 msgctxt "work_attribute_type"
 msgid "PRS tune code"
-msgstr ""
+msgstr "PRS кôд песме"
 
 #: DB:work_attribute_type_allowed_value/value:993
 msgctxt "work_attribute_type_allowed_value"
@@ -6605,17 +6935,17 @@ msgstr ""
 #: DB:place_type/name:9
 msgctxt "place_type"
 msgid "Park"
-msgstr ""
+msgstr "Парк"
 
 #: DB:work_type/name:13
 msgctxt "work_type"
 msgid "Partita"
-msgstr ""
+msgstr "Партита"
 
 #: DB:medium_format/name:58
 msgctxt "medium_format"
 msgid "Pathé disc"
-msgstr ""
+msgstr "Патеова плоча"
 
 #: DB:work_attribute_type_allowed_value/value:995
 msgctxt "work_attribute_type_allowed_value"
@@ -6651,7 +6981,7 @@ msgstr ""
 #: DB:instrument_type/name:3
 msgctxt "instrument_type"
 msgid "Percussion instrument"
-msgstr ""
+msgstr "Ударачки инструмент"
 
 #: DB:work_attribute_type_allowed_value/value:496
 msgctxt "work_attribute_type_allowed_value"
@@ -6661,7 +6991,7 @@ msgstr ""
 #: DB:artist_type/name:1
 msgctxt "artist_type"
 msgid "Person"
-msgstr ""
+msgstr "Особа"
 
 #: DB:work_attribute_type_allowed_value/value:497
 msgctxt "work_attribute_type_allowed_value"
@@ -6686,58 +7016,58 @@ msgstr ""
 #: DB:medium_format/name:73
 msgctxt "medium_format"
 msgid "Phonograph record"
-msgstr ""
+msgstr "Грамофонска плоча"
 
 #: DB:medium_format/name:15
 msgctxt "medium_format"
 msgid "Piano Roll"
-msgstr ""
+msgstr "Клавирска ролна"
 
 #: DB:editor_collection_type/name:11
 msgctxt "collection_type"
 msgid "Place collection"
-msgstr ""
+msgstr "Колекција места"
 
 #: DB:place_alias_type/name:1
 msgctxt "alias_type"
 msgid "Place name"
-msgstr ""
+msgstr "Назив места"
 
 #. name:Slidepack
 #: DB:release_packaging/description:20
 msgctxt "release_packaging"
 msgid "Plastic CD tray inside a cardboard slipcover"
-msgstr ""
+msgstr "Пластично лежиште за CD унутар картонског омота"
 
 #: DB:release_packaging/name:18
 msgctxt "release_packaging"
 msgid "Plastic Sleeve"
-msgstr ""
+msgstr "Пластични омот"
 
 #: DB:work_type/name:28
 msgctxt "work_type"
 msgid "Play"
-msgstr ""
+msgstr "Драма"
 
 #: DB:medium_format/name:74
 msgctxt "medium_format"
 msgid "PlayTape"
-msgstr ""
+msgstr "PlayTape"
 
 #: DB:medium_format/name:45
 msgctxt "medium_format"
 msgid "Playbutton"
-msgstr ""
+msgstr "Playbutton"
 
 #: DB:series_type/name:80
 msgctxt "series_type"
 msgid "Podcast"
-msgstr ""
+msgstr "Подкаст"
 
 #: DB:work_type/name:21
 msgctxt "work_type"
 msgid "Poem"
-msgstr ""
+msgstr "Поема"
 
 #: DB:work_attribute_type_allowed_value/value:655
 msgctxt "work_attribute_type_allowed_value"
@@ -6747,12 +7077,12 @@ msgstr ""
 #: DB:cover_art_archive.art_type/name:11
 msgctxt "cover_art_type"
 msgid "Poster"
-msgstr ""
+msgstr "Постер"
 
 #: DB:event_art_archive.art_type/name:1
 msgctxt "event_art_type"
 msgid "Poster"
-msgstr ""
+msgstr "Постер"
 
 #: DB:work_attribute_type_allowed_value/value:998
 msgctxt "work_attribute_type_allowed_value"
@@ -6762,22 +7092,22 @@ msgstr ""
 #: DB:place_type/name:8
 msgctxt "place_type"
 msgid "Pressing plant"
-msgstr ""
+msgstr "Фабрика за пресовање"
 
 #: DB:label_type/name:3
 msgctxt "label_type"
 msgid "Production"
-msgstr ""
+msgstr "Продукција"
 
 #: DB:event_art_archive.art_type/name:11
 msgctxt "event_art_type"
 msgid "Program"
-msgstr ""
+msgstr "Програм"
 
 #: DB:release_status/name:2
 msgctxt "release_status"
 msgid "Promotion"
-msgstr ""
+msgstr "Промоција"
 
 #. name:Mixtape/Street
 #: DB:release_group_secondary_type/description:9
@@ -6796,21 +7126,33 @@ msgid ""
 "are distinct from demos in that they are designed for release directly to "
 "the public and fans; not to labels."
 msgstr ""
+"По природи промоционални (али не обавезно и бесплатни), уметници често "
+"објављују миктејпове и уличне албуме да би промовисали нове уметнике, или "
+"долазеће студијске албуме познатих извођача. Понекада се користе и да задрже "
+"пажњу фанова у паузи између студијских издања и најчешћи су у реп & хип хоп "
+"жанровима. Издавачка кућа уметника их често не одобрава, могу да им "
+"недостају исправни размаци између семплова и песама и доста варирају у "
+"погледу квалитета продукције и снимања. Мада микстејпове обично миксују DJ-"
+"еви, они се разликују од комерцијалних DJ-миксева (који се обично сматрају "
+"за компилације) и дефинише их постојање веће количне новог материјала, "
+"укључујући и оригиналну продукцију или оригиналне вокале преко инструментала "
+"осталих уметника. Од демоа се разликују по томе што су дизајнирани за "
+"директно објављивање публици и фановима; а не издавачким кућама."
 
 #: DB:work_type/name:23
 msgctxt "work_type"
 msgid "Prose"
-msgstr ""
+msgstr "Проза"
 
 #: DB:release_status/name:4
 msgctxt "release_status"
 msgid "Pseudo-Release"
-msgstr ""
+msgstr "Псеудоиздање"
 
 #: DB:label_type/name:7
 msgctxt "label_type"
 msgid "Publisher"
-msgstr ""
+msgstr "Издавач"
 
 #: DB:work_attribute_type_allowed_value/value:999
 msgctxt "work_attribute_type_allowed_value"
@@ -6866,12 +7208,12 @@ msgstr ""
 #: DB:work_type/name:14
 msgctxt "work_type"
 msgid "Quartet"
-msgstr ""
+msgstr "Квартет"
 
 #: DB:medium_format/name:208
 msgctxt "medium_format"
 msgid "ROM cartridge"
-msgstr ""
+msgstr "ROM кертриџ"
 
 #: DB:work_attribute_type_allowed_value/value:500
 msgctxt "work_attribute_type_allowed_value"
@@ -6981,37 +7323,37 @@ msgstr ""
 #: DB:cover_art_archive.art_type/name:14
 msgctxt "cover_art_type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "Сирови/неуређени"
 
 #: DB:event_art_archive.art_type/name:9
 msgctxt "event_art_type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "Сирови/неуређени"
 
 #: DB:series_type/name:48
 msgctxt "series_type"
 msgid "Recording award"
-msgstr ""
+msgstr "Награда за снимак"
 
 #: DB:editor_collection_type/name:12
 msgctxt "collection_type"
 msgid "Recording collection"
-msgstr ""
+msgstr "Колекција снимака"
 
 #: DB:recording_alias_type/name:1
 msgctxt "alias_type"
 msgid "Recording name"
-msgstr ""
+msgstr "Назив снимка"
 
 #: DB:series_type/name:3
 msgctxt "series_type"
 msgid "Recording series"
-msgstr ""
+msgstr "Серија снимака"
 
 #: DB:medium_format/name:10
 msgctxt "medium_format"
 msgid "Reel-to-reel"
-msgstr ""
+msgstr "Магнетофонска трака"
 
 #: DB:work_attribute_type_allowed_value/value:514
 msgctxt "work_attribute_type_allowed_value"
@@ -7021,7 +7363,7 @@ msgstr ""
 #: DB:label_type/name:6
 msgctxt "label_type"
 msgid "Reissue Production"
-msgstr ""
+msgstr "Продукција реиздања"
 
 #: DB:work_attribute_type_allowed_value/value:515
 msgctxt "work_attribute_type_allowed_value"
@@ -7031,42 +7373,42 @@ msgstr ""
 #: DB:editor_collection_type/name:1
 msgctxt "collection_type"
 msgid "Release collection"
-msgstr ""
+msgstr "Колекција издања"
 
 #: DB:series_type/name:47
 msgctxt "series_type"
 msgid "Release group award"
-msgstr ""
+msgstr "Награда за групу издања"
 
 #: DB:editor_collection_type/name:13
 msgctxt "collection_type"
 msgid "Release group collection"
-msgstr ""
+msgstr "Колекција групе издања"
 
 #: DB:release_group_alias_type/name:1
 msgctxt "alias_type"
 msgid "Release group name"
-msgstr ""
+msgstr "Назив групе издања"
 
 #: DB:series_type/name:1
 msgctxt "series_type"
 msgid "Release group series"
-msgstr ""
+msgstr "Серија групе издања"
 
 #: DB:release_alias_type/name:1
 msgctxt "alias_type"
 msgid "Release name"
-msgstr ""
+msgstr "Назив издања"
 
 #: DB:series_type/name:2
 msgctxt "series_type"
 msgid "Release series"
-msgstr ""
+msgstr "Серија издања"
 
 #: DB:place_type/name:6
 msgctxt "place_type"
 msgid "Religious building"
-msgstr ""
+msgstr "Сакрални објекат"
 
 #: DB:work_attribute_type_allowed_value/value:765
 msgctxt "work_attribute_type_allowed_value"
@@ -7076,7 +7418,7 @@ msgstr ""
 #: DB:release_group_secondary_type/name:7
 msgctxt "release_group_secondary_type"
 msgid "Remix"
-msgstr ""
+msgstr "Ремикс"
 
 #: DB:work_attribute_type_allowed_value/value:516
 msgctxt "work_attribute_type_allowed_value"
@@ -7086,7 +7428,7 @@ msgstr ""
 #: DB:series_type/name:12
 msgctxt "series_type"
 msgid "Residency"
-msgstr ""
+msgstr "Резиденција"
 
 #: DB:work_attribute_type_allowed_value/value:517
 msgctxt "work_attribute_type_allowed_value"
@@ -7101,7 +7443,7 @@ msgstr ""
 #: DB:label_type/name:8
 msgctxt "label_type"
 msgid "Rights Society"
-msgstr ""
+msgstr "Друштво ауторских права"
 
 #: DB:work_attribute_type_allowed_value/value:222
 msgctxt "work_attribute_type_allowed_value"
@@ -7121,7 +7463,7 @@ msgstr ""
 #: DB:series_type/name:9
 msgctxt "series_type"
 msgid "Run"
-msgstr ""
+msgstr "Низ"
 
 #: DB:work_attribute_type_allowed_value/value:521
 msgctxt "work_attribute_type_allowed_value"
@@ -7222,167 +7564,167 @@ msgstr ""
 #: DB:work_attribute_type/name:28
 msgctxt "work_attribute_type"
 msgid "SABAM ID"
-msgstr ""
+msgstr "SABAM ИД"
 
 #: DB:medium_format/name:3
 msgctxt "medium_format"
 msgid "SACD"
-msgstr ""
+msgstr "SACD"
 
 #: DB:medium_format/name:84
 msgctxt "medium_format"
 msgid "SACD (2 channels)"
-msgstr ""
+msgstr "SACD (2 канала)"
 
 #: DB:medium_format/name:85
 msgctxt "medium_format"
 msgid "SACD (multichannel)"
-msgstr ""
+msgstr "SACD (вишеканални)"
 
 #: DB:work_attribute_type/name:21
 msgctxt "work_attribute_type"
 msgid "SACEM ID"
-msgstr ""
+msgstr "SACEM ИД"
 
 #: DB:work_attribute_type/name:56
 msgctxt "work_attribute_type"
 msgid "SACIM ID"
-msgstr ""
+msgstr "SACIM ИД"
 
 #: DB:work_attribute_type/name:27
 msgctxt "work_attribute_type"
 msgid "SACM ID"
-msgstr ""
+msgstr "SACM ИД"
 
 #: DB:work_attribute_type/name:42
 msgctxt "work_attribute_type"
 msgid "SACVEN ID"
-msgstr ""
+msgstr "SACVEN ИД"
 
 #: DB:work_attribute_type/name:24
 msgctxt "work_attribute_type"
 msgid "SADAIC ID"
-msgstr ""
+msgstr "SADAIC ИД"
 
 #: DB:work_attribute_type/name:68
 msgctxt "work_attribute_type"
 msgid "SAMRO ID"
-msgstr ""
+msgstr "SAMRO ИД"
 
 #: DB:work_attribute_type/name:40
 msgctxt "work_attribute_type"
 msgid "SAYCE ID"
-msgstr ""
+msgstr "SAYCE ИД"
 
 #: DB:work_attribute_type/name:39
 msgctxt "work_attribute_type"
 msgid "SAYCO ID"
-msgstr ""
+msgstr "SAYCO ИД"
 
 #: DB:work_attribute_type/name:140
 msgctxt "work_attribute_type"
 msgid "SAZAS ID"
-msgstr ""
+msgstr "SAZAS ИД"
 
 #: DB:work_attribute_type/name:173
 msgctxt "work_attribute_type"
 msgid "SCD ID"
-msgstr ""
+msgstr "SCD ИД"
 
 #: DB:medium_format/name:62
 msgctxt "medium_format"
 msgid "SD Card"
-msgstr ""
+msgstr "SD картица"
 
 #: DB:work_attribute_type/name:8
 msgctxt "work_attribute_type"
 msgid "SESAC ID"
-msgstr ""
+msgstr "SESAC ИД"
 
 #: DB:work_attribute_type/name:60
 msgctxt "work_attribute_type"
 msgid "SGACEDOM ID"
-msgstr ""
+msgstr "SGACEDOM ИД"
 
 #: DB:work_attribute_type/name:20
 msgctxt "work_attribute_type"
 msgid "SGAE ID"
-msgstr ""
+msgstr "SGAE ИД"
 
 #: DB:medium_format/name:36
 msgctxt "medium_format"
 msgid "SHM-CD"
-msgstr ""
+msgstr "SHM-CD"
 
 #: DB:medium_format/name:57
 msgctxt "medium_format"
 msgid "SHM-SACD"
-msgstr ""
+msgstr "SHM-SACD"
 
 #: DB:medium_format/name:89
 msgctxt "medium_format"
 msgid "SHM-SACD (2 channels)"
-msgstr ""
+msgstr "SHM-SACD (2 канала)"
 
 #: DB:medium_format/name:88
 msgctxt "medium_format"
 msgid "SHM-SACD (multichannel)"
-msgstr ""
+msgstr "SHM-SACD (вишеканални)"
 
 #: DB:work_attribute_type/name:36
 msgctxt "work_attribute_type"
 msgid "SIAE ID"
-msgstr ""
+msgstr "SIAE ИД"
 
 #: DB:work_attribute_type/name:61
 msgctxt "work_attribute_type"
 msgid "SOBODAYCOM ID"
-msgstr ""
+msgstr "SOBODAYCOM ИД"
 
 #: DB:work_attribute_type/name:10
 msgctxt "work_attribute_type"
 msgid "SOCAN ID"
-msgstr ""
+msgstr "SOCAN ИД"
 
 #: DB:work_attribute_type/name:53
 msgctxt "work_attribute_type"
 msgid "SODRAC ID"
-msgstr ""
+msgstr "SODRAC ИД"
 
 #: DB:work_attribute_type/name:213
 msgctxt "work_attribute_type"
 msgid "SOKOJ ID"
-msgstr ""
+msgstr "SOKOJ ИД"
 
 #: DB:work_attribute_type/name:35
 msgctxt "work_attribute_type"
 msgid "SPA ID"
-msgstr ""
+msgstr "SPA ИД"
 
 #: DB:work_attribute_type/name:62
 msgctxt "work_attribute_type"
 msgid "SPAC ID"
-msgstr ""
+msgstr "SPAC ИД"
 
 #: DB:work_attribute_type/name:54
 msgctxt "work_attribute_type"
 msgid "STEF ID"
-msgstr ""
+msgstr "STEF ИД"
 
 #: DB:work_attribute_type/name:50
 msgctxt "work_attribute_type"
 msgid "STIM ID"
-msgstr ""
+msgstr "STIM ИД"
 
 #: DB:work_attribute_type/name:18
 msgctxt "work_attribute_type"
 msgid "SUISA ID"
-msgstr ""
+msgstr "SUISA ИД"
 
 #: DB:medium_format/name:23
 msgctxt "medium_format"
 msgid "SVCD"
-msgstr ""
+msgstr "SVCD"
 
 #: DB:work_attribute_type_allowed_value/value:522
 msgctxt "work_attribute_type_allowed_value"
@@ -7498,7 +7840,7 @@ msgstr ""
 #: DB:event_art_archive.art_type/name:5
 msgctxt "event_art_type"
 msgid "Schedule"
-msgstr ""
+msgstr "Распоред"
 
 #: DB:artist_alias_type/name:3 DB:label_alias_type/name:2
 #: DB:place_alias_type/name:2 DB:recording_alias_type/name:2
@@ -7508,7 +7850,7 @@ msgstr ""
 #: DB:event_alias_type/name:2
 msgctxt "alias_type"
 msgid "Search hint"
-msgstr ""
+msgstr "Савет за претрагу"
 
 #: DB:work_attribute_type_allowed_value/value:528
 msgctxt "work_attribute_type_allowed_value"
@@ -7568,27 +7910,27 @@ msgstr ""
 #: DB:series_type/name:17
 msgctxt "series_type"
 msgid "Series award"
-msgstr ""
+msgstr "Серија награде"
 
 #: DB:editor_collection_type/name:14
 msgctxt "collection_type"
 msgid "Series collection"
-msgstr ""
+msgstr "Колекција серија"
 
 #: DB:series_alias_type/name:1
 msgctxt "alias_type"
 msgid "Series name"
-msgstr ""
+msgstr "Назив серије"
 
 #: DB:series_type/name:16
 msgctxt "series_type"
 msgid "Series series"
-msgstr ""
+msgstr "Серија серија"
 
 #: DB:event_art_archive.art_type/name:3
 msgctxt "event_art_type"
 msgid "Setlist"
-msgstr ""
+msgstr "Сет-листа"
 
 #: DB:work_attribute_type_allowed_value/value:663
 msgctxt "work_attribute_type_allowed_value"
@@ -7598,7 +7940,7 @@ msgstr ""
 #: DB:medium_format/name:53
 msgctxt "medium_format"
 msgid "Shellac"
-msgstr ""
+msgstr "Шелак"
 
 #. name:Shellac
 #: DB:medium_format/description:53
@@ -7607,6 +7949,8 @@ msgid ""
 "Shellac records were the most predominant type of gramophone record during "
 "the first half of the 20th century."
 msgstr ""
+"Шелак плоче су биле најчешћи тип грамофонских прлоча током прве половине "
+"двадесетог века."
 
 #: DB:work_attribute_type_allowed_value/value:236
 msgctxt "work_attribute_type_allowed_value"
@@ -7662,27 +8006,27 @@ msgstr ""
 #: DB:release_packaging/name:20
 msgctxt "release_packaging"
 msgid "Slidepack"
-msgstr ""
+msgstr "Слајдпак"
 
 #: DB:release_packaging/name:2
 msgctxt "release_packaging"
 msgid "Slim Jewel Case"
-msgstr ""
+msgstr "Танка пластична кутија"
 
 #: DB:release_packaging/name:122
 msgctxt "release_packaging"
 msgid "Slipcase"
-msgstr ""
+msgstr "Заштитна картонска навлака"
 
 #: DB:release_packaging/name:11
 msgctxt "release_packaging"
 msgid "Snap Case"
-msgstr ""
+msgstr "Картонско-пластична кутија са копчом"
 
 #: DB:release_packaging/name:21
 msgctxt "release_packaging"
 msgid "SnapPack"
-msgstr ""
+msgstr "Снеп-пак"
 
 #: DB:work_attribute_type_allowed_value/value:771
 msgctxt "work_attribute_type_allowed_value"
@@ -7692,17 +8036,17 @@ msgstr ""
 #: DB:work_type/name:5
 msgctxt "work_type"
 msgid "Sonata"
-msgstr ""
+msgstr "Соната"
 
 #: DB:work_type/name:17
 msgctxt "work_type"
 msgid "Song"
-msgstr ""
+msgstr "Песма"
 
 #: DB:work_type/name:15
 msgctxt "work_type"
 msgid "Song-cycle"
-msgstr ""
+msgstr "Циклус песама"
 
 #. name:Automatic
 #: DB:series_ordering_type/description:1
@@ -7711,61 +8055,63 @@ msgid ""
 "Sorts the items in the series automatically by their number attributes, "
 "using a natural sort order."
 msgstr ""
+"Сортира ставке у серији аутоматски према њиховим атрибутима броја, користећи "
+"природан редослед сортирања."
 
 #: DB:work_attribute_type/name:208
 msgctxt "work_attribute_type"
 msgid "Soundreef ID"
-msgstr ""
+msgstr "Soundreef ИД"
 
 #: DB:release_group_secondary_type/name:2
 msgctxt "release_group_secondary_type"
 msgid "Soundtrack"
-msgstr ""
+msgstr "Саундтрек"
 
 #: DB:work_type/name:22
 msgctxt "work_type"
 msgid "Soundtrack"
-msgstr ""
+msgstr "Саундтрек"
 
 #: DB:cover_art_archive.art_type/name:6
 msgctxt "cover_art_type"
 msgid "Spine"
-msgstr ""
+msgstr "Рикна"
 
 #: DB:release_group_secondary_type/name:3
 msgctxt "release_group_secondary_type"
 msgid "Spokenword"
-msgstr ""
+msgstr "Говорни запис"
 
 #: DB:place_type/name:4
 msgctxt "place_type"
 msgid "Stadium"
-msgstr ""
+msgstr "Стадион"
 
 #: DB:event_type/name:6
 msgctxt "event_type"
 msgid "Stage performance"
-msgstr ""
+msgstr "Сценско извођење"
 
 #: DB:cover_art_archive.art_type/name:10
 msgctxt "cover_art_type"
 msgid "Sticker"
-msgstr ""
+msgstr "Налепница"
 
 #: DB:instrument_type/name:2
 msgctxt "instrument_type"
 msgid "String instrument"
-msgstr ""
+msgstr "Жичани инструмент"
 
 #: DB:place_type/name:1
 msgctxt "place_type"
 msgid "Studio"
-msgstr ""
+msgstr "Студио"
 
 #: DB:area_type/name:2
 msgctxt "area_type"
 msgid "Subdivision"
-msgstr ""
+msgstr "Потподела"
 
 #. name:Subdivision
 #: DB:area_type/description:2
@@ -7775,6 +8121,9 @@ msgid ""
 "California, Ontario, Okinawa. These are considered when displaying the "
 "parent areas for a given area."
 msgstr ""
+"Потподела се користи за главне административне поделе земље, нпр. "
+"Калифорнија, Онтарио, Окинава. Оне се узимају у обзир када се приказују "
+"родитељске области за дату област."
 
 #: DB:work_attribute_type_allowed_value/value:244
 msgctxt "work_attribute_type_allowed_value"
@@ -7794,7 +8143,7 @@ msgstr ""
 #: DB:work_type/name:6
 msgctxt "work_type"
 msgid "Suite"
-msgstr ""
+msgstr "Свита"
 
 #: DB:work_attribute_type_allowed_value/value:534
 msgctxt "work_attribute_type_allowed_value"
@@ -7849,7 +8198,7 @@ msgstr ""
 #: DB:release_packaging/name:16
 msgctxt "release_packaging"
 msgid "Super Jewel Box"
-msgstr ""
+msgstr "Super Jewel Box"
 
 #: DB:work_attribute_type_allowed_value/value:1037
 msgctxt "work_attribute_type_allowed_value"
@@ -7899,12 +8248,12 @@ msgstr ""
 #: DB:work_type/name:18
 msgctxt "work_type"
 msgid "Symphonic poem"
-msgstr ""
+msgstr "Симфонијска поема"
 
 #: DB:work_type/name:16
 msgctxt "work_type"
 msgid "Symphony"
-msgstr ""
+msgstr "Симфонија"
 
 #: DB:work_attribute_type_allowed_value/value:547
 msgctxt "work_attribute_type_allowed_value"
@@ -7989,12 +8338,12 @@ msgstr ""
 #: DB:work_attribute_type/name:66
 msgctxt "work_attribute_type"
 msgid "TEOSTO ID"
-msgstr ""
+msgstr "TEOSTO ИД"
 
 #: DB:work_attribute_type/name:67
 msgctxt "work_attribute_type"
 msgid "TONO ID"
-msgstr ""
+msgstr "TONO ИД"
 
 #: DB:work_attribute_type_allowed_value/value:573
 msgctxt "work_attribute_type_allowed_value"
@@ -8054,7 +8403,7 @@ msgstr ""
 #: DB:medium_format/name:90
 msgctxt "medium_format"
 msgid "Tefifon"
-msgstr ""
+msgstr "Tefifon"
 
 #: DB:work_attribute_type_allowed_value/value:774
 msgctxt "work_attribute_type_allowed_value"
@@ -8103,6 +8452,7 @@ msgid ""
 "The CD layer of a DVDplus. The DVD layer should be added as a separate "
 "medium."
 msgstr ""
+"CD слој DVDplus диска. DVD слој би требало да се дода као посебни носач."
 
 #. name:DualDisc (CD side)
 #: DB:medium_format/description:67
@@ -8111,6 +8461,7 @@ msgid ""
 "The CD layer of a DualDisc. The DVD layer should be added as a separate "
 "medium."
 msgstr ""
+"CD слој DualDisc диска. DVD слој би требало да се дода као посебни носач."
 
 #. name:Hybrid SACD (CD layer)
 #: DB:medium_format/description:63
@@ -8119,6 +8470,8 @@ msgid ""
 "The CD layer of a hybrid SACD. The SACD layer should be added as a separate "
 "medium."
 msgstr ""
+"CD слој хибридног SACD диска. SACD слој би требало да се дода као посебни "
+"носач."
 
 #. name:VinylDisc (CD side)
 #: DB:medium_format/description:82
@@ -8127,6 +8480,8 @@ msgid ""
 "The CD side of a vinyl + CD VinylDisc. The vinyl side should be added as a "
 "separate medium."
 msgstr ""
+"CD страна винил + CD VinylDisc диска. Винил страна би требало да се дода као "
+"посебни носач."
 
 #. name:CED
 #: DB:medium_format/description:60
@@ -8137,6 +8492,10 @@ msgid ""
 "TV set using a special needle and high-density groove system similar to "
 "phonograph records."
 msgstr ""
+"Капацитивни електронски диск (CED) је аналогни систем за репродукцију видео "
+"дискова који је развила фирма RCA, у којем су видео и аудио могли да се "
+"пуштају на телевизору употребом посебне игле и система бразде високе "
+"густине, сличне грамофонским плочама."
 
 #. name:DVDplus (DVD-Audio side)
 #: DB:medium_format/description:68
@@ -8145,6 +8504,8 @@ msgid ""
 "The DVD (audio) layer of a DVDplus. The CD layer should be added as a "
 "separate medium."
 msgstr ""
+"DVD (аудио) слој DVDplus диска. CD слој би требало да се дода као посебан "
+"носач."
 
 #. name:DualDisc (DVD-Audio side)
 #: DB:medium_format/description:65
@@ -8153,6 +8514,8 @@ msgid ""
 "The DVD (audio) layer of a DualDisc. The CD layer should be added as a "
 "separate medium."
 msgstr ""
+"DVD (аудио) слој DualDisc диска. CD слој би требало да се дода као посебан "
+"носач."
 
 #. name:DVDplus (DVD-Video side)
 #: DB:medium_format/description:69
@@ -8161,6 +8524,8 @@ msgid ""
 "The DVD (video) layer of a DVDplus. The CD layer should be added as a "
 "separate medium."
 msgstr ""
+"DVD (видео) слој DVDplus диска. CD слој би требало да се дода као посебан "
+"носач."
 
 #. name:DualDisc (DVD-Video side)
 #: DB:medium_format/description:66
@@ -8169,6 +8534,8 @@ msgid ""
 "The DVD (video) layer of a DualDisc. The CD layer should be added as a "
 "separate medium."
 msgstr ""
+"DVD (видео) слој DualDisc диска. CD слој би требало да се дода као посебан "
+"носач."
 
 #. name:DualDisc (DVD side)
 #: DB:medium_format/description:130
@@ -8178,6 +8545,9 @@ msgid ""
 "Audio or DVD-Video (or it includes both). The CD layer should be added as a "
 "separate medium."
 msgstr ""
+"DVD слој DualDisc диска, када није јасно да ли би требало да буде DVD-Audio "
+"или DVD-Video (или да укључи оба). CD слој би требало да се дода као посебан "
+"носач."
 
 #. name:VinylDisc (DVD side)
 #: DB:medium_format/description:80
@@ -8186,6 +8556,8 @@ msgid ""
 "The DVD side of a vinyl + DVD VinylDisc. The vinyl side should be added as a "
 "separate medium."
 msgstr ""
+"DVD страна винил + DVD VinylDisc диска. Винил страна би требало да се дода "
+"као посебан носач."
 
 #. name:Hybrid SACD (SACD layer)
 #: DB:medium_format/description:64
@@ -8194,6 +8566,8 @@ msgid ""
 "The SACD layer of a hybrid SACD. The CD layer should be added as a separate "
 "medium."
 msgstr ""
+"SACD слој хибридног SACD диска. CD слој би требало да се дода као посебни "
+"носач."
 
 #. name:Bottom
 #: DB:cover_art_archive.art_type/description:49
@@ -8203,6 +8577,9 @@ msgid ""
 "packaging options, the one perpendicular to and below front, back and "
 "spines)."
 msgstr ""
+"Дно кутије или сличног паковања (у случају најчешћих опција паковања са шест "
+"страница, она која је управна на предњу, задњу страну и рикну, и налази се "
+"испод њих)."
 
 #. name:Panel
 #: DB:cover_art_archive.art_type/description:81
@@ -8211,6 +8588,9 @@ msgid ""
 "The individual segments of a folded packaging, such as a gatefold cover, "
 "digipak or cassette inlay (don't use this for folded booklets nor posters)."
 msgstr ""
+"Појединачни сегменти савијеног паковања, као што је преклопни омот, дигипак "
+"или уметак за касету (немојте ово користити за пресавијене књижице нити "
+"постере)."
 
 #. name:Madrigal
 #: DB:work_type/description:7
@@ -8220,6 +8600,9 @@ msgid ""
 "form, it had no instrumental accompaniment, although accompaniment is much "
 "more common in later madrigals."
 msgstr ""
+"Мадригал је врста световне музичке композиције. У свом оригиналном облику, "
+"није имао инструменталну пратњу, мада је пратња доста честа у каснијим "
+"мадригалима."
 
 #. name:Operetta
 #: DB:work_type/description:24
@@ -8228,6 +8611,8 @@ msgid ""
 "The operetta is a genre of light opera, in terms both of music and subject "
 "matter. Operettas are generally short and include spoken parts."
 msgstr ""
+"Оперета је жанр лаке опере, и у погледу музичког и тематског садржаја. "
+"Оперете су обично кратке и имају говорне делове."
 
 #. name:Matrix/Runout
 #: DB:cover_art_archive.art_type/description:15
@@ -8237,6 +8622,9 @@ msgid ""
 "numbers. Usually found in the hub of a CD or the dead wax area of a vinyl "
 "record."
 msgstr ""
+"Део CD-а, плоче или другог носача звука који садрћи податке као што су "
+"бројеви матрице. Обично се налази на рубу CD-а или на неурезаном делу "
+"винилне плоче (тзв. dead wax)."
 
 #. name:Top
 #: DB:cover_art_archive.art_type/description:48
@@ -8246,12 +8634,15 @@ msgid ""
 "packaging options, the one perpendicular to and above front, back and "
 "spines)."
 msgstr ""
+"Гоењи део кутије или сличног паковања (у случају најчешћих опција паковања "
+"са шест страница, она која је управна на предњу, задњу и рикне, и налази се "
+"изнад њих)."
 
 #. name:Jewel Case
 #: DB:release_packaging/description:1
 msgctxt "release_packaging"
 msgid "The traditional CD case, made of hard, brittle plastic."
-msgstr ""
+msgstr "Традиционална CD кутија, направљена од чврсте, крте пластике."
 
 #. name:VinylDisc (Vinyl side)
 #: DB:medium_format/description:81
@@ -8260,6 +8651,8 @@ msgid ""
 "The vinyl side of a VinylDisc. The CD or DVD side should be added as a "
 "separate medium."
 msgstr ""
+"Винил страна VinylDisc диска. CD или DVD страна би требало да се дода као "
+"посебни носач."
 
 #. name:Choir
 #: DB:artist_type/description:6
@@ -8269,6 +8662,9 @@ msgid ""
 "singers). Smaller vocal ensembles and groupings that do not generally call "
 "themselves choirs are better entered as “Group”."
 msgstr ""
+"Ово означава хор (организовано, обично велику групу певача). Мањи вокални "
+"састави и груписања која у општем случају себе не називају хор би требало да "
+"се наведу као „Група“."
 
 #. name:Character
 #: DB:artist_type/description:4
@@ -8277,6 +8673,8 @@ msgid ""
 "This indicates an individual fictional character (whether a fictional "
 "person, animal or any other kind of character)."
 msgstr ""
+"Ово означава појединачног измишљеног лика (било да је у питању измишљена "
+"особа, животиња или било која врста лика)."
 
 #. name:Person
 #: DB:artist_type/description:1
@@ -8285,6 +8683,8 @@ msgid ""
 "This indicates an individual person, be it under its legal name (“John "
 "Lennon”), or a performance name (“Sting”)."
 msgstr ""
+"Ово означава појединачну особу, било по законском имену („Џон Ленон“), или "
+"сценско име („Стинг“)."
 
 #. name:Orchestra
 #: DB:artist_type/description:5
@@ -8295,6 +8695,9 @@ msgid ""
 "groupings that do not generally call themselves orchestras are better "
 "entered as “Group”."
 msgstr ""
+"Ово означава оркестар (оргаизовану, обично велику групу инструменталиста). "
+"Мањи ансамбли (као што су трија и квартети), као и груписања која себе "
+"обично не називају оркестрима би требало да се унесу као „Група“."
 
 #. name:Prose
 #: DB:work_type/description:23
@@ -8304,20 +8707,22 @@ msgid ""
 "relatively ordinary language without metrical structure (e.g. novels, short "
 "stories, essays...)."
 msgstr ""
+"Ово представља литерарна дела написана у прози, то јест, написана релативно "
+"обичним језиком, без метричке структуре (нпр. романи, кратке приче, есеји…)."
 
 #. name:SACD (2 channels)
 #: DB:medium_format/description:84
 msgctxt "medium_format"
 msgid ""
 "This represents the 2 channel (stereo/mono) table of contents on a SACD."
-msgstr ""
+msgstr "Ово представља двоканални (стерео/моно) садржај на SACD."
 
 #. name:SHM-SACD (2 channels)
 #: DB:medium_format/description:89
 msgctxt "medium_format"
 msgid ""
 "This represents the 2 channel (stereo/mono) table of contents on a SHM-SACD."
-msgstr ""
+msgstr "Ово представља двоканални (стерео/моно) садржај на SHM-SACD."
 
 #. name:Hybrid SACD (SACD layer, 2 channels)
 #: DB:medium_format/description:87
@@ -8326,18 +8731,20 @@ msgid ""
 "This represents the 2 channel (stereo/mono) table of contents on a hybrid "
 "SACD's SACD layer."
 msgstr ""
+"Ово представља двоканални (стерео/моно) садржај на SACD слоју хибридног SACD-"
+"а."
 
 #. name:SACD (multichannel)
 #: DB:medium_format/description:85
 msgctxt "medium_format"
 msgid "This represents the multichannel table of contents on a SACD."
-msgstr ""
+msgstr "Ово представља вишеканални садржај на SACD."
 
 #. name:SHM-SACD (multichannel)
 #: DB:medium_format/description:88
 msgctxt "medium_format"
 msgid "This represents the multichannel table of contents on a SHM-SACD."
-msgstr ""
+msgstr "Ово представља вишеканални садржај на SHM-SACD."
 
 #. name:Hybrid SACD (SACD layer, multichannel)
 #: DB:medium_format/description:86
@@ -8345,12 +8752,12 @@ msgctxt "medium_format"
 msgid ""
 "This represents the multichannel table of contents on a hybrid SACD's SACD "
 "layer."
-msgstr ""
+msgstr "Ово представља вишеканални садржај на SACD слоју SACD-а."
 
 #: DB:event_art_archive.art_type/name:2
 msgctxt "event_art_type"
 msgid "Ticket"
-msgstr ""
+msgstr "Карта"
 
 #: DB:work_attribute_type_allowed_value/value:1041
 msgctxt "work_attribute_type_allowed_value"
