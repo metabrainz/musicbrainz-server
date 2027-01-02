@@ -1,12 +1,13 @@
 #
 # Translators:
 # pXF <pxf@users.noreply.translations.metabrainz.org>, 2026.
+# BáthoryPéter <bathory86p@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-09-15 12:13+0000\n"
-"Last-Translator: pXF <pxf@users.noreply.translations.metabrainz.org>\n"
+"PO-Revision-Date: 2026-12-31 02:14+0000\n"
+"Last-Translator: BáthoryPéter <bathory86p@gmail.com>\n"
 "Language-Team: Hungarian <https://translations.metabrainz.org/projects/"
 "musicbrainz/statistics/hu/>\n"
 "Language: hu\n"
@@ -14,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: ../root/statistics/timeline.tt:19
 msgid "Add/remove lines:"
@@ -57,7 +58,7 @@ msgstr ""
 
 #: ../root/statistics/layout.tt:5
 msgid "Edits"
-msgstr ""
+msgstr "Szerkesztések"
 
 #: ../root/statistics/timeline.tt:30
 msgid "Exact values (items vs. day)"
@@ -89,7 +90,7 @@ msgstr ""
 
 #: ../root/statistics/layout.tt:5 ../root/statistics/Index.js:64
 msgid "Overview"
-msgstr ""
+msgstr "Áttekintés"
 
 #: ../root/statistics/timeline.tt:32
 msgid "Rate of change (average items/day vs. day)"
@@ -101,7 +102,7 @@ msgstr ""
 
 #: ../root/statistics/layout.tt:5
 msgid "Relationships"
-msgstr ""
+msgstr "Kapcsolatok"
 
 #: ../root/statistics/timeline.tt:18
 msgid "Reset:"
@@ -113,7 +114,7 @@ msgstr ""
 
 #: ../root/statistics/timeline.tt:27
 msgid "Timeline graph"
-msgstr ""
+msgstr "Idővonal-grafikon"
 
 #: ../root/statistics/timeline.tt:17
 msgid "Zoom:"
@@ -125,7 +126,7 @@ msgstr ""
 #: ../root/statistics/LanguagesScripts.js:46
 #: ../root/statistics/Relationships.js:93
 msgid "Last updated: {date}"
-msgstr ""
+msgstr "Utoljára frissítve: {date}"
 
 #: ../root/statistics/Countries.js:48 ../root/statistics/Editors.js:37
 #: ../root/statistics/Formats.js:48 ../root/statistics/LanguagesScripts.js:59
@@ -136,7 +137,7 @@ msgstr ""
 #: ../root/statistics/Countries.js:74 ../root/statistics/Formats.js:59
 #: ../root/statistics/LanguagesScripts.js:73
 msgid "Total"
-msgstr ""
+msgstr "Összesen"
 
 #: ../root/statistics/Countries.js:96
 msgid "Unknown country"
@@ -186,7 +187,7 @@ msgstr ""
 
 #: ../root/statistics/Editors.js:129 ../root/statistics/Editors.js:141
 msgid "Voter"
-msgstr ""
+msgstr "Szavazó"
 
 #: ../root/statistics/Editors.js:130
 msgid "Most active voters in the past week"
@@ -202,7 +203,7 @@ msgstr ""
 
 #: ../root/statistics/Editors.js:139
 msgid "Total votes"
-msgstr ""
+msgstr "Összes szavazat"
 
 #: ../root/statistics/Editors.js:142
 msgid "Top voters overall"
@@ -267,7 +268,7 @@ msgstr ""
 #: ../root/statistics/Images.js:164 ../root/statistics/Images.js:341
 #: ../root/statistics/Images.js:457 ../root/statistics/Images.js:506
 msgid "No type"
-msgstr ""
+msgstr "Nincs típus"
 
 #: ../root/statistics/Images.js:182
 msgid "By release status"
@@ -553,7 +554,7 @@ msgstr ""
 
 #: ../root/statistics/Index.js:637
 msgid "Secondary types"
-msgstr ""
+msgstr "Másodlagos típusok"
 
 #: ../root/statistics/Index.js:666
 msgctxt "release group secondary type"
@@ -578,7 +579,7 @@ msgstr ""
 #: ../root/statistics/Index.js:852 ../root/statistics/Index.js:876
 #: ../root/statistics/Index.js:906
 msgid "Types"
-msgstr ""
+msgstr "Típusok"
 
 #: ../root/statistics/Index.js:723
 msgctxt "label type"
@@ -596,7 +597,7 @@ msgstr ""
 
 #: ../root/statistics/Index.js:766
 msgid "Attributes"
-msgstr ""
+msgstr "Attribútumok"
 
 #: ../root/statistics/Index.js:785
 msgctxt "work attribute"
@@ -779,7 +780,7 @@ msgstr ""
 
 #: ../root/statistics/Index.js:1276
 msgid "Voted down"
-msgstr ""
+msgstr "Leszavazva"
 
 #: ../root/statistics/Index.js:1282
 msgid "Failed (dependency):"
@@ -811,7 +812,7 @@ msgstr ""
 
 #: ../root/statistics/LanguagesScripts.js:55
 msgid "Languages"
-msgstr ""
+msgstr "Nyelvek"
 
 #: ../root/statistics/LanguagesScripts.js:90
 msgid "Unknown language"
@@ -868,7 +869,7 @@ msgstr ""
 
 #: ../root/statistics/Relationships.js:128
 msgid "{type0}-{type1}"
-msgstr ""
+msgstr "{type0}–{type1}"
 
 #: ../root/statistics/Relationships.js:136
 msgid "{type0}-{type1} relationships:"
@@ -899,7 +900,7 @@ msgstr ""
 #: ../root/statistics/stats.js:27
 msgctxt "noun"
 msgid "Edit types"
-msgstr ""
+msgstr "Szerkesztéstípusok"
 
 #: ../root/statistics/stats.js:32
 msgid "Event types"
@@ -975,7 +976,7 @@ msgstr ""
 
 #: ../root/statistics/stats.js:49
 msgid "Work attributes"
-msgstr ""
+msgstr "Műattribútumok"
 
 #: ../root/statistics/stats.js:50
 msgid "Work languages"
@@ -1071,7 +1072,7 @@ msgstr ""
 
 #: ../root/statistics/stats.js:191
 msgid "Private collections"
-msgstr ""
+msgstr "Privát gyűjtemények"
 
 #: ../root/statistics/stats.js:196
 msgid "Public collections"
@@ -1079,11 +1080,11 @@ msgstr ""
 
 #: ../root/statistics/stats.js:201
 msgid "Area collections"
-msgstr ""
+msgstr "Területgyűjtemények"
 
 #: ../root/statistics/stats.js:206
 msgid "Artist collections"
-msgstr ""
+msgstr "Előadógyűjtemények"
 
 #: ../root/statistics/stats.js:211
 msgid "Collections of type Attending"
@@ -1098,18 +1099,16 @@ msgid "Event collections (all types)"
 msgstr ""
 
 #: ../root/statistics/stats.js:226
-#, fuzzy
-#| msgid "Collections"
 msgid "Genre collections"
-msgstr "Gyüjtemény"
+msgstr "Műfajgyűjtemények"
 
 #: ../root/statistics/stats.js:231
 msgid "Instrument collections"
-msgstr ""
+msgstr "Hangszergyűjtemények"
 
 #: ../root/statistics/stats.js:236
 msgid "Label collections"
-msgstr ""
+msgstr "Kiadógyűjtemények"
 
 #: ../root/statistics/stats.js:241
 msgid "Collections of type Maybe attending"
@@ -1121,11 +1120,11 @@ msgstr ""
 
 #: ../root/statistics/stats.js:251
 msgid "Place collections"
-msgstr ""
+msgstr "Helyszíngyűjtemények"
 
 #: ../root/statistics/stats.js:256
 msgid "Recording collections"
-msgstr ""
+msgstr "Felvételgyűjtemények"
 
 #: ../root/statistics/stats.js:261
 msgid "Collections of type Release"
@@ -1137,7 +1136,7 @@ msgstr ""
 
 #: ../root/statistics/stats.js:271
 msgid "Release group collections"
-msgstr ""
+msgstr "Kiadványcsoport-gyűjtemények"
 
 #: ../root/statistics/stats.js:276
 msgid "Series collections"
@@ -1149,7 +1148,7 @@ msgstr ""
 
 #: ../root/statistics/stats.js:286
 msgid "Work collections"
-msgstr ""
+msgstr "Műgyűjtemények"
 
 #: ../root/statistics/stats.js:307
 msgid "Applied edits"
@@ -1358,27 +1357,27 @@ msgstr ""
 
 #: ../root/statistics/stats.js:649
 msgid "Artist ratings"
-msgstr ""
+msgstr "Előadók értékelései"
 
 #: ../root/statistics/stats.js:654
 msgid "Label ratings"
-msgstr ""
+msgstr "Kiadók értékelései"
 
 #: ../root/statistics/stats.js:659
 msgid "Place ratings"
-msgstr ""
+msgstr "Helyszínek értékelései"
 
 #: ../root/statistics/stats.js:664
 msgid "Recording ratings"
-msgstr ""
+msgstr "Felvételek értékelései"
 
 #: ../root/statistics/stats.js:669
 msgid "Release group ratings"
-msgstr ""
+msgstr "Kiadványcsoportok értékelései"
 
 #: ../root/statistics/stats.js:674
 msgid "Work ratings"
-msgstr ""
+msgstr "Művek értékelései"
 
 #: ../root/statistics/stats.js:679
 msgid "Recordings with ratings"
@@ -1528,7 +1527,7 @@ msgstr ""
 
 #: ../root/statistics/stats.js:906
 msgid "Abstentions"
-msgstr ""
+msgstr "Tartózkodások"
 
 #: ../root/statistics/stats.js:911
 msgid "Admin approvals"
