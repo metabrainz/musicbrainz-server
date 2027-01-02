@@ -21,8 +21,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-10 08:13+0000\n"
-"Last-Translator: jameskerrane <hi@jameskerrane.com>\n"
+"PO-Revision-Date: 2026-12-19 21:13+0000\n"
+"Last-Translator: pablodebahia86 <mz07pablo@gmail.com>\n"
 "Language-Team: Spanish <https://translations.metabrainz.org/projects/"
 "musicbrainz/history/es/>\n"
 "Language: es\n"
@@ -31,7 +31,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: DB:statistics.statistic_event/title:2015-09-08
 msgid "\"Do Not Cluster\" guideline dropped"
@@ -406,9 +406,8 @@ msgstr ""
 "publicación de nuevos scripts de instalación."
 
 #: DB:statistics.statistic_event/title:2020-02-18
-#, fuzzy
 msgid "Edit history visible without logging in"
-msgstr "Historial de ediciones visible sin iniciar sesión"
+msgstr "Historial de ediciones visible sin conectarse"
 
 #: DB:statistics.statistic_event/title:2015-12-28
 #, fuzzy
@@ -551,7 +550,7 @@ msgstr "Los canales de IRC se trasladan a Libera.Chat."
 
 #: DB:statistics.statistic_event/title:2012-09-01
 msgid "Ian McEwen hired"
-msgstr ""
+msgstr "Ian McEwen fue contratado"
 
 #: DB:statistics.statistic_event/title:2015-07-17
 msgid "Ian McEwen leaves MetaBrainz"
@@ -691,7 +690,7 @@ msgstr ""
 
 #: DB:statistics.statistic_event/title:2015-09-28
 msgid "Laurent \"zas\" Monin becomes sysadmin"
-msgstr ""
+msgstr "Laurent «zas» Monin se convierte en administrador de sistemas"
 
 #: DB:statistics.statistic_event/description:2015-09-28
 msgid ""
@@ -699,15 +698,22 @@ msgid ""
 "administrator, to make sure the servers run properly and help transition to "
 "a new community discussion system."
 msgstr ""
+"Laurent Monin, más conocido como Zas, se incorpora al equipo como "
+"administrador de sistemas, con el fin de garantizar el correcto "
+"funcionamiento de los servidores y ayudar en la transición hacia un nuevo "
+"sistema de debate para la comunidad."
 
 #: DB:statistics.statistic_event/description:2003-12-28
 msgid ""
 "Link to MusicBrainz feature, release events and edit suggestions released."
 msgstr ""
+"Se ha publicado un enlace a los eventos de lanzamiento y a las sugerencias "
+"de edición en MusicBrainz."
 
 #: DB:statistics.statistic_event/description:2007-01-20
 msgid "Linkara Musica becomes first commercial customer of MetaBrainz."
 msgstr ""
+"Linkara Musica se convierte en el primer cliente comercial de MetaBrainz."
 
 #: DB:statistics.statistic_event/title:2003-12-28
 msgid "Linking"
@@ -720,26 +726,33 @@ msgid ""
 "removing URLs from problematic domains, marking URLs from domains that have "
 "been closed as ended, and other similar batch-editing jobs."
 msgstr ""
+"MBBE_Bot ha sido creado para realizar correcciones que resultarían demasiado "
+"laboriosas si se hicieran manualmente, pero que aun así deben dejar "
+"constancia en el historial de ediciones. Por lo general, esto implica "
+"eliminar URLs de dominios problemáticos, marcar como finalizadas las URLs de "
+"dominios que han dejado de existir, y otras tareas similares de edición "
+"masiva."
 
 #: DB:statistics.statistic_event/title:2020-10-07
 msgid "MBBE_Bot starts running"
-msgstr ""
+msgstr "MBBE_Bot se está ejecutando"
 
 #: DB:statistics.statistic_event/title:2005-10-23
 msgid "Menus/Client scripting"
-msgstr ""
+msgstr "Menús/Scripts del cliente"
 
 #: DB:statistics.statistic_event/title:2021-05-18
 msgid "Mergeable collections, artist series and ratable places"
 msgstr ""
+"Colecciones combinables, series de artistas y lugares que se pueden calificar"
 
 #: DB:statistics.statistic_event/description:2008-04-21
 msgid "MetaBrainz accepts three students for Google Summer of Code."
-msgstr ""
+msgstr "MetaBrainz acepta a tres estudiantes para el Google Summer of Code."
 
 #: DB:statistics.statistic_event/title:2008-09-23
 msgid "MetaBrainz hires Oliver Charles"
-msgstr ""
+msgstr "MetaBrainz contrata a Oliver Charles"
 
 #: DB:statistics.statistic_event/title:2005-04-19
 msgid "MetaBrainz launched"
@@ -747,27 +760,29 @@ msgstr "MetaBrainz fue lanzado"
 
 #: DB:statistics.statistic_event/title:2016-11-08
 msgid "MetaBrainz projects complete move to European servers"
-msgstr ""
+msgstr "Los proyectos de MetaBrainz completan su traslado a servidores europeos"
 
 #: DB:statistics.statistic_event/title:2007-01-20
 msgid "MetaBrainz signs first customer"
-msgstr ""
+msgstr "MetaBrainz firma el primer cliente"
 
 #: DB:statistics.statistic_event/title:2019-06-25
 msgid "MetaBrainz wins copyright troll battle, Wikimedia images dropped"
 msgstr ""
+"MetaBrainz gana la batalla contra un «trol» de los derechos de autor; se "
+"retiran las imágenes de Wikimedia"
 
 #: DB:statistics.statistic_event/description:2008-04-01
 msgid "MetaWeb becomes a MusicBrainz data user."
-msgstr ""
+msgstr "MetaWeb se convierte en usuario de los datos de MusicBrainz."
 
 #: DB:statistics.statistic_event/title:2008-04-01
 msgid "MetaWeb signed"
-msgstr ""
+msgstr "Firmado por MetaWeb"
 
 #: DB:statistics.statistic_event/title:2015-11-30
 msgid "More auto-edits"
-msgstr ""
+msgstr "Más ediciones automáticas"
 
 #: DB:statistics.statistic_event/description:2015-11-16
 msgid ""
@@ -776,18 +791,24 @@ msgid ""
 "Additionally, the German, French and Dutch translations are available on the "
 "main server."
 msgstr ""
+"Más tipos de edición pasan a ser ediciones automáticas para todos: «Añadir "
+"relación» y «Añadir lanzamiento», así como «Añadir», «Editar» y «Eliminar "
+"sello discográfico». Además, las traducciones al alemán, francés y "
+"neerlandés ya están disponibles en el servidor principal."
 
 #: DB:statistics.statistic_event/title:2006-02-27
 msgid "MusicBrainz Move"
-msgstr ""
+msgstr "Traslado en MusicBrainz"
 
 #: DB:statistics.statistic_event/description:2010-02-08
 msgid "MusicBrainz Server source code moved to Git from Subversion."
 msgstr ""
+"El código fuente del servidor MusicBrainz se ha trasladado de Subversion a "
+"Git."
 
 #: DB:statistics.statistic_event/title:2012-01-12
 msgid "MusicBrainz adds AcoustID support"
-msgstr ""
+msgstr "MusicBrainz añade soporte para AcoustID"
 
 #: DB:statistics.statistic_event/description:2003-03-29
 msgid "MusicBrainz gets its first dedicated database server."
@@ -798,6 +819,8 @@ msgid ""
 "MusicBrainz itself gets a new design to better match the rest of the *Brainz "
 "family."
 msgstr ""
+"MusicBrainz estrena un nuevo diseño para estar más en sintonía con el resto "
+"de la familia *Brainz."
 
 #: DB:statistics.statistic_event/description:2006-02-27
 msgid "MusicBrainz moved to Digital West Networks in San Luis Obispo."
@@ -809,26 +832,30 @@ msgid ""
 "fingerprints. Picard becomes the official MusicBrainz tagger with PUID "
 "support, which causes edit activity to decrease."
 msgstr ""
+"MusicBrainz se asocia con MusicIP y comienza a utilizar las huellas "
+"acústicas PUID de MusicDNS. Picard se convierte en la herramienta oficial de "
+"etiquetado de MusicBrainz con soporte para PUID, lo que provoca una "
+"disminución en la actividad de edición."
 
 #: DB:statistics.statistic_event/title:2006-03-12
 msgid "MusicIP PUID"
-msgstr ""
+msgstr "MusicIP PUID"
 
 #: DB:statistics.statistic_event/title:2011-05-12
 msgid "NGS No-Editing Phase"
-msgstr ""
+msgstr "Fase sin edición de NGS"
 
 #: DB:statistics.statistic_event/title:2011-05-02
 msgid "NGS Reduced Editing Phase"
-msgstr ""
+msgstr "Fase de edición reducida mediante NGS"
 
 #: DB:statistics.statistic_event/title:2011-05-18
 msgid "NGS Release"
-msgstr ""
+msgstr "Lanzamiento de NGS"
 
 #: DB:statistics.statistic_event/description:2011-05-18
 msgid "NGS, a MusicBrainz major rewrite, is released!"
-msgstr ""
+msgstr "¡Se ha lanzado NGS, una importante reescritura de MusicBrainz!"
 
 #: DB:statistics.statistic_event/title:2016-02-22
 msgid "New MusicBrainz design"
@@ -836,13 +863,16 @@ msgstr "Nuevo diseño de MusicBrainz"
 
 #: DB:statistics.statistic_event/title:2017-10-31
 msgid "New entity auto-editing period extended to 24 hours"
-msgstr ""
+msgstr "El periodo de autoedición para nuevas entidades se amplía a 24 horas"
 
 #: DB:statistics.statistic_event/description:2012-02-17
 msgid ""
 "Nicolás Tamargo (reosarevok) becomes the MusicBrainz style leader, and a "
 "new, more official style process using Jira is established."
 msgstr ""
+"Nicolás Tamargo (reosarevok) se convierte en el responsable de estilo de "
+"MusicBrainz, y se establece un nuevo proceso de estilo, más oficial, "
+"mediante el uso de Jira."
 
 #: DB:statistics.statistic_event/title:2003-10-13
 msgid "Non album tracks"
@@ -850,7 +880,7 @@ msgstr "Sin pistas de álbum"
 
 #: DB:statistics.statistic_event/description:2003-10-13
 msgid "Non album tracks are released."
-msgstr ""
+msgstr "Se publican temas que no forman parte de ningún álbum."
 
 #: DB:statistics.statistic_event/description:2008-09-23
 msgid "Oliver Charles becomes employee #1 of MetaBrainz Foundation."
@@ -871,28 +901,34 @@ msgid ""
 "Our old search server gets a significant upgrade with its move to Solr, "
 "including almost-instant index updates."
 msgstr ""
+"Nuestro antiguo servidor de búsqueda recibe una mejora importante con su "
+"migración a Solr, lo que incluye actualizaciones del índice casi "
+"instantáneas."
 
 #: DB:statistics.statistic_event/title:2013-10-14
 msgid "PUID support is removed"
-msgstr ""
+msgstr "Se elimina la compatibilidad con PUID"
 
 #: DB:statistics.statistic_event/title:2021-04-05
 msgid "Pagination added for relationships, user tags"
-msgstr ""
+msgstr "Se ha añadido paginación para las relaciones y las etiquetas de usuario"
 
 #: DB:statistics.statistic_event/description:2021-04-05
 msgid ""
 "Pagination was added for two very long lists that sometimes couldn't be "
 "loaded in full because of timeouts: user tags and entity relationships."
 msgstr ""
+"Se añadió paginación para dos listas muy extensas que, en ocasiones, no "
+"podían cargarse por completo debido a tiempos de espera agotados: etiquetas "
+"de usuario y relaciones entre entidades."
 
 #: DB:statistics.statistic_event/title:2012-06-02
 msgid "Picard 1.0 released"
-msgstr ""
+msgstr "Picard 1.0 lanzado"
 
 #: DB:statistics.statistic_event/title:2018-07-19
 msgid "Picard 2.0 released"
-msgstr ""
+msgstr "Picard 2.0 lanzado"
 
 #: DB:statistics.statistic_event/description:2017-10-31
 msgid ""
@@ -900,6 +936,9 @@ msgid ""
 "editors now have 24 hours to correct errors in the data they have added "
 "without needing a vote."
 msgstr ""
+"En lugar de tener que detectar posibles errores durante un periodo bastante "
+"breve de una hora, los editores disponen ahora de 24 horas para corregir los "
+"errores en los datos que han añadido, sin necesidad de una votación."
 
 #: DB:statistics.statistic_event/title:2012-10-15
 msgid "Relationship Editor"
@@ -907,33 +946,37 @@ msgstr "Editor de relaciones"
 
 #: DB:statistics.statistic_event/title:2015-06-02
 msgid "Relationship credits become available"
-msgstr ""
+msgstr "Los créditos por relación pasan a estar disponibles"
 
 #: DB:statistics.statistic_event/title:2011-11-23
 msgid "Relationships displayed on release pages"
-msgstr ""
+msgstr "Relaciones que aparecen en las páginas de lanzamiento"
 
 #: DB:statistics.statistic_event/title:2015-04-06
 msgid "Release \"stubs\", minimum voting period for destructive edits"
 msgstr ""
+"«Stubs» (esbozos) de lanzamiento, periodo mínimo de votación para ediciones "
+"destructivas"
 
 #: DB:statistics.statistic_event/title:2009-05-24
 msgid "Release Groups, ISRCs, CDStub searching"
-msgstr ""
+msgstr "Búsqueda de grupos de lanzamientos, códigos ISRC y CDStub"
 
 #: DB:statistics.statistic_event/title:2006-07-12
 #: DB:statistics.statistic_event/title:2003-10-19
 msgid "Release editor"
-msgstr ""
+msgstr "Editor de lanzamiento"
 
 #: DB:statistics.statistic_event/description:2003-10-19
 msgid "Release editor and Guess Case released."
-msgstr ""
+msgstr "Se han publicado el editor de lanzamientos y la función «Guess Case»."
 
 #: DB:statistics.statistic_event/description:2009-05-24
 msgid ""
 "Release groups, ISRC support, CDStub searching and search fixes released."
 msgstr ""
+"Se han publicado grupos de lanzamientos, compatibilidad con ISRC, búsqueda "
+"en CDStub y correcciones en las búsquedas."
 
 #: DB:statistics.statistic_event/description:2015-04-06
 msgid ""
@@ -944,6 +987,14 @@ msgid ""
 "votes, but they remain open for at least 48 hours to ensure people who "
 "oppose them have time to see them."
 msgstr ""
+"Ahora es posible añadir ediciones sin especificar soportes; esto resulta "
+"útil en casos donde la única información disponible —por ejemplo, en un "
+"catálogo— se limita a un título, una fecha, un sello discográfico y un "
+"número de catálogo. Además, las ediciones que implican cambios "
+"irreversibles, como la fusión o eliminación de entidades, ya no se cierran "
+"automáticamente al alcanzar 3 votos a favor; en su lugar, permanecen "
+"abiertas durante al menos 48 horas para garantizar que quienes se opongan a "
+"ellas tengan tiempo de verlas."
 
 #: DB:statistics.statistic_event/description:2017-09-06
 msgid ""
@@ -951,18 +1002,21 @@ msgid ""
 "Singh are hired as replacements to work on search and Picard and on "
 "ListenBrainz, respectively."
 msgstr ""
+"Roman Tsukanov decide no renovar su contrato. Sambhav Kothari y Param Singh "
+"son contratados como reemplazos para trabajar en Search y Picard, y en "
+"ListenBrainz, respectivamente."
 
 #: DB:statistics.statistic_event/title:2015-09-04
 msgid "Roman Tsukanov joins the MetaBrainz team"
-msgstr ""
+msgstr "Roman Tsukanov se une al equipo de MetaBrainz"
 
 #: DB:statistics.statistic_event/title:2006-01-08
 msgid "SG5 Fixes"
-msgstr ""
+msgstr "Correcciones de SG5"
 
 #: DB:statistics.statistic_event/title:2017-09-06
 msgid "Sambhav Kothari and Param Singh replace Roman Tsukanov"
-msgstr ""
+msgstr "Sambhav Kothari y Param Singh reemplazan a Roman Tsukanov"
 
 #: DB:statistics.statistic_event/description:2018-09-09
 msgid ""
@@ -970,6 +1024,10 @@ msgid ""
 "server ready. Nicolás Tamargo (reosarevok) joins as a programmer part-time "
 "in addition to his style and support positions, to work on MusicBrainz."
 msgstr ""
+"Sambhav Kothari deja MetaBrainz tras un arduo trabajo para preparar el "
+"servidor SOLR. Nicolás Tamargo (reosarevok) se incorpora como programador a "
+"tiempo parcial —además de desempeñar sus funciones en las áreas de estilo y "
+"soporte— para trabajar en MusicBrainz."
 
 #: DB:statistics.statistic_event/title:2018-09-09
 msgid "Sambhav Kothari leaves, Nicolás Tamargo joins as a programmer"
