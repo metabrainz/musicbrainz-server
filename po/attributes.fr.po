@@ -29,11 +29,12 @@
 # yvanz, 2018
 # Zas <Zas@users.noreply.translations.metabrainz.org>, 2023.
 # yvanzo <yvanzo@users.noreply.translations.metabrainz.org>, 2023, 2024, 2025.
+# DarkAdonis <nouveau-elyasfandi@pm.me>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2025-10-09 19:02+0000\n"
-"Last-Translator: yvanzo <yvanzo@users.noreply.translations.metabrainz.org>\n"
+"PO-Revision-Date: 2026-12-04 18:13+0000\n"
+"Last-Translator: DarkAdonis <nouveau-elyasfandi@pm.me>\n"
 "Language-Team: French <https://translations.metabrainz.org/projects/"
 "musicbrainz/attributes/fr/>\n"
 "Language: fr\n"
@@ -42,7 +43,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
 "1000000 == 0) ? 1 : 2);\n"
-"X-Generator: Weblate 5.13.3\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. name:Motet
 #: DB:work_type/description:9
@@ -52,9 +53,9 @@ msgid ""
 "unaccompanied) choral works. What exactly is a motet depends quite a bit on "
 "the period."
 msgstr ""
-"« Motet » est un terme s’appliquant à différents types d’œuvres chorales "
-"(généralement sans accompagnement). La définitiion exacte dépend de la "
-"période."
+"« Motet » est un terme recouvrant différents types d’œuvres chorales "
+"(généralement non-accompagniées). La définition précise de ce qu'est un « "
+"Motet » ayant varié selon les époques."
 
 #. name:Sonata
 #: DB:work_type/description:5
@@ -211,35 +212,35 @@ msgid ""
 "marked as both a soundtrack and a compilation.</p>"
 msgstr ""
 "<p>Une compilation, dans le cadre de la base de données MusicBrainz, couvre "
-"les types de parutions suivantes :</p>\n"
+"les types de parutions suivantes :</p>\n"
 "\n"
 "<ul>\n"
-"<li>une collection d'enregistrements provenant de diverses sources anciennes "
-"(pas nécessairement publiées) combinés. Par exemple une parution de type "
-"« best of », rétrospective ou raretés.</li>\n"
+"<li>un regroupement d'enregistrements provenant de diverses sources "
+"anciennes (pas nécessairement publiées) combinées. Par exemple une parution "
+"de type « best of », rétrospective ou raretés.</li>\n"
 "<li>une collection de chansons de divers artistes, généralement basée sur un "
 "thème général (« Chansons d'amour »), une période particulière (« Hits de "
-"1998 ») ou un autre type de regroupement (« Musiques de films », la série "
-"« Café del Mar », etc.).</li>\n"
+"1998 ») ou un autre type de regroupement (« Musiques de films », la série « "
+"Café del Mar », etc.).</li>\n"
 "</ul>\n"
 "\n"
-"<p>Le projet MusicBrainz ne considère généralement pas les éléments suivants "
-"comme des compilations :</p>\n"
+"<p>En principe, le projet MusicBrainz ne considère pas les éléments suivants "
+"comme des compilations :</p>\n"
 "\n"
 "<ul>\n"
 "<li>une réédition d'un album, même si elle inclut des titres en bonus.</li>\n"
 "<li>un album hommage contenant des reprises de musique d'un autre artiste.</"
 "li>\n"
-"<li>un album contenant de nouveaux enregistrements d'œuvres classiques.</"
-"li>\n"
-"<li>un album conjoint contenant des titres nouveaux d'au moins un artiste.</"
-"li>\n"
+"<li>un album contenant de nouveaux enregistrements d'œuvres classiques.</li>"
+"\n"
+"<li>un album réunissant différents artistes dans une même parution contenant "
+"une majorité de titres inédits.</li>\n"
 "</ul>\n"
 "\n"
-"<p>La compilation doit être utilisée en plus, et non à la place, d'autres "
-"types : par exemple, une bande-son de divers artistes utilisant de la "
-"musique pré-publiée doit être marquée à la fois comme bande-son et comme "
-"compilation.</p>"
+"<p>Le type secondaire « compilation » peut être utilisé en addition, et non "
+"nécessairement à la place, d'autres types : par exemple, une bande originale "
+"multi interprètes utilisant de la musique déjà parue doit être marquée à la "
+"fois comme « bande originale » et comme « compilation ».</p>"
 
 #. name:Single
 #: DB:release_group_primary_type/description:2
@@ -975,23 +976,19 @@ msgstr "Une série de parutions."
 
 #. name:Series award
 #: DB:series_type/description:17
-#, fuzzy
-#| msgctxt "series_type"
-#| msgid "A series of recordings honoured by the same award."
 msgctxt "series_type"
 msgid ""
 "A series of series (such as podcasts or festivals) honoured by the same "
 "award."
-msgstr "Une série d'enregistrements récompensés par le même prix."
+msgstr ""
+"Une série de séries (comme les podcasts et les festivals) récompensée par un "
+"même prix."
 
 #. name:Series series
 #: DB:series_type/description:16
-#, fuzzy
-#| msgctxt "series_type"
-#| msgid "A series of events."
 msgctxt "series_type"
 msgid "A series of series."
-msgstr "Une série d’événements."
+msgstr "Une série de séries."
 
 #. name:Work award
 #: DB:series_type/description:46
@@ -1056,8 +1053,8 @@ msgid ""
 "A soundtrack is the music that accompanies a film, TV program, videogame, or "
 "even book."
 msgstr ""
-"Une bande son est la musique accompagnant un film, une émission de "
-"télévision, un jeu vidéo ou même un livre."
+"Une bande originale est la musique accompagnant un film, une émission de "
+"télévision, un jeu vidéo ou un livre."
 
 #. name:Soundtrack
 #: DB:release_group_secondary_type/description:2
@@ -1068,11 +1065,11 @@ msgid ""
 "as soundtracks because the musical properties of the CDs are more "
 "interesting to MusicBrainz than their data properties."
 msgstr ""
-"Une bande sonore est la partition musicale d'un film, d'une série télévisée, "
-"d'un spectacle, d'un jeu vidéo ou d'un autre support. Les CD de jeux vidéo "
-"contenant des pistes audio doivent être classés comme bandes sonores car les "
-"propriétés musicales des CD sont plus intéressantes pour MusicBrainz que "
-"leurs propriétés de données."
+"Une bande originale est la partition musicale d'un film, d'une série "
+"télévisée, d'un spectacle, d'un jeu vidéo ou d'un autre support. Les CD de "
+"jeux vidéo contenant des pistes audio doivent être classifiés en tant bandes "
+"originales car les propriétés musicales du CD sont plus intéressantes pour "
+"MusicBrainz que la diversité des types de données qu'il contient."
 
 #. name:Ensemble
 #: DB:instrument_type/description:6
@@ -1398,12 +1395,9 @@ msgid "Album"
 msgstr "Album"
 
 #: DB:work_attribute_type/name:216
-#, fuzzy
-#| msgctxt "cover_art_type"
-#| msgid "Track"
 msgctxt "work_attribute_type"
 msgid "AllTrack ID"
-msgstr "Piste"
+msgstr "ID AllTrack"
 
 #. name:Manual
 #: DB:series_ordering_type/description:2
@@ -1582,21 +1576,16 @@ msgstr ""
 
 #. name:Schedule
 #: DB:event_art_archive.art_type/description:5
-#, fuzzy
-#| msgctxt "event_art_type"
-#| msgid ""
-#| "An image usually showing the order and time for the performances in an "
-#| "event. Can be a standalone image, but also a poster or banner (in which "
-#| "case all applicable types should be set)."
 msgctxt "event_art_type"
 msgid ""
 "An image usually showing the order and time for the performances in an "
 "event. Can be a standalone image, but also a poster, a banner or a page from "
 "a program (in which case all applicable types should be set)."
 msgstr ""
-"Une image qui montre l’ordre voire l’heure des performances lors d’un "
-"événement. Si cette image est une affiche ou une banderole, tous les types "
-"correspondant s’appliquent en même temps."
+"Une image qui informe de l’ordre et l’heure des performances lors d’un "
+"événement. Si cette image est également une affiche, une banderole ou "
+"provenant d'une page d'un programme, tous les types pertinents doivent être "
+"cochés."
 
 #. name:Concert
 #: DB:event_type/description:1
@@ -1640,13 +1629,6 @@ msgstr ""
 
 #. name:Withdrawn
 #: DB:release_status/description:5
-#, fuzzy
-#| msgctxt "release_status"
-#| msgid ""
-#| "A previously official release that was actively withdrawn from "
-#| "circulation by the artist and/or their record company after being "
-#| "released, whether to replace it with a new version with some changes or "
-#| "to just retire it altogether (e.g. because of legal issues)."
 msgctxt "release_status"
 msgid ""
 "An official release that was actively withdrawn from circulation by the "
@@ -1655,10 +1637,11 @@ msgid ""
 "releases that have reached the end of their “natural” life cycle, such as "
 "being sold out and out of print."
 msgstr ""
-"Une parution précédemment officielle qui a été activement retirée de la "
-"circulation par l’artiste ou la maison de disques après sa parution, qu’elle "
-"soit remplacée par une nouvelle version avec des changements ou qu’elle soit "
-"simplement retirée (par exemple pour des problèmes de droit)."
+"Une parution officielle ayant été délibérément retirée de la circulation par "
+"l’artiste ou sa maison de disques après sa parution, qu’elle soit remplacée "
+"par une nouvelle version ou simplement retirée. Cela ne concerne pas les "
+"parutions qui ont atteint leur fin de vie « naturellement », notamment après "
+"une rupture ou épuisement des stocks."
 
 #. name:Metal Tin
 #: DB:release_packaging/description:54
@@ -2434,12 +2417,9 @@ msgid "Broadcast"
 msgstr "Émission"
 
 #: DB:label_type/name:12
-#, fuzzy
-#| msgctxt "release_group_primary_type"
-#| msgid "Broadcast"
 msgctxt "label_type"
 msgid "Broadcaster"
-msgstr "Émission"
+msgstr "Diffuseur audiovisuel"
 
 #: DB:work_attribute_type_allowed_value/value:885
 msgctxt "work_attribute_type_allowed_value"
@@ -4928,12 +4908,9 @@ msgstr "ID pour l’ASCAP, société états-unienne de gestion des droits"
 
 #. name:AllTrack ID
 #: DB:work_attribute_type/description:216
-#, fuzzy
-#| msgctxt "work_attribute_type"
-#| msgid "ID for the US rights society ASCAP"
 msgctxt "work_attribute_type"
 msgid "ID for the US rights society AllTrack"
-msgstr "ID pour l’ASCAP, société états-unienne de gestion des droits"
+msgstr "ID pour AllTrack, société états-unienne de gestion des droits"
 
 #. name:BMI ID
 #: DB:work_attribute_type/description:7
@@ -6171,7 +6148,7 @@ msgstr "CD en mode mixte"
 #: DB:release_group_secondary_type/name:9
 msgctxt "release_group_secondary_type"
 msgid "Mixtape/Street"
-msgstr "Mixtape"
+msgstr "Mixtape/Street Album"
 
 #: DB:work_attribute_type_allowed_value/value:981
 msgctxt "work_attribute_type_allowed_value"
@@ -7220,20 +7197,20 @@ msgid ""
 "the public and fans; not to labels."
 msgstr ""
 "De nature promotionnelle (mais pas nécessairement gratuits), les mixtapes et "
-"les albums de rue sont souvent publiés par des artistes pour promouvoir de "
+"street albums sont souvent publiés par des artistes pour promouvoir de "
 "nouveaux artistes ou les prochains albums studio d'artistes de premier plan. "
 "Ils sont également parfois utilisés pour retenir l'attention des fans entre "
 "les sorties en studio et sont plus courants dans les genres rap et hip hop. "
 "Ils ne sont souvent pas avalisés par le label de l'artiste, peuvent manquer "
-"d'autorisations appropriées pour les chansons et/ou les échantillons "
-"utilisés et varient considérablement en termes de qualité de production et "
+"d'autorisations appropriées pour les chansons et/ou les samples utilisés et "
+"varient considérablement en termes de qualité de production et "
 "d'enregistrement. Bien que les mixtapes soient généralement mixées par des "
 "DJ, elles se distinguent des mix DJ commerciaux (qui sont généralement "
 "considérés comme des compilations) et se définissent par la présence d'une "
 "proportion importante de nouveau matériel, y compris une production "
 "originale ou des voix originales par-dessus les instrumentaux d'autres "
 "artistes. Ils se distinguent des démos dans la mesure où ils sont conçus "
-"pour être diffusés directement au public et aux fans ; pas aux labels."
+"pour être diffusés directement au public et aux fans ; pas aux labels."
 
 #: DB:work_type/name:23
 msgctxt "work_type"
@@ -8004,12 +7981,9 @@ msgid "Serbest"
 msgstr "Serbest"
 
 #: DB:series_type/name:17
-#, fuzzy
-#| msgctxt "series_type"
-#| msgid "Artist award"
 msgctxt "series_type"
 msgid "Series award"
-msgstr "Récompense d’artiste"
+msgstr "Récompense de Séries"
 
 #: DB:editor_collection_type/name:14
 msgctxt "collection_type"
@@ -8022,12 +7996,9 @@ msgid "Series name"
 msgstr "Nom de la série"
 
 #: DB:series_type/name:16
-#, fuzzy
-#| msgctxt "series_type"
-#| msgid "Artist series"
 msgctxt "series_type"
 msgid "Series series"
-msgstr "Série d’artiste"
+msgstr "Série de séries"
 
 #: DB:event_art_archive.art_type/name:3
 msgctxt "event_art_type"

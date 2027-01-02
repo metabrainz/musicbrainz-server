@@ -40,11 +40,12 @@
 # reosarevok <reosarevok@users.noreply.translations.metabrainz.org>, 2023.
 # Nom d'utilisateur <mail.m7rfi@simplelogin.fr>, 2024.
 # n26 <jordan.verreaux@gmail.com>, 2024.
+# DarkAdonis <nouveau-elyasfandi@pm.me>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: MusicBrainz\n"
-"PO-Revision-Date: 2024-09-07 18:42+0000\n"
-"Last-Translator: n26 <jordan.verreaux@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 13:13+0000\n"
+"Last-Translator: DarkAdonis <nouveau-elyasfandi@pm.me>\n"
 "Language-Team: French <https://translations.metabrainz.org/projects/"
 "musicbrainz/relationship-types/fr/>\n"
 "Language: fr\n"
@@ -53,7 +54,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
 "1000000 == 0) ? 1 : 2);\n"
-"X-Generator: Weblate 5.7.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. name:artist diploma
 #: DB:link_attribute_type/description:1355
@@ -71,8 +72,8 @@ msgid ""
 "Facebook pages, and accounts on Twitter, Instagram and Flickr."
 msgstr ""
 "Une page de réseau social est la page d’un label sur un <a href=\"https://"
-"fr.wikipedia.org/wiki/R%C3%A9seautage_social\">réseau social</a> dont le "
-"contenu ne peut être publié que par des personnes appartenant à ce label. "
+"fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet)\">réseau social</a> dont "
+"le contenu ne peut être publié que par des personnes appartenant à ce label. "
 "Des exemples sont les pages Facebook, ainsi que les comptes Twitter, "
 "Instagram et Flickr."
 
@@ -85,8 +86,8 @@ msgid ""
 "Facebook pages, and accounts on Twitter, Instagram and Flickr."
 msgstr ""
 "Une page de réseau social est la page d’une série sur un <a href=\"https://"
-"fr.wikipedia.org/wiki/R%C3%A9seautage_social\">réseau social</a> dont le "
-"contenu ne peut être publié que par des personnes impliquées dans cette "
+"fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet)\">réseau social</a> dont "
+"le contenu ne peut être publié que par des personnes impliquées dans cette "
 "série. Des exemples sont les pages Facebook, et les comptes Twitter, "
 "Instagram et Flickr."
 
@@ -99,10 +100,10 @@ msgid ""
 "Facebook pages, and accounts on Twitter, Instagram and Flickr."
 msgstr ""
 "Une page de réseau social est la page d’un lieu sur un <a href=\"https://"
-"fr.wikipedia.org/wiki/R%C3%A9seautage_social\">réseau social</a> dont le "
-"contenu ne peut être publié que par des personnes impliquées dans ce lieu. "
-"Des exemples sont les pages Facebook, et les comptes Twitter, Instagram et "
-"Flickr."
+"fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet)\">réseau social</a> dont "
+"le contenu ne peut être publié que par des personnes impliquées dans ce "
+"lieu. Des exemples sont les pages Facebook, et les comptes Twitter, "
+"Instagram et Flickr."
 
 #. name:social network
 #: DB:link_type/description:192
@@ -116,7 +117,7 @@ msgid ""
 "accounts on Twitter, Instagram and Flickr."
 msgstr ""
 "Une page de réseau social est la page de profil d’un artiste sur un <a "
-"href=\"https://fr.wikipedia.org/wiki/R%C3%A9seautage_social\" "
+"href=\"https://fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet)\" "
 "target=\"_blank\">réseau social</a> dont le contenu ne peut être publié que "
 "par les artistes eux-mêmes (ou par leurs agents). Les autres personnes "
 "peuvent créer leur propre profil et interagir avec les artistes, par exemple "
@@ -134,10 +135,10 @@ msgid ""
 "Flickr."
 msgstr ""
 "Une page de réseau social est la page d’un événement sur un <a "
-"href=\"https://fr.wikipedia.org/wiki/R%C3%A9seautage_social\">réseau social</"
-"a> dont le contenu ne peut être publié que par des personnes impliquées dans "
-"cet événement. Des exemples sont les pages Facebook, et les comptes Twitter, "
-"Instagram et Flickr."
+"href=\"https://fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet)\">réseau "
+"social</a> dont le contenu ne peut être publié que par des personnes "
+"impliquées dans cet événement. Des exemples sont les pages Facebook, et les "
+"comptes Twitter, Instagram et Flickr."
 
 #. name:amazon asin
 #: DB:link_type/link_phrase:77 DB:link_type/reverse_link_phrase:77
@@ -392,7 +393,7 @@ msgstr "Page Geonames pour"
 
 #: DB:link_type/name:83 DB:link_type/name:258
 msgid "IMDB samples"
-msgstr "Échantillons IMDb"
+msgstr "Samples IMDb"
 
 #. name:IMDb
 #: DB:link_type/name:843 DB:link_type/name:1289 DB:link_type/name:313
@@ -406,7 +407,7 @@ msgstr "IMDb"
 #. name:IMDB samples
 #: DB:link_type/reverse_link_phrase:83 DB:link_type/reverse_link_phrase:258
 msgid "IMDb entry sampled in"
-msgstr "Entrée IMDb échantillonnée dans"
+msgstr "Entrée IMDb samplée dans"
 
 #. name:IMDb
 #: DB:link_type/link_phrase:843 DB:link_type/reverse_link_phrase:1289
@@ -657,8 +658,7 @@ msgstr "Indique que l’événement fait partie d’une série."
 #. name:samples material
 #: DB:link_type/description:231
 msgid "Indicates that the recording contains samples from another."
-msgstr ""
-"Indique que l’enregistrement contient des échantillons provenant d’un autre."
+msgstr "Indique que l’enregistrement contient des samples provenant d’un autre."
 
 #. name:samples from artist
 #: DB:link_type/description:154
@@ -667,15 +667,14 @@ msgid ""
 "artist. Use this only if you really cannot figure out the particular "
 "recording that has been sampled."
 msgstr ""
-"Indique que l’enregistrement contient des échantillons provenant d’un "
-"contenu par l’artiste indiqué. À n’utiliser que si vous ne pouvez vraiment "
-"pas trouver quel enregistrement a été échantillonné."
+"Indique que l’enregistrement contient des samples provenant d’un contenu par "
+"l’artiste indiqué. À n’utiliser que si vous n'arrivez vraiment pas à trouver "
+"quel enregistrement précis a été samplé."
 
 #. name:samples material
 #: DB:link_type/description:69
 msgid "Indicates that the recording contains samples from this release."
-msgstr ""
-"Indique que l’enregistrement contient des échantillons de cette parution."
+msgstr "Indique que l’enregistrement contient des samples de cette parution."
 
 #. name:part of
 #: DB:link_type/description:740
@@ -696,9 +695,9 @@ msgid ""
 "artist. Use this only if you really cannot figure out the particular "
 "recording that has been sampled."
 msgstr ""
-"Indique que la parution contient des échantillons provenant d’un contenu par "
-"l’artiste indiqué. À n’utiliser que si vous ne pouvez vraiment pas trouver "
-"quel enregistrement a été échantillonné."
+"Indique que la parution contient des samples provenant d’un contenu par "
+"l’artiste indiqué. À n’utiliser que si vous n'arrivez vraiment pas à trouver "
+"quel enregistrement précis a été samplé."
 
 #. name:part of
 #: DB:link_type/description:742
@@ -2202,11 +2201,10 @@ msgstr ""
 
 #. name:design
 #: DB:link_type/description:1304
-#, fuzzy
-#| msgid "This indicates an artist who did design for the event."
 msgid "This indicates a company who did design for the event."
 msgstr ""
-"Ceci indique un artiste qui a fait de la conception pour cet événement."
+"Ceci indique une entreprise ayant participé à la conception technique et "
+"artistique de l'événement."
 
 #. name:illustration
 #: DB:link_type/description:1305
@@ -2218,19 +2216,14 @@ msgstr ""
 
 #. name:graphic design
 #: DB:link_type/description:1306
-#, fuzzy
-#| msgid ""
-#| "This indicates an artist who did the graphic design for the event, "
-#| "arranging pieces of content into a coherent and aesthetically-pleasing "
-#| "design."
 msgid ""
 "This indicates a company who did the graphic design / layout for the event, "
 "arranging pieces of content into a coherent and aesthetically-pleasing "
 "design."
 msgstr ""
-"Ceci crédite les artistes ayant réalisé la conception graphique pour cet "
-"événement, en arrangeant les éléments du contenu en un tout cohérent et "
-"esthétiquement agréable."
+"Ceci crédite une entreprise ayant participé à la conception graphique / "
+"scénographique de l'événement, en organisant les éléments du contenu en un "
+"tout cohérent et esthétiquement agréable."
 
 #. name:artwork
 #: DB:link_type/description:1303
@@ -2687,6 +2680,9 @@ msgid ""
 "This indicates that a work contains another, pre-existing work (such as a "
 "pop song being used in a soundtrack or a jukebox musical)."
 msgstr ""
+"Cela indique qu'une œuvre englobe une autre œuvre préexistante (comme une "
+"chanson reprise dans le cadre d'une bande originale ou d'une comédie "
+"musicale dite « juke-box »)."
 
 #. name:parts
 #: DB:link_type/description:281
@@ -4174,8 +4170,8 @@ msgid ""
 msgstr ""
 "Ceci relie un enregistrement à la personne l’ayant remixé en prenant une ou "
 "des autres pistes, en les modifiant substantiellement et en les mélangeant "
-"avec du contenu supplémentaire. Notez que ceci inclut l’artiste ayant créé "
-"un collage ou ayant aussi utilisé des échantillons."
+"avec du contenu supplémentaire. Notez que ceci inclut également l’artiste "
+"ayant créé un collage ou utilisé des samples."
 
 #. name:crowdfunding
 #: DB:link_type/description:905
@@ -4313,7 +4309,7 @@ msgstr ""
 "Ceci relie une parution à la personne l’ayant remixée en prenant une ou des "
 "autres pistes, en les modifiant substantiellement et en les mélangeant avec "
 "du contenu supplémentaire. Notez que ceci inclut l’artiste ayant créé un "
-"collage ou ayant aussi utilisé des échantillons."
+"collage ou utilisé des samples."
 
 #. name:crowdfunding
 #: DB:link_type/description:906
@@ -5310,15 +5306,17 @@ msgid ""
 "relationship/85b0a010-3237-47c7-8476-6fcefd4761af\">IMDB relationship type "
 "for release groups</a>."
 msgstr ""
-"Cette relation est maintenant obsolète car elle est presque toujours mal "
-"utilisée. Pour indiquer qu’un enregistrement de cette parution contient des "
-"échantillons pris d’un film, spectacle ou jeu, utiliser la relation URL de "
-"l’enregistrement. Si vous ne savez quel(s) enregistrement(s) utilise(nt) les "
-"échantillons, veuillez juste l’indiquer dans l’annotation.\n"
+"Cette relation est aujourd'hui obsolète en conséquence de son mauvais usage "
+"quasi-constant. Dorénavant, afin d'indiquer qu’un enregistrement d'une "
+"parution contient des samples tirés d’un film, spectacle ou jeu, utilisez "
+"plutôt la relation Enregistrement - URL. Si vous ne savez pas précisément "
+"quel(s) enregistrement(s) utilise(nt) les samples, veuillez juste l’indiquer "
+"dans l’annotation.\n"
 "<br/><br/>\n"
-"Pour signifier que la parution est une bande originale, veuillez utiliser le "
-"<a href=\"/relationship/85b0a010-3237-47c7-8476-6fcefd4761af\">type de "
-"relation IMDb pour les groupes de parutions</a>."
+"À titre indicatif, si vous vouliez préciser qu'une parution dans son "
+"entièreté est une bande originale, veuillez utiliser le <a href=\"/"
+"relationship/85b0a010-3237-47c7-8476-6fcefd4761af\">type de relation IMDb au "
+"niveau du groupe de parution</a>."
 
 #. name:publishing
 #: DB:link_type/description:206
@@ -5545,13 +5543,13 @@ msgid ""
 "relationship/85b0a010-3237-47c7-8476-6fcefd4761af\">IMDB relationship type "
 "for release groups</a>."
 msgstr ""
-"Ce type de relation décrit que l’enregistrement contient des échantillons "
-"pris d’un film, spectacle ou jeu, qui a une page IMDb à l’URL donnée.\n"
+"Ce type de relation décrit que l’enregistrement contient des samples pris "
+"d’un film, spectacle ou jeu ayant une page IMDb à l’URL donnée.\n"
 "<br/><br/>\n"
-"Pour signifier que l’enregistrement fait partie d’une bande originale, "
-"veuillez utiliser le <a href=\"/relationship/"
-"85b0a010-3237-47c7-8476-6fcefd4761af\">type de relation IMDb pour les "
-"groupes de parution</a>."
+"À titre indicatif, si vous vouliez préciser qu'une parution dans son "
+"entièreté est une bande originale, veuillez utiliser le <a href=\"/"
+"relationship/85b0a010-3237-47c7-8476-6fcefd4761af\">type de relation IMDb au "
+"niveau du groupe de parution</a>."
 
 #. name:remaster
 #: DB:link_type/description:236
@@ -5647,12 +5645,12 @@ msgid ""
 "\n"
 "If the site allows free streaming, use \"free streaming\" instead."
 msgstr ""
-"Ce type de relation est utilisé pour relier un label à une page de diffusion "
-"en flux continu légale de sa musique contre paiement, d'un abonnement par "
-"exemple, telle que sur Tidal.\n"
+"Ce type de relation est utilisé pour relier un label à une page d'écoute en "
+"streaming légale de sa musique contre paiement, d'un abonnement par exemple, "
+"comme sur Apple Music.\n"
 "\n"
-"Si la diffusion en flux continu ne requiert pas d’accès payant, utilisez le "
-"type de relation « diffusion gratuite en flux continu » à la place."
+"Si le site de streaming ne requiert pas d’accès payant, utilisez le type de "
+"relation « streaming gratuit » à la place."
 
 #. name:free streaming
 #: DB:link_type/description:997
@@ -5677,12 +5675,12 @@ msgid ""
 "\n"
 "If the site allows free streaming, use \"free streaming\" instead."
 msgstr ""
-"Ce type de relation est utilisé pour relier un enregistrement à une page où "
-"il peut être diffusé en flux continu légalement contre paiement, d'un "
-"abonnement par exemple, telle que sur Tidal.\n"
+"Ce type de relation est utilisé pour relier un enregistrement à une page "
+"d'écoute en streaming légale de sa musique contre paiement, d'un abonnement "
+"par exemple, comme sur Tidal.\n"
 "\n"
-"Si la diffusion en flux continu ne requiert pas d’accès payant, utilisez le "
-"type de relation « diffusion gratuite en flux continu » à la place."
+"Si le site de streaming ne requiert pas d’accès payant, utilisez le type de "
+"relation « streaming gratuit » à la place."
 
 #. name:free streaming
 #: DB:link_type/description:268
@@ -5713,11 +5711,11 @@ msgid ""
 "If the site allows free streaming, use \"free streaming\" instead."
 msgstr ""
 "Ce type de relation est utilisé pour relier une parution à une page où ses "
-"pistes peuvent être légalement diffusées en flux continu contre paiement, "
-"d'un abonnement par exemple, telle que sur Tidal.\n"
+"pistes peuvent être légalement écoutées en streaming contre paiement, d'un "
+"abonnement par exemple, comme sur Tidal.\n"
 "\n"
-"Si la diffusion en flux continu ne requiert pas d’accès payant, utilisez le "
-"type de relation « diffusion gratuite en flux continu » à la place."
+"Si le site de streaming ne requiert pas d’accès payant, utilisez le type de "
+"relation « streaming gratuit » à la place."
 
 #. name:free streaming
 #: DB:link_type/description:85
@@ -5737,12 +5735,12 @@ msgid ""
 "\n"
 "If the site allows free streaming, use \"free streaming\" instead."
 msgstr ""
-"Ce type de relation est utilisé pour relier un artiste à une page de "
-"diffusion en flux continu légale de sa musique contre paiement, d'un "
-"abonnement par exemple, telle que sur Tidal.\n"
+"Ce type de relation est utilisé pour relier un artiste à une page d'écoute "
+"en streaming légale de sa musique contre paiement, d'un abonnement par "
+"exemple, comme sur Tidal.\n"
 "\n"
-"Si la diffusion en flux continu ne requiert pas d’accès payant, utilisez le "
-"type de relation « diffusion gratuite en flux continu » à la place."
+"Si le site de streaming ne requiert pas d’accès payant, utilisez le type de "
+"relation « streaming gratuit » à la place."
 
 #. name:free streaming
 #: DB:link_type/description:194
@@ -7057,17 +7055,17 @@ msgstr "contient de la musique enregistrée pendant"
 #. name:IMDB samples
 #: DB:link_type/long_link_phrase:83 DB:link_type/long_link_phrase:258
 msgid "contains samples from the IMDb entry at"
-msgstr "contient des échantillons de l’entrée IMDb à"
+msgstr "contient des samples de l’entrée IMDb à"
 
 #. name:samples from artist
 #: DB:link_type/reverse_link_phrase:154 DB:link_type/reverse_link_phrase:49
 msgid "contains {additional} samples by"
-msgstr "contient des échantillons {additional:supplémentaires} par"
+msgstr "contient des samples {additional:supplémentaires} par"
 
 #. name:samples material
 #: DB:link_type/long_link_phrase:231
 msgid "contains {additional} samples from"
-msgstr "contient des échantillons {additional:supplémentaires} de"
+msgstr "contient des samples {additional:supplémentaires} de"
 
 #: DB:link_attribute_type/name:1227
 msgid "contemporary music"
@@ -7632,17 +7630,17 @@ msgstr "page de téléchargement gratuit pour la partition de"
 #. name:free streaming
 #: DB:link_type/reverse_link_phrase:997 DB:link_type/reverse_link_phrase:194
 msgid "free music streaming page for"
-msgstr "page de diffusion gratuite en flux continu de la musique de"
+msgstr "streaming gratuit de la musique de"
 
 #. name:free streaming
 #: DB:link_type/reverse_link_phrase:268 DB:link_type/reverse_link_phrase:85
 msgid "free music {video} streaming page for"
-msgstr "page de diffusion {video:vidéo} gratuite en flux continu pour"
+msgstr "page de streaming {video:vidéo} gratuite pour"
 
 #: DB:link_type/name:997 DB:link_type/name:268 DB:link_type/name:85
 #: DB:link_type/name:194
 msgid "free streaming"
-msgstr "diffusion gratuite en flux continu"
+msgstr "streaming gratuit"
 
 #. name:genre origin, name:instrument origin
 #: DB:link_type/reverse_link_phrase:1088 DB:link_type/reverse_link_phrase:752
@@ -8226,7 +8224,7 @@ msgstr "a un sous-type"
 #. name:samples material
 #: DB:link_type/long_link_phrase:69
 msgid "has {additional} samples taken from"
-msgstr "a des échantillons {additional:additionnels} provenant de"
+msgstr "a des samples {additional:additionnels} provenant de"
 
 #. name:sibling
 #: DB:link_type/long_link_phrase:110
@@ -9950,7 +9948,7 @@ msgstr "produit à"
 #. name:samples from artist
 #: DB:link_type/link_phrase:154 DB:link_type/link_phrase:49
 msgid "produced material that was {additional:additionally} sampled in"
-msgstr "a produit du contenu qui a {additional:aussi} été échantillonné sur"
+msgstr "a produit du contenu qui a {additional:aussi} été samplé sur"
 
 #: DB:link_type/name:141 DB:link_type/name:30
 msgid "producer"
@@ -10488,15 +10486,15 @@ msgstr "en relation romantique avec"
 #. name:IMDB samples
 #: DB:link_type/link_phrase:83 DB:link_type/link_phrase:258
 msgid "samples IMDb entry"
-msgstr "échantillonne l’entrée IMDb"
+msgstr "a samplé l’entrée IMDb"
 
 #: DB:link_type/name:154 DB:link_type/name:49
 msgid "samples from artist"
-msgstr "échantillonneur"
+msgstr "sampleur"
 
 #: DB:link_type/name:69 DB:link_type/name:231
 msgid "samples material"
-msgstr "échantillons"
+msgstr "matériel samplé"
 
 #. name:schedule
 #: DB:link_type/name:1083 DB:link_type/name:1302 DB:link_type/link_phrase:1083
@@ -10681,19 +10679,19 @@ msgstr "diffusion gratuite en flux {video:vidéo} continu"
 #: DB:link_type/name:978 DB:link_type/name:980 DB:link_type/name:1005
 #: DB:link_type/name:979
 msgid "streaming"
-msgstr "diffusion en flux continu"
+msgstr "streaming"
 
 #. name:streaming
 #: DB:link_type/link_phrase:978 DB:link_type/link_phrase:980
 #: DB:link_type/link_phrase:1005 DB:link_type/link_phrase:979
 msgid "streaming page"
-msgstr "page de diffusion en flux continu"
+msgstr "page de streaming"
 
 #. name:streaming
 #: DB:link_type/reverse_link_phrase:978 DB:link_type/reverse_link_phrase:980
 #: DB:link_type/reverse_link_phrase:1005 DB:link_type/reverse_link_phrase:979
 msgid "streaming page for"
-msgstr "page de diffusion en flux continu pour"
+msgstr "page de streaming pour"
 
 #. name:studied at, name:teacher
 #: DB:link_type/link_phrase:847 DB:link_type/reverse_link_phrase:923
@@ -11513,7 +11511,7 @@ msgstr "remixé {additional:supplémentairement} en"
 #. name:samples material
 #: DB:link_type/reverse_link_phrase:69 DB:link_type/reverse_link_phrase:231
 msgid "{additional:additionally} sampled by"
-msgstr "{additional:aussi} échantillonné par"
+msgstr "{additional:aussi} samplé par"
 
 #. name:video shot at
 #: DB:link_type/reverse_link_phrase:963 DB:link_type/reverse_link_phrase:966
@@ -11976,12 +11974,12 @@ msgstr "lieu {additional:supplémentaire} de remixage de"
 #. name:samples material
 #: DB:link_type/link_phrase:231
 msgid "{additional} samples"
-msgstr "échantillons {additional:supplémentaires}"
+msgstr "samples {additional:supplémentaires}"
 
 #. name:samples material
 #: DB:link_type/link_phrase:69
 msgid "{additional} samples from"
-msgstr "échantillons {additional:additionnels} provenant de"
+msgstr "samples {additional:additionnels} provenant de"
 
 #. name:scriptwriter
 #: DB:link_type/reverse_link_phrase:1286
@@ -12329,8 +12327,7 @@ msgstr "{entity1} catalogue l’œuvre de {entity0}"
 #. name:samples from artist
 #: DB:link_type/long_link_phrase:154 DB:link_type/long_link_phrase:49
 msgid "{entity1} contains {additional} samples by {entity0}"
-msgstr ""
-"{entity1} contient des échantillons {additional:additionnels} par {entity0}"
+msgstr "{entity1} contient des samples {additional:additionnels} par {entity0}"
 
 #. name:VIAF
 #: DB:link_type/long_link_phrase:312
